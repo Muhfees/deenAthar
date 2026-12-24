@@ -1,0 +1,54 @@
+{
+  "number": 108,
+  "ayahCount": 3,
+  "arabicName": "الكوثر",
+  "transliterationName": "Al-Kawthar",
+  "englishName": "Abundance",
+  "revelationType": "Meccan",
+  "revelationOrder": 15,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We have granted you, [O Muḥammad], al-Kawthar.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We have surely given you [O Prophet] al-Kauthar [i.e., abundance][1],",
+          "footnotes": "[1] i.e., abundance, of which is the river of al-Kauthar in Paradise."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So pray to your Lord and offer sacrifice [to Him alone].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so pray and offer sacrifice to your Lord alone.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, your enemy is the one cut off.[2002]",
+          "footnotes": "[2002] From all good in this world and the Hereafter."
+        },
+        "english_rwwad": {
+          "text": "Indeed, the one who hates you is truly cut off [from all goodness][1].",
+          "footnotes": "[1] Both in this world and in the Hereafter."
+        }
+      }
+    }
+  ]
+}

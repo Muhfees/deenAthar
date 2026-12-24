@@ -1,0 +1,68 @@
+{
+  "number": 112,
+  "ayahCount": 4,
+  "arabicName": "الإخلاص",
+  "transliterationName": "Al-Ikhlaas",
+  "englishName": "Sincerity",
+  "revelationType": "Meccan",
+  "revelationOrder": 22,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Say, \"He is Allāh, [who is] One,[2011]",
+          "footnotes": "[2011] Alone, without another, indivisible with absolute and permanent unity and distinct from all else. The one and only true deity, unique in His essence, attributes and deeds."
+        },
+        "english_rwwad": {
+          "text": "Say, “He is Allah, the One[1];",
+          "footnotes": "[1] He is Alone, without a partner, indivisible and distinct from all else. The only true deity, unique in His essence, attributes, and actions."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "ٱللَّهُ ٱلصَّمَدُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Allāh, the Eternal Refuge.[2012]",
+          "footnotes": "[2012] He who is absolute, perfect, complete, essential, self-sufficient and sufficient to meet the needs of all creation; the one eternally and constantly required and sought, depended upon by all existence and to whom all matters will ultimately return."
+        },
+        "english_rwwad": {
+          "text": "Allah, the Eternal Refuge[1].",
+          "footnotes": "[1] He is absolute, perfect, complete, self-sufficient; the one eternally and constantly required and sought; all existence depend upon Him; all matters ultimately return to Him."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He neither begets nor is born,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He neither begets nor is He begotten,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor is there to Him any equivalent.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and there is none comparable to Him[1].”",
+          "footnotes": "[1] The Prophet (ﷺ) says that reading this surah (surat al-Ikhlās) equals reading one third of the Qur’an. [Al-Bukhārī: 5013, Muslim: 811]"
+        }
+      }
+    }
+  ]
+}

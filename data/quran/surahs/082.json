@@ -1,0 +1,278 @@
+{
+  "number": 82,
+  "ayahCount": 19,
+  "arabicName": "الإنفطار",
+  "transliterationName": "Al-Infitaar",
+  "englishName": "The Cleaving",
+  "revelationType": "Meccan",
+  "revelationOrder": 82,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the sky breaks apart",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When the sky breaks apart,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the stars fall, scattering,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the stars fall, scattered,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَإِذَا ٱلْبِحَارُ فُجِّرَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the seas are erupted",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the seas burst forth,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the [contents of] graves are scattered [i.e., exposed],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the graves are overturned,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "عَلِمَتْ نَفْسٌ مَّا قَدَّمَتْ وَأَخَّرَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A soul will [then] know what it has put forth and kept back.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then each soul will come to know what it has done and what it has left undone.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "يَٰٓأَيُّهَا ٱلْإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "O mankind, what has deceived you concerning your Lord, the Generous,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "O mankind, what has deceived you concerning your Lord, the Most Generous,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who created you, proportioned you, and balanced you?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Who created you, then shaped and proportioned you,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In whatever form He willed has He assembled you.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and assembled you in whatever form He willed?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! But you deny the Recompense.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "No indeed; but you deny the Judgment Day,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَإِنَّ عَلَيْكُمْ لَحَٰفِظِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, [appointed] over you are keepers,[1876]",
+          "footnotes": "[1876] Angels who preserve the deeds of men in records."
+        },
+        "english_rwwad": {
+          "text": "while there are watchers[1] over you,",
+          "footnotes": "[1] i.e., angels who preserve all your deeds."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "كِرَامًا كَٰتِبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Noble and recording;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "honorable scribes,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "يَعْلَمُونَ مَا تَفْعَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They know whatever you do.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who know whatever you do.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the righteous will be in pleasure,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the righteous will be in Bliss,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, the wicked will be in Hellfire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the wicked will be in the Blazing Fire,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will [enter to] burn therein on the Day of Recompense,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "which they will enter on Judgment Day,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "وَمَا هُمْ عَنْهَا بِغَآئِبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And never therefrom will they be absent.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and will never come out of it.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is the Day of Recompense?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what Judgment Day is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then, what can make you know what is the Day of Recompense?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Again, how do you know what Judgment Day is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْـًٔا وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is the Day when a soul will not possess for another soul [power to do] a thing; and the command, that Day, is [entirely] with Allāh.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is the Day when no soul will be of any help to another, and all command on that Day will be with Allah.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "number": 68,
+  "ayahCount": 52,
+  "arabicName": "القلم",
+  "transliterationName": "Al-Qalam",
+  "englishName": "The Pen",
+  "revelationType": "Meccan",
+  "revelationOrder": 2,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "نٓ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nūn.[1724] By the pen and what they inscribe,",
+          "footnotes": "[1724] See footnote to 2:1."
+        },
+        "english_rwwad": {
+          "text": "Nūn[1]. By the pen and what they [i.e., the angels] write [in the Records of deeds],",
+          "footnotes": "[1] See footnote 2:1."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَآ أَنتَ بِنِعْمَةِ رَبِّكَ بِمَجْنُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "You are not, [O Muḥammad], by the favor of your Lord, a madman.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You are not, by the grace of your Lord [O Prophet], a madman.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَإِنَّ لَكَ لَأَجْرًا غَيْرَ مَمْنُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, for you is a reward uninterrupted.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You will surely have a never-ending reward.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, you are of a great moral character.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, you are of a great moral character.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَسَتُبْصِرُ وَيُبْصِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So you will see and they will see",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Soon you will see and they will see,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "بِأَييِّكُمُ ٱلْمَفْتُونُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Which of you is the afflicted [by a devil].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "which of you is afflicted with madness.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, your Lord is most knowing of who has gone astray from His way, and He is most knowing of the [rightly] guided.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, your Lord alone knows best who has strayed from His way and those who are rightly guided.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فَلَا تُطِعِ ٱلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then do not obey the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So do not obey the deniers.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَدُّوا۟ لَوْ تُدْهِنُ فَيُدْهِنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They wish that you would soften [in your position], so they would soften [toward you].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They wish that you would compromise so they would compromise too.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَلَا تُطِعْ كُلَّ حَلَّافٍ مَّهِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And do not obey every worthless habitual swearer",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And do not obey every disgraceful habitual oath-taker,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[And] scorner, going about with malicious gossip -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "backbiter, gossip-monger,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A preventer of good, transgressing and sinful,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "withholder of good, transgressor, sinful,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Cruel, moreover, and an illegitimate pretender.[1725]",
+          "footnotes": "[1725] i.e., claiming a particular lineage falsely. The description given in these verses is of al-Waleed bin al-Mugheerah (see also 74:11-25) or possibly, as asserted by Ibn Katheer, al-Akhnas bin Shurayq."
+        },
+        "english_rwwad": {
+          "text": "coarse, and furthermore, an illegitimate child[1].",
+          "footnotes": "[1] i.e., falsely claiming a particular lineage. It refers to Al-Walīd ibn al-Mughīrah (See also 74:11-25) or possibly Al-Akhnas ibn Shurayq."
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "أَن كَانَ ذَا مَالٍ وَبَنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Because he is a possessor of wealth and children,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Simply because he has wealth and children,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When Our verses are recited to him, he says, \"Legends of the former peoples.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when Our verses are recited to him, he says, “Ancient fables!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "سَنَسِمُهُۥ عَلَى ٱلْخُرْطُومِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We will brand him upon the snout.[1726]",
+          "footnotes": "[1726] Literally, \"trunk,\" meaning the nose of an elephant or pig."
+        },
+        "english_rwwad": {
+          "text": "We will soon brand him on the snout[1].",
+          "footnotes": "[1] Lit., \"trunk,\" meaning the nose of an elephant or pig. These verses refer to Al-Walīd ibn al-Mughīrah, a leader of the pagans of Makkah and a staunch enemy of Islam. He called the Prophet (ﷺ) a madman, so the Qur’an responded by mentioning ten of Al-Walīd’s qualities. (See 53:33-35 and 74:11-26). Two of those qualities were not known to him: the fact that he was an illegitimate child and that his nose would be chopped off years later at the Battle of Badr. Khālid ibn al-Walīd and two of his brothers embraced Islam."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "إِنَّا بَلَوْنَٰهُمْ كَمَا بَلَوْنَآ أَصْحَٰبَ ٱلْجَنَّةِ إِذْ أَقْسَمُوا۟ لَيَصْرِمُنَّهَا مُصْبِحِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We have tried them as We tried the companions of the garden, when they swore to cut its fruit in the [early] morning",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, We have tested them [i.e., the Makkans] as We tested the people of the garden when they swore to harvest its fruits in the early morning,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "وَلَا يَسْتَثْنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Without making exception.[1727]",
+          "footnotes": "[1727] i.e., without conceding that nothing can be accomplished unless Allāh wills, saying, \"...if Allāh wills\" (\"in-shā’-Allāh\"). See 18:23-24."
+        },
+        "english_rwwad": {
+          "text": "and made no exception [by saying: if Allah wills][1].",
+          "footnotes": "[1] Or without leaving some for the poor."
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "فَطَافَ عَلَيْهَا طَآئِفٌ مِّن رَّبِّكَ وَهُمْ نَآئِمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So there came upon it [i.e., the garden] an affliction from your Lord while they were asleep.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then it was struck by an affliction from your Lord while they were asleep,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "فَأَصْبَحَتْ كَٱلصَّرِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And it became as though reaped.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and it turned to ashes [as black as night].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "فَتَنَادَوْا۟ مُصْبِحِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they called one another at morning,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then in the early morning they called out to one another:",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "أَنِ ٱغْدُوا۟ عَلَىٰ حَرْثِكُمْ إِن كُنتُمْ صَٰرِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Saying], \"Go early to your crop if you would cut the fruit.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "“Go early to your garden if you really wish to harvest.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "فَٱنطَلَقُوا۟ وَهُمْ يَتَخَٰفَتُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So they set out, while lowering their voices,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So they set out, whispering to one another,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "أَن لَّا يَدْخُلَنَّهَا ٱلْيَوْمَ عَلَيْكُم مِّسْكِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Saying], \"There will surely not enter it today upon you [any] poor person.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "“Not a single poor person should enter your garden today.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "وَغَدَوْا۟ عَلَىٰ حَرْدٍ قَٰدِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they went early in determination, [assuming themselves] able.[1728]",
+          "footnotes": "[1728] To carry out their plan, confident of their ability."
+        },
+        "english_rwwad": {
+          "text": "And they left early, fully determined to stick to their plan[1].",
+          "footnotes": "[1] To implement their plan, fully confident of their ability."
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "فَلَمَّا رَأَوْهَا قَالُوٓا۟ إِنَّا لَضَآلُّونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But when they saw it, they said, \"Indeed, we are lost;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But when they saw the garden, they said, “We must have lost our way!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "بَلْ نَحْنُ مَحْرُومُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Rather, we have been deprived.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Rather, we have been deprived.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "قَالَ أَوْسَطُهُمْ أَلَمْ أَقُل لَّكُمْ لَوْلَا تُسَبِّحُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The most moderate of them said, \"Did I not say to you, 'Why do you not exalt [Allāh]?'\"[1729]",
+          "footnotes": "[1729] i.e., remember or mention Him by saying, \"...if Allāh wills.\" An additional meaning is \"praise\" or \"thank\" Him for His bounty."
+        },
+        "english_rwwad": {
+          "text": "The best among them said, “Did I not tell you to glorify Allah[1]?”",
+          "footnotes": "[1] i.e., remember Him by saying, \"...if Allah wills.\" Or \"praise\" and \"thank\" Allah for His bounty."
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "قَالُوا۟ سُبْحَٰنَ رَبِّنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Exalted is our Lord! Indeed, we were wrongdoers.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “Glory be to our Lord! We were truly wrongdoers.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَلَٰوَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then they approached one another, blaming each other.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then they turned to one another, throwing blame.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "قَالُوا۟ يَٰوَيْلَنَآ إِنَّا كُنَّا طَٰغِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"O woe to us; indeed we were transgressors.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “Woe to us! We were surely transgressors.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous.\"[1730]",
+          "footnotes": "[1730] Of His mercy, forgiveness and bounty."
+        },
+        "english_rwwad": {
+          "text": "Our Lord may give us something better than this. We certainly turn to our Lord in hope[1].”",
+          "footnotes": "[1] Of His forgiveness and bounty."
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "كَذَٰلِكَ ٱلْعَذَابُ وَلَعَذَابُ ٱلْـَٔاخِرَةِ أَكْبَرُ لَوْ كَانُوا۟ يَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Such is the punishment [of this world]. And the punishment of the Hereafter is greater, if they only knew.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Such is the punishment [in this world]; but the punishment of the Hereafter is far worse, if only they knew.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "إِنَّ لِلْمُتَّقِينَ عِندَ رَبِّهِمْ جَنَّٰتِ ٱلنَّعِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, for the righteous with their Lord are the Gardens of Pleasure.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the righteous will have gardens of bliss with their Lord.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "أَفَنَجْعَلُ ٱلْمُسْلِمِينَ كَٱلْمُجْرِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then will We treat the Muslims like the criminals?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Should We then treat Muslims like the wicked?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "مَا لَكُمْ كَيْفَ تَحْكُمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "What is [the matter] with you? How do you judge?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is the matter with you that you make such a judgment?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "أَمْ لَكُمْ كِتَٰبٌ فِيهِ تَدْرُسُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or do you have a scripture in which you learn",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Or do you have a scripture in which you read",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "إِنَّ لَكُمْ فِيهِ لَمَا تَخَيَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That indeed for you is whatever you choose?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that you will be given whatever you choose?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "أَمْ لَكُمْ أَيْمَٰنٌ عَلَيْنَا بَٰلِغَةٌ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ إِنَّ لَكُمْ لَمَا تَحْكُمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or do you have oaths [binding] upon Us, extending until the Day of Resurrection, that indeed for you is whatever you judge?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Or do you have a solemn promise binding upon Us until the Day of Resurrection, that you will have whatever you decide for yourselves?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "سَلْهُمْ أَيُّهُم بِذَٰلِكَ زَعِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Ask them which of them, for that [claim], is responsible.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Ask them which of them can guarantee that.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "أَمْ لَهُمْ شُرَكَآءُ فَلْيَأْتُوا۟ بِشُرَكَآئِهِمْ إِن كَانُوا۟ صَٰدِقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or do they have partners?[1731] Then let them bring their partners, if they should be truthful.",
+          "footnotes": "[1731] i.e., those to whom they attribute divinity other than Allāh or partners from among themselves."
+        },
+        "english_rwwad": {
+          "text": "Or do they have associate-gods? Then let them bring forth their associate-gods[1], if they are truthful.",
+          "footnotes": "[1] whom they took as partners with Allah."
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "يَوْمَ يُكْشَفُ عَن سَاقٍ وَيُدْعَوْنَ إِلَى ٱلسُّجُودِ فَلَا يَسْتَطِيعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day the shin will be uncovered[1732] and they are invited to prostration but they [i.e., the disbelievers] will not be able,",
+          "footnotes": "[1732] i.e., when everyone will find before him great difficulty. In accordance with authentic ḥadīths, \"the shin\" might also refer to that of Allāh (subḥānahu wa taʿālā), before which every believer will prostrate on the Day of Judgement. See footnote to 2:19."
+        },
+        "english_rwwad": {
+          "text": "On the Day when the Shin [of Allah] will be uncovered[1], and they will be invited to prostrate, but they will not be able to do so.",
+          "footnotes": "[1] It is also said that the phrase denotes the great severity of that Day. According to a long and authentic Hadīth of Abu Sa‘īd al-Khudrī, \"the Shin\" refers to that of Allah Almighty, whereupon every believer will prostrate to Him on the Day of Judgment when the disbelievers and hypocrites will not be able to prostrate. The text of the Hadith is as follows: \"... Then the Lord will uncover His Shin, so they will prostrate to Him...\"."
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "خَٰشِعَةً أَبْصَٰرُهُمْ تَرْهَقُهُمْ ذِلَّةٌ وَقَدْ كَانُوا۟ يُدْعَوْنَ إِلَى ٱلسُّجُودِ وَهُمْ سَٰلِمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Their eyes humbled, humiliation will cover them. And they used to be invited to prostration while they were sound.[1733]",
+          "footnotes": "[1733] During worldly life."
+        },
+        "english_rwwad": {
+          "text": "Their eyes will be downcast, overwhelmed with humiliation, for they were invited to prostrate when they were capable[1] [but they refused].",
+          "footnotes": "[1] During the life of this world."
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "فَذَرْنِى وَمَن يُكَذِّبُ بِهَٰذَا ٱلْحَدِيثِ سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So leave Me, [O Muḥammad], with [the matter of] whoever denies this statement [i.e., the Qur’ān]. We will progressively lead them [to punishment] from where they do not know.[1734]",
+          "footnotes": "[1734] Allāh will increase His favors to them in this world by way of trial, whereby they will sink deeper into sin and thus into destruction."
+        },
+        "english_rwwad": {
+          "text": "So leave to Me those who reject this message [O Prophet]. We will gradually lead them to their ruin in ways that they do not perceive[1].",
+          "footnotes": "[1] Allah will increase favors upon them in this life as a trial, so they will increase sin, which will lead to their destruction."
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "وَأُمْلِى لَهُمْ إِنَّ كَيْدِى مَتِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And I will give them time. Indeed, My plan is firm.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I will give them respite, but My plan is firm.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "أَمْ تَسْـَٔلُهُمْ أَجْرًا فَهُم مِّن مَّغْرَمٍ مُّثْقَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or do you ask of them a payment, so they are by debt burdened down?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Or are you asking them for a reward, so they find it too burdensome?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "أَمْ عِندَهُمُ ٱلْغَيْبُ فَهُمْ يَكْتُبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or have they [knowledge of] the unseen, so they write [it] down?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Or do they have knowledge of the unseen, so they write it down?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then be patient for the decision of your Lord, [O Muḥammad], and be not like the companion of the fish [i.e., Jonah] when he called out while he was distressed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So be patient with the decree of your Lord, and do not be like the man of the Whale [i.e., Jonah], when he cried out in anguish[1].",
+          "footnotes": "[1] While inside the belly of the whale. See 21:87 and 37:139-148."
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "لَّوْلَآ أَن تَدَٰرَكَهُۥ نِعْمَةٌ مِّن رَّبِّهِۦ لَنُبِذَ بِٱلْعَرَآءِ وَهُوَ مَذْمُومٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "If not that a favor [i.e., mercy] from his Lord overtook him, he would have been thrown onto the naked shore while he was censured.[1735]",
+          "footnotes": "[1735] But instead, Allāh accepted his repentance and provided means for his recovery. See 37:139-148."
+        },
+        "english_rwwad": {
+          "text": "Had it not been for the grace that he received from his Lord, he would have surely been thrown onto the barren shore, blameworthy[1].",
+          "footnotes": "[1] Instead, Allah accepted his repentance and provided for him means of recovery. See 37:139-148."
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "فَٱجْتَبَٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّٰلِحِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his Lord chose him and made him of the righteous.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But his Lord chose him and made him one of the righteous.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُوا۟ لَيُزْلِقُونَكَ بِأَبْصَٰرِهِمْ لَمَّا سَمِعُوا۟ ٱلذِّكْرَ وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, those who disbelieve would almost make you slip with their eyes [i.e., looks] when they hear the message, and they say, \"Indeed, he is mad.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The disbelievers would almost strike you down with their malicious gazes when they hear the Reminder, and they say, “He is certainly mad.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "وَمَا هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But it is not except a reminder to the worlds.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But it is nothing other than a reminder to the whole world.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

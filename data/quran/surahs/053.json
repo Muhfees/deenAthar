@@ -1,0 +1,880 @@
+{
+  "number": 53,
+  "ayahCount": 62,
+  "arabicName": "النجم",
+  "transliterationName": "An-Najm",
+  "englishName": "The Star",
+  "revelationType": "Meccan",
+  "revelationOrder": 23,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلنَّجْمِ إِذَا هَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "By the star when it descends,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By the star when it sets,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Your companion [i.e., Muḥammad] has not strayed, nor has he erred,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Your companion [i.e., the Prophet] has neither strayed nor erred.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَمَا يَنطِقُ عَنِ ٱلْهَوَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor does he speak from [his own] inclination.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Nor does he speak out of his own desire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "إِنْ هُوَ إِلَّا وَحْىٌ يُوحَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is not but a revelation revealed,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is but a revelation sent down [to him].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "عَلَّمَهُۥ شَدِيدُ ٱلْقُوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Taught to him by one intense in strength [i.e., Gabriel] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He was taught by [an angel of] mighty power[1],",
+          "footnotes": "[1] i.e., the angel Gabriel."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "ذُو مِرَّةٍ فَٱسْتَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "One of soundness.[1562] And he rose to [his] true form[1563]",
+          "footnotes": "[1562] i.e., strength of body and of mind.\n[1563] Gabriel appeared to Muḥammad (ﷺ) at the outset of his prophethood in the angelic form in which Allāh originally created him."
+        },
+        "english_rwwad": {
+          "text": "and of great strength[1], who manifested himself [in his true form][2]",
+          "footnotes": "[1] i.e., the strength of body and mind.\n[2] Archangel Gabriel appeared to the Prophet (ﷺ) only twice in his angelic form: once at the outset of the Prophet’s mission (as he manifested himself, filling the horizon, so the Prophet (ﷺ) was so terrified that he fell to the ground), and another time during the Prophet’s ascension, at the Lote Tree of the Utmost Boundary (see 53:13-14), where the Prophet (ﷺ) directly received from Allah the order to pray five times a day. See 17:1."
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَهُوَ بِٱلْأُفُقِ ٱلْأَعْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "While he was in the higher [part of the] horizon.[1564]",
+          "footnotes": "[1564] i.e., in the sky, above the eastern horizon."
+        },
+        "english_rwwad": {
+          "text": "when he was on the higher horizon[1].",
+          "footnotes": "[1] i.e., above the eastern horizon in the sky where the sun rises."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "ثُمَّ دَنَا فَتَدَلَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then he approached and descended",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then he approached [the Prophet] and descended,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And was at a distance of two bow lengths or nearer.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "until he was only two bow-lengths away or even closer.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he revealed to His Servant[1565] what he revealed [i.e., conveyed].",
+          "footnotes": "[1565] i.e., to the Servant of Allāh, Prophet Muḥammad (ﷺ)."
+        },
+        "english_rwwad": {
+          "text": "Then he revealed to His slave[1] what he had to reveal.",
+          "footnotes": "[1] i.e., the Prophet Muhammad (ﷺ)."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "مَا كَذَبَ ٱلْفُؤَادُ مَا رَأَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The heart[1566] did not lie [about] what it saw.",
+          "footnotes": "[1566] i.e., mind or perception (of the Prophet [ﷺ])."
+        },
+        "english_rwwad": {
+          "text": "The [Prophet’s] heart[1] did not deny what he saw.",
+          "footnotes": "[1] i.e., his mind or perception."
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So will you dispute with him over what he saw?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do you dispute with him concerning what he saw?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "وَلَقَدْ رَءَاهُ نَزْلَةً أُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he certainly saw him in another descent[1567]",
+          "footnotes": "[1567] i.e., on another occasion. During his ascent into the heavens (al-Miʿrāj), the Prophet (ﷺ) also saw Gabriel in his true form."
+        },
+        "english_rwwad": {
+          "text": "He certainly saw him a second time[1]",
+          "footnotes": "[1] i.e., During his ascent (al-Mi‘rāj) to the heavens, he saw Gabriel in his true angelic form."
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "عِندَ سِدْرَةِ ٱلْمُنتَهَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "At the Lote Tree of the Utmost Boundary -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "at the Lote Tree of the Utmost Boundary [in the seventh heaven]",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "عِندَهَا جَنَّةُ ٱلْمَأْوَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Near it is the Garden of Refuge [i.e., Paradise] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "near which is the Garden of Abode,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "إِذْ يَغْشَى ٱلسِّدْرَةَ مَا يَغْشَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When there covered the Lote Tree that which covered [it].[1568]",
+          "footnotes": "[1568] Then and there he (ﷺ) saw Gabriel in angelic form."
+        },
+        "english_rwwad": {
+          "text": "when the Lote Tree was overwhelmed with [divine] splendors.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "مَا زَاغَ ٱلْبَصَرُ وَمَا طَغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The sight [of the Prophet (ﷺ)] did not swerve, nor did it transgress [its limit].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "His gaze did not wander, nor did it look beyond the limit.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "لَقَدْ رَأَىٰ مِنْ ءَايَٰتِ رَبِّهِ ٱلْكُبْرَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He certainly saw of the greatest signs of his Lord.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He certainly saw some of the greatest signs of his Lord.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "أَفَرَءَيْتُمُ ٱللَّٰتَ وَٱلْعُزَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So have you considered al-Lāt and al-ʿUzzā?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you [O disbelievers] thought about [the idols of] Lāt and ‘Uzzā,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلْأُخْرَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Manāt, the third - the other one?[1569]",
+          "footnotes": "[1569] The three names given in this and the previous verse are those of well-known \"goddesses\" which were worshipped by the pagan Arabs before the spread of Islām."
+        },
+        "english_rwwad": {
+          "text": "and Manāt, the third one as well[1]?",
+          "footnotes": "[1] These were three well-known idols or goddesses worshiped by Arab pagans before the advent of Islam."
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلْأُنثَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Is the male for you and for Him the female?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do you choose for yourselves males and for Him females?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "تِلْكَ إِذًا قِسْمَةٌ ضِيزَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That, then, is an unjust division.[1570]",
+          "footnotes": "[1570] According to their own standards."
+        },
+        "english_rwwad": {
+          "text": "That is then an unfair division!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "إِنْ هِىَ إِلَّآ أَسْمَآءٌ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَمَا تَهْوَى ٱلْأَنفُسُ وَلَقَدْ جَآءَهُم مِّن رَّبِّهِمُ ٱلْهُدَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They are not but [mere] names you have named them - you and your forefathers - for which Allāh has sent down no authority. They follow not except assumption and what [their] souls desire, and there has already come to them from their Lord guidance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "These [idols] are no more than names you and your forefathers have made up[1], for which Allah has not sent down any authority. They follow nothing but conjecture and what their souls desire, although there has come to them guidance from their Lord.",
+          "footnotes": "[1] i.e., You have considered them gods while in fact, they are not."
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or is there for man whatever he wishes?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it that man can get whatever he wishes for[1]?",
+          "footnotes": "[1] The pagans worshiped these idols wishing that they would intercede for them on the Day of Resurrection. See 39:3."
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "فَلِلَّهِ ٱلْـَٔاخِرَةُ وَٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Rather, to Allāh belongs the Hereafter and the first [life].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Rather, to Allah belongs the Hereafter and this world.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "وَكَم مِّن مَّلَكٍ فِى ٱلسَّمَٰوَٰتِ لَا تُغْنِى شَفَٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And how many angels there are in the heavens whose intercession will not avail at all except [only] after Allāh has permitted [it] to whom He wills and approves.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How many angels there are in the heavens whose intercession will be of no avail except after Allah grants permission to whomever He wills and is pleased with.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "إِنَّ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ لَيُسَمُّونَ ٱلْمَلَٰٓئِكَةَ تَسْمِيَةَ ٱلْأُنثَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, those who do not believe in the Hereafter name the angels female names,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, those who do not believe in the Hereafter give the angels female names.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "وَمَا لَهُم بِهِۦ مِنْ عِلْمٍ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَإِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they have thereof no knowledge. They follow not except assumption, and indeed, assumption avails not against the truth at all.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They have no knowledge about it. They only follow conjecture, but conjecture is of no avail against the truth.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "فَأَعْرِضْ عَن مَّن تَوَلَّىٰ عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "So turn away from whoever turns his back on Our message and desires not except the worldly life.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So pay no heed to those who turn away from Our message[1] and who only seek the life of this world.",
+          "footnotes": "[1] i.e., the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "ذَٰلِكَ مَبْلَغُهُم مِّنَ ٱلْعِلْمِ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعْلَمُ بِمَنِ ٱهْتَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That is their sum of knowledge. Indeed, your Lord is most knowing of who strays from His way, and He is most knowing of who is guided.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "That is the limit of their knowledge. Indeed, your Lord knows best who has strayed from His way, and He knows best who is guided.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ لِيَجْزِىَ ٱلَّذِينَ أَسَٰٓـُٔوا۟ بِمَا عَمِلُوا۟ وَيَجْزِىَ ٱلَّذِينَ أَحْسَنُوا۟ بِٱلْحُسْنَى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And to Allāh belongs whatever is in the heavens and whatever is in the earth - that He may recompense those who do evil with [the penalty of] what they have done and recompense those who do good with the best [reward] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "To Allah belongs all that is in the heavens and all that is on earth, so that He may recompense the evildoers for what they did, and reward those who do good with the best reward[1],",
+          "footnotes": "[1] i.e., Paradise."
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "ٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌ فِى بُطُونِ أُمَّهَٰتِكُمْ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those who avoid major sins and shameful acts, except for minor lapses. Indeed, your Lord is ample in forgiveness. He knows you best, when He created you from the earth[1] and when you were fetuses in the wombs of your mothers[2]. So do not claim purity for yourselves, for He knows best who is truly righteous.",
+          "footnotes": "[1] i.e., created your father, Adam.\n [2] See footnote 31:34."
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen the one who turned away",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you seen the one who turned away [from Islam],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَأَعْطَىٰ قَلِيلًا وَأَكْدَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And gave a little and [then] refrained?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who gave a little, and then stopped?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "أَعِندَهُۥ عِلْمُ ٱلْغَيْبِ فَهُوَ يَرَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Does he have knowledge of the unseen, so he sees?[1571]",
+          "footnotes": "[1571] Knows that his provision will be exhausted if he spends on the poor, while Allāh (subḥānahu wa taʿālā) has promised otherwise."
+        },
+        "english_rwwad": {
+          "text": "Does he have knowledge of the unseen, so he has insight[1]?",
+          "footnotes": "[1] i.e., the knowledge that his wealth will be exhausted if he spends on the poor, while Allah has promised that it nourishes wealth."
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or has he not been informed of what was in the scriptures of Moses",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Or has he not been informed of what is in the Scriptures of Moses,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [of] Abraham, who fulfilled [his obligations] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and of Abraham, who fulfilled his duty?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That no bearer of burdens will bear the burden of another",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that no bearer of burden will bear the burden of another,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that there is not for man except that [good] for which he strives",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that man will have nothing except what he strives for,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that his effort is going to be seen -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that his efforts will be examined,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then he will be recompensed for it with the fullest recompense -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then he will be recompensed in full,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that to your Lord is the finality",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that to your Lord is the final return,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that it is He who makes [one] laugh and weep",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that He is the One Who makes people laugh and weep[1],",
+          "footnotes": "[1] i.e., brings happiness or sadness to people."
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "وَأَنَّهُۥ هُوَ أَمَاتَ وَأَحْيَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that it is He who causes death and gives life",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that He is the One Who causes death and gives life,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "وَأَنَّهُۥ خَلَقَ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that He creates the two mates - the male and female -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that He created the pairs, male and female,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "مِن نُّطْفَةٍ إِذَا تُمْنَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "From a sperm-drop when it is emitted",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "from a drop of sperm when it is emitted,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "وَأَنَّ عَلَيْهِ ٱلنَّشْأَةَ ٱلْأُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that [incumbent] upon Him is the other [i.e., next] creation.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and it is upon Him to bring about the second creation,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that it is He who enriches and suffices",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that He is the One Who enriches and bestows wealth,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that it is He who is the Lord of Sirius[1572]",
+          "footnotes": "[1572] A star worshipped by some of the pagan Arabs."
+        },
+        "english_rwwad": {
+          "text": "and that He is the Lord of Sirius[1],",
+          "footnotes": "[1] i.e., a star worshiped by some pagans before Islam."
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "وَأَنَّهُۥٓ أَهْلَكَ عَادًا ٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And that He destroyed the first [people of] ʿAad",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that He destroyed the earlier ‘Ād[1],",
+          "footnotes": "[1] i.e., the people of Prophet Hūd."
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "وَثَمُودَا۟ فَمَآ أَبْقَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Thamūd - and He did not spare [them] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and Thamūd[1], sparing none,",
+          "footnotes": "[1] i.e., the people of Prophet Sālih, who are called second Ād."
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "وَقَوْمَ نُوحٍ مِّن قَبْلُ إِنَّهُمْ كَانُوا۟ هُمْ أَظْلَمَ وَأَطْغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the people of Noah before. Indeed, it was they who were [even] more unjust and oppressing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and [He destroyed] the people of Noah before them; they were indeed more wicked and more rebellious.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 53,
+      "arabicText": "وَٱلْمُؤْتَفِكَةَ أَهْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the overturned towns[1573] He hurled down",
+          "footnotes": "[1573] Whose inhabitants defied Prophet Lot."
+        },
+        "english_rwwad": {
+          "text": "And He toppled the cities[1] upside down,",
+          "footnotes": "[1] Of Sodom and Gomorrah whose dwellers defied Prophet Lot (عليه السلام)."
+        }
+      }
+    },
+    {
+      "number": 54,
+      "arabicText": "فَغَشَّىٰهَا مَا غَشَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And covered them by that which He covered.[1574]",
+          "footnotes": "[1574] i.e., a rain of stones."
+        },
+        "english_rwwad": {
+          "text": "and they were utterly covered [by stones][1].",
+          "footnotes": "[1] They were rained by stones."
+        }
+      }
+    },
+    {
+      "number": 55,
+      "arabicText": "فَبِأَىِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then which of the favors of your Lord do you doubt?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then which of the favors of your Lord do you doubt?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 56,
+      "arabicText": "هَٰذَا نَذِيرٌ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "This [Prophet (ﷺ)] is a warner from [i.e., like] the former warners.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This [Prophet] is a warner like the earlier warners.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 57,
+      "arabicText": "أَزِفَتِ ٱلْـَٔازِفَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Approaching Day has approached.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The imminent Hour has drawn near;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 58,
+      "arabicText": "لَيْسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Of it, [from those] besides Allāh, there is no remover.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "none but Allah can disclose it.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 59,
+      "arabicText": "أَفَمِنْ هَٰذَا ٱلْحَدِيثِ تَعْجَبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then at this statement do you wonder?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do you find this discourse astonishing,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 60,
+      "arabicText": "وَتَضْحَكُونَ وَلَا تَبْكُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And you laugh and do not weep",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and you laugh [at it] and do not weep,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 61,
+      "arabicText": "وَأَنتُمْ سَٰمِدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "While you are proudly sporting?[1575]",
+          "footnotes": "[1575] Additional meanings are \"singing [with expanded chest],\" \"heedless,\" or \"lost in vain amusements.\""
+        },
+        "english_rwwad": {
+          "text": "while you are heedlessly lost in amusement?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 62,
+      "arabicText": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟",
+      "translations": {
+        "english_saheeh": {
+          "text": "So prostrate to Allāh and worship [Him].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So prostrate to Allah and worship [Him].",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

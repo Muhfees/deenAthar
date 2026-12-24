@@ -1,0 +1,166 @@
+{
+  "number": 101,
+  "ayahCount": 11,
+  "arabicName": "القارعة",
+  "transliterationName": "Al-Qaari'a",
+  "englishName": "The Calamity",
+  "revelationType": "Meccan",
+  "revelationOrder": 30,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "ٱلْقَارِعَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Striking Calamity -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The Striking Calamity!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَا ٱلْقَارِعَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "What is the Striking Calamity?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is the Striking Calamity?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is the Striking Calamity?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what the Striking Calamity is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is the Day when people will be like moths, dispersed,[1975]",
+          "footnotes": "[1975] The people will be as such after having been expelled from their graves."
+        },
+        "english_rwwad": {
+          "text": "On that Day people will be like scattered moths[1],",
+          "footnotes": "[1] After having been thrown out of their graves."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the mountains will be like wool, fluffed up.[1976]",
+          "footnotes": "[1976] i.e., beginning to disintegrate."
+        },
+        "english_rwwad": {
+          "text": "and the mountains will be like carded wool[1].",
+          "footnotes": "[1] As they disintegrate."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then as for one whose scales are heavy [with good deeds],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then as for the one whose scales of good deeds are heavy",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will be in a pleasant life.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "he will have a pleasant life[1].",
+          "footnotes": "[1] In Paradise."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But as for one whose scales are light,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But as for the one whose scales of good deeds are light,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "فَأُمُّهُۥ هَاوِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "His refuge[1977] will be an abyss.[1978]",
+          "footnotes": "[1977] Literally, \"mother\" (a man's original refuge) , which will envelop him as in an embrace.\n[1978] i.e., the pit of Hellfire."
+        },
+        "english_rwwad": {
+          "text": "his abode will be the abyss[1].",
+          "footnotes": "[1] Hāwiyah: the pit of Hellfire."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what that is?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And how do you know what it is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "نَارٌ حَامِيَةٌۢ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is a Fire, intensely hot.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is a Blazing Fire.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

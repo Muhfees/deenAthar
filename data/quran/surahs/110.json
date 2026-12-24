@@ -1,0 +1,54 @@
+{
+  "number": 110,
+  "ayahCount": 3,
+  "arabicName": "النصر",
+  "transliterationName": "An-Nasr",
+  "englishName": "Divine Support",
+  "revelationType": "Medinan",
+  "revelationOrder": 114,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the victory of Allāh has come and the conquest,[2005]",
+          "footnotes": "[2005] The conquest of Makkah."
+        },
+        "english_rwwad": {
+          "text": "When there comes Allah’s help and the conquest[1],",
+          "footnotes": "[1] i.e., the conquest of Makkah."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And you see the people entering into the religion of Allāh in multitudes,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and you see people entering Allah’s religion in multitudes,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.[2006]",
+          "footnotes": "[2006] Refer to footnote of 2:37."
+        },
+        "english_rwwad": {
+          "text": "then glorify your Lord with praise, and ask His forgiveness. Indeed, He is ever Accepting of Repentance.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

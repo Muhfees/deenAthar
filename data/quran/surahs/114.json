@@ -1,0 +1,96 @@
+{
+  "number": 114,
+  "ayahCount": 6,
+  "arabicName": "الناس",
+  "transliterationName": "An-Naas",
+  "englishName": "Mankind",
+  "revelationType": "Meccan",
+  "revelationOrder": 21,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Say, \"I seek refuge in the Lord of mankind,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Say, “I seek refuge with the Lord of mankind,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَلِكِ ٱلنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Sovereign of mankind,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the Sovereign of mankind[1],",
+          "footnotes": "[1] i.e., the King of mankind."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "إِلَٰهِ ٱلنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The God of mankind,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the God of mankind,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "From the evil of the retreating whisperer[2016] -",
+          "footnotes": "[2016] i.e., a devil who makes evil suggestions to man but disappears when one remembers Allāh."
+        },
+        "english_rwwad": {
+          "text": "from the harm of the retreating whisperer[1],",
+          "footnotes": "[1] Which disappears when one remembers Allah."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who whispers [evil] into the breasts of mankind -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who whispers into the hearts of mankind,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "From among the jinn and mankind.\"[2017]",
+          "footnotes": "[2017] Evil prompters may be from men as well as from jinn."
+        },
+        "english_rwwad": {
+          "text": "from among jinn and mankind[1].”",
+          "footnotes": "[1] Evil prompters and whisperers can be from jinn or from men."
+        }
+      }
+    }
+  ]
+}

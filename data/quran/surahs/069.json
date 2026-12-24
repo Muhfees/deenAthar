@@ -1,0 +1,740 @@
+{
+  "number": 69,
+  "ayahCount": 52,
+  "arabicName": "الحاقة",
+  "transliterationName": "Al-Haaqqa",
+  "englishName": "The Reality",
+  "revelationType": "Meccan",
+  "revelationOrder": 78,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "ٱلْحَآقَّةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Inevitable Reality -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The Inevitable Hour!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَا ٱلْحَآقَّةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "What is the Inevitable Reality?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is the Inevitable Hour?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is the Inevitable Reality?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what the Inevitable Hour is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Thamūd and ‘Ād denied the Striking Calamity [of the Hour][1].",
+          "footnotes": "[1] The Striking Calamity is one of the names of the Day of Judgment."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So as for Thamūd, they were destroyed by the overpowering [blast].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "As for Thamūd, they were destroyed by a dreadful blast.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "وَأَمَّا عَادٌ فَأُهْلِكُوا۟ بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And as for ʿAad, they were destroyed by a screaming,[1737] violent wind",
+          "footnotes": "[1737] Or \"cold.\""
+        },
+        "english_rwwad": {
+          "text": "And as for ‘Ād, they were destroyed by a furious windstorm[1]",
+          "footnotes": "[1] Or by a cold windstorm."
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Which He [i.e., Allāh] imposed upon them for seven nights and eight days in succession, so you would see the people therein fallen as if they were hollow trunks of palm trees.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then do you see of them any remains?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do you see any trace of them now?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَجَآءَ فِرْعَوْنُ وَمَن قَبْلَهُۥ وَٱلْمُؤْتَفِكَٰتُ بِٱلْخَاطِئَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And there came Pharaoh and those before him and the overturned cities[1738] with sin.",
+          "footnotes": "[1738] Those to which Lot was sent (see 11:82-83) or generally, all cities which were destroyed due to their denial of a messenger from Allāh."
+        },
+        "english_rwwad": {
+          "text": "Also, Pharaoh and those who came before him, and the overturned cities [of Lot] committed the grave sin,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "فَعَصَوْا۟ رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةً رَّابِيَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they disobeyed the messenger of their Lord, so He seized them with a seizure exceeding [in severity].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "each disobeying the messenger of their Lord, so He seized them with a severe punishment.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَٰكُمْ فِى ٱلْجَارِيَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, when the water overflowed, We carried you [i.e., your ancestors] in the sailing ship[1739]",
+          "footnotes": "[1739] Which was constructed by Noah."
+        },
+        "english_rwwad": {
+          "text": "Indeed, when the floodwater overflowed, We carried you [O humans] in the sailing Ark[1],",
+          "footnotes": "[1] Which was made by Noah with Allah’s command."
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "لِنَجْعَلَهَا لَكُمْ تَذْكِرَةً وَتَعِيَهَآ أُذُنٌ وَٰعِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That We might make it for you a reminder and [that] a conscious ear would be conscious of it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so that We might make it a reminder for you, and that attentive ears may take heed.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then when the Horn is blown with one blast",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then when the Trumpet is blown with a single blast,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَحُمِلَتِ ٱلْأَرْضُ وَٱلْجِبَالُ فَدُكَّتَا دَكَّةً وَٰحِدَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the earth and the mountains are lifted and leveled with one blow [i.e., stroke] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the earth and mountains are lifted up and crushed with a single blow,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "فَيَوْمَئِذٍ وَقَعَتِ ٱلْوَاقِعَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then on that Day, the Occurrence [i.e., Resurrection] will occur,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "on that Day the Inevitable Event will occur.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍ وَاهِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the heaven will split [open], for that Day it is infirm.[1740]",
+          "footnotes": "[1740] i.e., weak, enfeebled and unstable."
+        },
+        "english_rwwad": {
+          "text": "And the sky will split asunder and will be frail[1] on that Day,",
+          "footnotes": "[1] i.e., weak and unstable."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَٰنِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the angels are at its edges. And there will bear the Throne of your Lord above them, that Day, eight [of them].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "with the angels on all its sides, and on that Day, eight [mighty angels] will bear the Throne of your Lord above them.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That Day, you will be exhibited [for judgement]; not hidden among you is anything concealed.[1741]",
+          "footnotes": "[1741] i.e., any person or any secret you might attempt to conceal."
+        },
+        "english_rwwad": {
+          "text": "On that Day, you will be brought forth [before Allah], and none of your secrets will remain hidden.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَٰبِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So as for he who is given his record in his right hand, he will say, \"Here, read my record!",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "As for the one who is given his Record in his right hand, he will say, “Here is my Record, read it!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "إِنِّى ظَنَنتُ أَنِّى مُلَٰقٍ حِسَابِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, I was certain that I would be meeting my account.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I was sure that I would meet my reckoning.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So he will be in a pleasant life -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So he will be in a pleasant life,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "فِى جَنَّةٍ عَالِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In an elevated garden,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "in a lofty garden,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "قُطُوفُهَا دَانِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Its [fruit] to be picked hanging near.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "with clustered fruit within his reach.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَآ أَسْلَفْتُمْ فِى ٱلْأَيَّامِ ٱلْخَالِيَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[They will be told], \"Eat and drink in satisfaction for what you put forth[1742] in the days past.\"",
+          "footnotes": "[1742] Literally, \"advanced\" in anticipation of reward in the Hereafter."
+        },
+        "english_rwwad": {
+          "text": "[They will be told,] “Eat and drink joyfully for what you did[1] in the days gone by.”",
+          "footnotes": "[1] Lit., \"advanced\" anticipating the reward in the Hereafter."
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيْتَنِى لَمْ أُوتَ كِتَٰبِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But as for he who is given his record in his left hand, he will say, \"Oh, I wish I had not been given my record",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "وَلَمْ أَدْرِ مَا حِسَابِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And had not known what is my account.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "nor had I known anything of my reckoning!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "يَٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "I wish it [i.e., my death] had been the decisive one.[1743]",
+          "footnotes": "[1743] i.e., ending life rather than being the gateway to eternal life."
+        },
+        "english_rwwad": {
+          "text": "Would that it [i.e., death] had been the end of me[1]!",
+          "footnotes": "[1] Rather than a gateway to eternal life."
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "My wealth has not availed me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "My wealth has been of no avail to me.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "هَلَكَ عَنِّى سُلْطَٰنِيَهْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Gone from me is my authority.\"[1744]",
+          "footnotes": "[1744] i.e., I have no valid excuse to stand on."
+        },
+        "english_rwwad": {
+          "text": "My authority has vanished[1].”",
+          "footnotes": "[1] i.e., I have no valid argument or authority today."
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "خُذُوهُ فَغُلُّوهُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh will say], \"Seize him and shackle him.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[It will be said,] “Seize him and shackle him,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "ثُمَّ ٱلْجَحِيمَ صَلُّوهُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then into Hellfire drive him.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then make him burn in the Blazing Fire,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "ثُمَّ فِى سِلْسِلَةٍ ذَرْعُهَا سَبْعُونَ ذِرَاعًا فَٱسْلُكُوهُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then into a chain whose length is seventy cubits insert him.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then tie him up with a chain seventy cubits long.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, he did not used to believe in Allāh, the Most Great,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "For he did not believe in Allah, the Most Great,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor did he encourage the feeding of the poor.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "nor did he encourage feeding the needy.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "فَلَيْسَ لَهُ ٱلْيَوْمَ هَٰهُنَا حَمِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So there is not for him here this Day any devoted friend",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So Today he will have no close friend here,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor any food except from the discharge of wounds;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "nor any food except the discharge of wounds,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَٰطِـُٔونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "None will eat it except the sinners.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "none will eat it except the sinners.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So I swear by what you see",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I swear by what you can see",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "وَمَا لَا تُبْصِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what you do not see",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and what you cannot see!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[That] indeed, it [i.e., the Qur’ān] is the word of a noble Messenger.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, this is the word of a noble Messenger[1],",
+          "footnotes": "[1] i.e., recited by Prophet Muhammad (ﷺ)."
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "وَمَا هُوَ بِقَوْلِ شَاعِرٍ قَلِيلًا مَّا تُؤْمِنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And it is not the word of a poet; little do you believe.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and it is not the word of a poet; little do you believe!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "وَلَا بِقَوْلِ كَاهِنٍ قَلِيلًا مَّا تَذَكَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor the word of a soothsayer; little do you remember.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Nor is it the word of a soothsayer; little do you take heed!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It is] a revelation from the Lord of the worlds.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is a revelation from the Lord of the worlds.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ ٱلْأَقَاوِيلِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if he [i.e., Muḥammad] had made up about Us some [false] sayings,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "If he had falsely attributed something to Us,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "لَأَخَذْنَا مِنْهُ بِٱلْيَمِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We would have seized him by the right hand;[1745]",
+          "footnotes": "[1745] Another interpretation is \"by [Our] right hand,\" i.e., Allāh would have exacted revenge with might and power."
+        },
+        "english_rwwad": {
+          "text": "We would have surely seized him by the right hand[1],",
+          "footnotes": "[1] Or \"by [Our] Right Hand,\" i.e., Allah would have surely exacted revenge with might and power."
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then We would have cut from him the aorta.[1746]",
+          "footnotes": "[1746] Causing immediate death."
+        },
+        "english_rwwad": {
+          "text": "then severed his aorta[1],",
+          "footnotes": "[1] i.e., his life artery of the heart; causing immediate death."
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "فَمَا مِنكُم مِّنْ أَحَدٍ عَنْهُ حَٰجِزِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And there is no one of you who could prevent [Us] from him.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and none of you could have rescued him.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "وَإِنَّهُۥ لَتَذْكِرَةٌ لِّلْمُتَّقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, it [i.e., the Qur’ān] is a reminder for the righteous.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This [Qur’an] is indeed a reminder for those who are righteous.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "وَإِنَّا لَنَعْلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, We know that among you are deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We surely know that some of you are deniers,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "وَإِنَّهُۥ لَحَسْرَةٌ عَلَى ٱلْكَٰفِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, it will be [a cause of] regret upon the disbelievers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and it[1] will certainly be a source of regret for the disbelievers.",
+          "footnotes": "[1] i.e., denying this Qur’an."
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, it is the truth of certainty.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And this[1] is indeed the absolute truth.",
+          "footnotes": "[1] i.e., this Qur’an."
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So exalt the name of your Lord, the Most Great.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So glorify the name of your Lord, the Most Great.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "number": 51,
+  "ayahCount": 60,
+  "arabicName": "الذاريات",
+  "transliterationName": "Adh-Dhaariyat",
+  "englishName": "The Winnowing Winds",
+  "revelationType": "Meccan",
+  "revelationOrder": 67,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلذَّٰرِيَٰتِ ذَرْوًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "By the [winds] scattering [dust], dispersing [it]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By the winds that scatter [dust],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "فَٱلْحَٰمِلَٰتِ وِقْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the [clouds] carrying a load [of water]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the clouds carrying loads of water,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "فَٱلْجَٰرِيَٰتِ يُسْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the ships sailing with ease",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the ships that sail with ease,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "فَٱلْمُقَسِّمَٰتِ أَمْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the [angels] apportioning [each] matter,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the angels who distribute [affairs] by His command.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "إِنَّمَا تُوعَدُونَ لَصَادِقٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, what you are promised is true.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, what you are promised is true,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "وَإِنَّ ٱلدِّينَ لَوَٰقِعٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, the recompense is to occur.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the Judgment will surely come to pass.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَٱلسَّمَآءِ ذَاتِ ٱلْحُبُكِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "By the heaven containing pathways,[1535]",
+          "footnotes": "[1535] Explained as tracks, layers or orbits."
+        },
+        "english_rwwad": {
+          "text": "By the heaven with its pathways[1],",
+          "footnotes": "[1] i.e., tracks or orbits."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "إِنَّكُمْ لَفِى قَوْلٍ مُّخْتَلِفٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, you are in differing speech.[1536]",
+          "footnotes": "[1536] About Prophet Muḥammad (ﷺ) and the Qur’ān."
+        },
+        "english_rwwad": {
+          "text": "Indeed, you [Makkans] have conflicting views[1].",
+          "footnotes": "[1] Concerning the Prophet (ﷺ) and the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "يُؤْفَكُ عَنْهُ مَنْ أُفِكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Deluded away from it [i.e., the Qur’ān] is he who is deluded.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He who is diverted from it is destined to be diverted.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "قُتِلَ ٱلْخَرَّٰصُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Destroyed are the misinformers[1537]",
+          "footnotes": "[1537] Or \"May they be destroyed\" or \"cursed.\""
+        },
+        "english_rwwad": {
+          "text": "Doomed[1] are those who base their beliefs on conjecture,",
+          "footnotes": "[1] May they be destroyed."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "ٱلَّذِينَ هُمْ فِى غَمْرَةٍ سَاهُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who are within a flood [of confusion] and heedless.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those who are heedless, steeped in ignorance.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "يَسْـَٔلُونَ أَيَّانَ يَوْمُ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They ask, \"When is the Day of Recompense?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They ask [mockingly], “When is the Day of Judgment?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "يَوْمَ هُمْ عَلَى ٱلنَّارِ يُفْتَنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It is] the Day they will be tormented over the Fire",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is the Day when they will be punished by the Fire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "ذُوقُوا۟ فِتْنَتَكُمْ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تَسْتَعْجِلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[And will be told], \"Taste your torment. This is that for which you were impatient.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[It will be said], “Taste your punishment! This is what you were seeking to hasten.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّٰتٍ وَعُيُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the righteous will be among gardens and springs,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the righteous will be in gardens and springs,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "ءَاخِذِينَ مَآ ءَاتَىٰهُمْ رَبُّهُمْ إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُحْسِنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Accepting what their Lord has given them. Indeed, they were before that doers of good.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "receiving what their Lord will give them, for they were indeed doers of good beforehand.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "كَانُوا۟ قَلِيلًا مِّنَ ٱلَّيْلِ مَا يَهْجَعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They used to sleep but little of the night,[1538]",
+          "footnotes": "[1538] i.e., spending a portion of the night in prayer and supplication."
+        },
+        "english_rwwad": {
+          "text": "They used to sleep only a little at night[1],",
+          "footnotes": "[1] i.e., spending most of the night in prayer, reciting the Qur’an, and in supplication."
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in the hours before dawn they would ask forgiveness,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and before dawn they would seek forgiveness[1],",
+          "footnotes": "[1] Supererogatory prayers and supplications are recommended before dawn."
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And from their properties was [given] the right of the [needy] petitioner and the deprived.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and in their wealth, there was a share for the beggar and the destitute.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَفِى ٱلْأَرْضِ ءَايَٰتٌ لِّلْمُوقِنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And on the earth are signs for the certain [in faith]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "On earth there are signs for those who are certain in faith,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "وَفِىٓ أَنفُسِكُمْ أَفَلَا تُبْصِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in yourselves. Then will you not see?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and also in your own selves. Do you not see?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "وَفِى ٱلسَّمَآءِ رِزْقُكُمْ وَمَا تُوعَدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in the heaven is your provision and whatever you are promised.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And in the heaven is your provision and all that you are promised.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "فَوَرَبِّ ٱلسَّمَآءِ وَٱلْأَرْضِ إِنَّهُۥ لَحَقٌّ مِّثْلَ مَآ أَنَّكُمْ تَنطِقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then by the Lord of the heaven and earth, indeed, it is truth - just as [sure as] it is that you are speaking.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By the Lord of the heaven and earth, this [resurrection] is certainly as true as the fact that you can speak.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "هَلْ أَتَىٰكَ حَدِيثُ ضَيْفِ إِبْرَٰهِيمَ ٱلْمُكْرَمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Has there reached you the story of the honored guests of Abraham?[1539] -",
+          "footnotes": "[1539] Who were angels given honored positions by Allāh."
+        },
+        "english_rwwad": {
+          "text": "Has there come to you the story of Abraham’s honored guests[1]?",
+          "footnotes": "[1] Honorable angels with Allah."
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "إِذْ دَخَلُوا۟ عَلَيْهِ فَقَالُوا۟ سَلَٰمًا قَالَ سَلَٰمٌ قَوْمٌ مُّنكَرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When they entered upon him and said, \"[We greet you with] peace.\" He answered, \"[And upon you] peace; [you are] a people unknown.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When they came to him and said, “Peace.” He said, “Upon you be peace.” [saying to himself] “Unknown people!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "فَرَاغَ إِلَىٰٓ أَهْلِهِۦ فَجَآءَ بِعِجْلٍ سَمِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then he went to his family and came with a fat [roasted] calf.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then he went quickly to his household, and came with a fat [roasted] calf,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "فَقَرَّبَهُۥٓ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And placed it near them; he said, \"Will you not eat?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and placed it before them and said, “Will you not eat?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "فَأَوْجَسَ مِنْهُمْ خِيفَةً قَالُوا۟ لَا تَخَفْ وَبَشَّرُوهُ بِغُلَٰمٍ عَلِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he felt from them apprehension.[1540] They said, \"Fear not,\" and gave him good tidings of a learned boy.",
+          "footnotes": "[1540] See footnote to 11:70."
+        },
+        "english_rwwad": {
+          "text": "He felt fear of them within himself[1]. They said, “Do not be afraid,” and gave him glad tidings of a knowledgeable son.",
+          "footnotes": "[1] In their culture, if a guest refused to eat the food provided, it was considered a sign of ill will. See footnote 11:70."
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "فَأَقْبَلَتِ ٱمْرَأَتُهُۥ فِى صَرَّةٍ فَصَكَّتْ وَجْهَهَا وَقَالَتْ عَجُوزٌ عَقِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his wife approached with a cry [of alarm] and struck her face and said, \"[I am] a barren old woman!\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "His wife came forward with a loud cry, and struck her face [in astonishment] and said, “[I am] a barren old woman!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "قَالُوا۟ كَذَٰلِكِ قَالَ رَبُّكِ إِنَّهُۥ هُوَ ٱلْحَكِيمُ ٱلْعَلِيمُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Thus has said your Lord; indeed, He is the Wise, the Knowing.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “This is what your Lord said. Indeed, He is the All-Wise, the All-Knowing.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "قَالَ فَمَا خَطْبُكُمْ أَيُّهَا ٱلْمُرْسَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Abraham] said, \"Then what is your business [here], O messengers?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Abraham said, “Then what is your mission, O messengers?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "قَالُوٓا۟ إِنَّآ أُرْسِلْنَآ إِلَىٰ قَوْمٍ مُّجْرِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Indeed, we have been sent to a people of criminals[1541]",
+          "footnotes": "[1541] i.e., those who defied Lot (upon him be peace)."
+        },
+        "english_rwwad": {
+          "text": "They said, “We have been sent to a wicked people,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "لِنُرْسِلَ عَلَيْهِمْ حِجَارَةً مِّن طِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To send down upon them stones of clay,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "to send down upon them stones of clay,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "مُّسَوَّمَةً عِندَ رَبِّكَ لِلْمُسْرِفِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Marked in the presence of your Lord for the transgressors.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "marked by your Lord for the transgressors.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So We brought out whoever was in them [i.e., the cities] of the believers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We brought out those believers who were there,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "فَمَا وَجَدْنَا فِيهَا غَيْرَ بَيْتٍ مِّنَ ٱلْمُسْلِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We found not within them other than a [single] house of Muslims.[1542]",
+          "footnotes": "[1542] i.e., Lot and his family, excepting his wife."
+        },
+        "english_rwwad": {
+          "text": "but We only found in it one Muslim household[1].",
+          "footnotes": "[1] Lot's family except his wife."
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "وَتَرَكْنَا فِيهَآ ءَايَةً لِّلَّذِينَ يَخَافُونَ ٱلْعَذَابَ ٱلْأَلِيمَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We left therein a sign for those who fear the painful punishment.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We left there a sign[1] for those who fear the painful punishment.",
+          "footnotes": "[1] i.e., the ruins of Sodom or the Dead Sea in Palestine, as a lesson for people."
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "وَفِى مُوسَىٰٓ إِذْ أَرْسَلْنَٰهُ إِلَىٰ فِرْعَوْنَ بِسُلْطَٰنٍ مُّبِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in Moses [was a sign], when We sent him to Pharaoh with clear authority.[1543]",
+          "footnotes": "[1543] i.e., evidences."
+        },
+        "english_rwwad": {
+          "text": "And [there is a sign in the story of] Moses when We sent him to Pharaoh with compelling proofs,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "فَتَوَلَّىٰ بِرُكْنِهِۦ وَقَالَ سَٰحِرٌ أَوْ مَجْنُونٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But he turned away with his supporters and said, \"A magician or a madman.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But he and his supporters turned away, and he said about [Moses], “A magician or a madman!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "فَأَخَذْنَٰهُ وَجُنُودَهُۥ فَنَبَذْنَٰهُمْ فِى ٱلْيَمِّ وَهُوَ مُلِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So We took him and his soldiers and cast them into the sea, and he was blameworthy.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So We seized him and his soldiers and cast them into the sea while he was blameworthy[1].",
+          "footnotes": "[1] For his disbelief and arrogance."
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "وَفِى عَادٍ إِذْ أَرْسَلْنَا عَلَيْهِمُ ٱلرِّيحَ ٱلْعَقِيمَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in ʿAad [was a sign], when We sent against them the barren wind.[1544]",
+          "footnotes": "[1544] Barren of any benefit, i.e., evil."
+        },
+        "english_rwwad": {
+          "text": "And [there is a sign in the story of] ‘Ād, when We sent against them the devastating barren wind[1].",
+          "footnotes": "[1] Devoid of all goodness such as carrying rain or fertilizing trees."
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "مَا تَذَرُ مِن شَىْءٍ أَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَٱلرَّمِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It left nothing of what it came upon but that it made it like disintegrated ruins.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It spared nothing it came upon except that it reduced it to ruin and decay.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "وَفِى ثَمُودَ إِذْ قِيلَ لَهُمْ تَمَتَّعُوا۟ حَتَّىٰ حِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And in Thamūd, when it was said to them, \"Enjoy yourselves for a time.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And [there is a sign in the story of] Thamūd, when they were told, “Enjoy yourselves for a while[1].”",
+          "footnotes": "[1] i.e., only three days. See 11:65."
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "فَعَتَوْا۟ عَنْ أَمْرِ رَبِّهِمْ فَأَخَذَتْهُمُ ٱلصَّٰعِقَةُ وَهُمْ يَنظُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But they were insolent toward the command of their Lord, so the thunderbolt seized them while they were looking on.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But they rebelled against the command of their Lord, so the thunderbolt seized them, while they were looking on.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "فَمَا ٱسْتَطَٰعُوا۟ مِن قِيَامٍ وَمَا كَانُوا۟ مُنتَصِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they were unable to arise, nor could they defend themselves.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They could not withstand it, nor could they ward it off.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "وَقَوْمَ نُوحٍ مِّن قَبْلُ إِنَّهُمْ كَانُوا۟ قَوْمًا فَٰسِقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [We destroyed] the people of Noah before; indeed, they were a people defiantly disobedient.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And the people of Noah [were also destroyed] before them. They were indeed a rebellious people.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "وَٱلسَّمَآءَ بَنَيْنَٰهَا بِأَيْي۟دٍ وَإِنَّا لَمُوسِعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the heaven We constructed with strength,[1545] and indeed, We are [its] expander.",
+          "footnotes": "[1545] Literally, \"hands.\""
+        },
+        "english_rwwad": {
+          "text": "We built heaven with might[1], and We are indeed expanding it.",
+          "footnotes": "[1] ’Ayd does not mean \"hands\" here. This is not from the verses of Allah’s attributes, for Allah Almighty did not add it to Himself; i.e., He did not say, \"My ’ayd, or Our ’ayd\"."
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "وَٱلْأَرْضَ فَرَشْنَٰهَا فَنِعْمَ ٱلْمَٰهِدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the earth We have spread out, and excellent is the preparer.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We spread out the earth. How well did We smooth it out[1]!",
+          "footnotes": "[1] The earth was spread out to accommodate the creatures. Its spherical shape is mentioned in 39:5."
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "وَمِن كُلِّ شَىْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And of all things We created two mates [i.e., counterparts]; perhaps you will remember.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We have created everything in pairs[1], so that you may take heed.",
+          "footnotes": "[1] Such as day and night, male and female, light and darkness, sweet and bitter, hot and cold, etc."
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "فَفِرُّوٓا۟ إِلَى ٱللَّهِ إِنِّى لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So flee to Allāh.[1546] Indeed, I am to you from Him a clear warner.",
+          "footnotes": "[1546] i.e., turn to Allāh and take refuge in Him from disbelief and sin, thereby escaping His punishment."
+        },
+        "english_rwwad": {
+          "text": "[Say, O Prophet], “So flee to Allah[1]. Indeed, I am a clear warner to you from Him.",
+          "footnotes": "[1] From His punishment to His reward by shunning disbelief and sin and by obeying Him."
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "وَلَا تَجْعَلُوا۟ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ إِنِّى لَكُم مِّنْهُ نَذِيرٌ مُّبِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And do not make [as equal] with Allāh another deity. Indeed, I am to you from Him a clear warner.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And do not set up another god with Allah. Indeed, I am a clear warner to you from Him.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "كَذَٰلِكَ مَآ أَتَى ٱلَّذِينَ مِن قَبْلِهِم مِّن رَّسُولٍ إِلَّا قَالُوا۟ سَاحِرٌ أَوْ مَجْنُونٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Similarly, there came not to those before them any messenger except that they said, \"A magician or a madman.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Likewise, no messenger came to those before them without being told: “A magician, or a madman!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 53,
+      "arabicText": "أَتَوَاصَوْا۟ بِهِۦ بَلْ هُمْ قَوْمٌ طَاغُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did they suggest it to them?[1547] Rather, they [themselves] are a transgressing people.",
+          "footnotes": "[1547] i.e., Did the former disbelievers pass on these words to the Makkans so that they repeat the same expressions?"
+        },
+        "english_rwwad": {
+          "text": "Did they suggest this to one another[1]? Rather, they are a transgressing people.",
+          "footnotes": "[1] i.e., Did the previous disbelievers pass these false allegations on to the pagans of Makkah, so they repeat their words?"
+        }
+      }
+    },
+    {
+      "number": 54,
+      "arabicText": "فَتَوَلَّ عَنْهُمْ فَمَآ أَنتَ بِمَلُومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So leave them, [O Muḥammad], for you are not to be blamed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So turn away from them [O Prophet], for you are not to blame[1].",
+          "footnotes": "[1] After you have delivered the message."
+        }
+      }
+    },
+    {
+      "number": 55,
+      "arabicText": "وَذَكِّرْ فَإِنَّ ٱلذِّكْرَىٰ تَنفَعُ ٱلْمُؤْمِنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And remind, for indeed, the reminder benefits the believers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But keep reminding them, for reminding benefits the believers.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 56,
+      "arabicText": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And I did not create the jinn and mankind except to worship Me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I have not created the jinn and mankind except to worship Me.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 57,
+      "arabicText": "مَآ أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَآ أُرِيدُ أَن يُطْعِمُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "I do not want from them any provision, nor do I want them to feed Me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I seek no provision from them, nor do I want them to feed Me.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 58,
+      "arabicText": "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلْقُوَّةِ ٱلْمَتِينُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it is Allāh who is the [continual] Provider,[1548] the firm possessor of strength.",
+          "footnotes": "[1548] Providing everything required by His creations during their decreed existence. His provision includes guidance."
+        },
+        "english_rwwad": {
+          "text": "Indeed, it is Allah Who is the All-Provider[1], Lord of Power, the Most Firm.",
+          "footnotes": "[1] He provides His creatures with everything they need. Among His provisions is guidance."
+        }
+      }
+    },
+    {
+      "number": 59,
+      "arabicText": "فَإِنَّ لِلَّذِينَ ظَلَمُوا۟ ذَنُوبًا مِّثْلَ ذَنُوبِ أَصْحَٰبِهِمْ فَلَا يَسْتَعْجِلُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, for those who have wronged is a portion [of punishment] like the portion of their companions [i.e., predecessors], so let them not impatiently urge Me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, those who do wrong will have a share [of punishment] like that of their predecessors, so let them not ask Me to hasten it.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 60,
+      "arabicText": "فَوَيْلٌ لِّلَّذِينَ كَفَرُوا۟ مِن يَوْمِهِمُ ٱلَّذِى يُوعَدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And woe to those who have disbelieved from their Day which they are promised.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So woe to those who disbelieve for [the punishment of] the Day which they are promised.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

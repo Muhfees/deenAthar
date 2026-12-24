@@ -1,0 +1,82 @@
+{
+  "number": 105,
+  "ayahCount": 5,
+  "arabicName": "الفيل",
+  "transliterationName": "Al-Fil",
+  "englishName": "The Elephant",
+  "revelationType": "Meccan",
+  "revelationOrder": 19,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you not considered, [O Muḥammad], how your Lord dealt with the companions of the elephant?[1992]",
+          "footnotes": "[1992] i.e., the army under the command of Abrahah al-Ashram which was accompanied by a huge elephant and came with the intention of destroying the Kaʿbah at Makkah."
+        },
+        "english_rwwad": {
+          "text": "Have you not seen how your Lord dealt with the people of the Elephant[1]?",
+          "footnotes": "[1] The army of Abrahah al-Ashram was accompanied by a huge elephant who came with the intention of demolishing the Ka‘bah."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did He not make their plan into misguidance?[1993]",
+          "footnotes": "[1993] Causing them to perish."
+        },
+        "english_rwwad": {
+          "text": "Did He not turn their scheme into a total loss[1]?",
+          "footnotes": "[1] Leading them to perish."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He sent against them birds in flocks,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He sent against them swarms of birds,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Striking them with stones of hard clay,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "pelting them with stones of baked clay,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He made them like eaten straw.[1994]",
+          "footnotes": "[1994] i.e., husks which have been chewed by cattle. This event took place in the year of the Prophet's birth."
+        },
+        "english_rwwad": {
+          "text": "leaving them like chewed-up chaff.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

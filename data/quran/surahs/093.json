@@ -1,0 +1,166 @@
+{
+  "number": 93,
+  "ayahCount": 11,
+  "arabicName": "الضحى",
+  "transliterationName": "Ad-Dhuhaa",
+  "englishName": "The Morning Hours",
+  "revelationType": "Meccan",
+  "revelationOrder": 11,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلضُّحَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "By the morning brightness",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By the morning sunlight,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the night when it covers with darkness,[1941]",
+          "footnotes": "[1941] And becomes still."
+        },
+        "english_rwwad": {
+          "text": "and by the night when it covers with darkness[1],",
+          "footnotes": "[1] And everything becomes still."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "your Lord has neither forsaken you [O Prophet] nor hated you;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the Hereafter is better for you than the first [life].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the Hereafter is better for you than the present life;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And your Lord is going to give you, and you will be satisfied.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and your Lord will certainly give you so much that you will be well pleased.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did He not find you an orphan and give [you] refuge?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Did He not find you an orphan then take good care of you?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He found you lost and guided [you],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Did He not find you unguided then guide you?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَوَجَدَكَ عَآئِلًا فَأَغْنَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He found you poor and made [you] self-sufficient.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Did He not find you in need then enrich you?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So as for the orphan, do not oppress [him].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So do not mistreat the orphan,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And as for the petitioner,[1942] do not repel [him].",
+          "footnotes": "[1942] Anyone who seeks aid or knowledge."
+        },
+        "english_rwwad": {
+          "text": "nor repulse the beggar[1];",
+          "footnotes": "[1] i.e., anyone in need who seeks help."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But as for the favor of your Lord, report [it].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and proclaim the favors of your Lord[1].",
+          "footnotes": "[1] i.e., be grateful to Allah by proclaiming the favors He has given you."
+        }
+      }
+    }
+  ]
+}

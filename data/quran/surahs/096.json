@@ -1,0 +1,278 @@
+{
+  "number": 96,
+  "ayahCount": 19,
+  "arabicName": "العلق",
+  "transliterationName": "Al-Alaq",
+  "englishName": "The Clot",
+  "revelationType": "Meccan",
+  "revelationOrder": 1,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Recite in the name of your Lord who created –",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Read in the name of your Lord Who created,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Created man from a clinging substance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "created man from a clinging clot.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Recite, and your Lord is the most Generous -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Read, and your Lord is the Most Generous,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who taught by the pen –",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Who taught by the pen,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Taught man that which he knew not.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "taught man what he did not know[1].",
+          "footnotes": "[1] These five verses (1-5) are the first ever verses revealed of the Qur’an. The Prophet (ﷺ) was retreating at a cave in the outskirts of Makkah when the angel Gabriel appeared before him, and ordered him to read. Since the Prophet (ﷺ) was unlettered, he would respond, “I cannot read.” Gabriel would then squeeze him tightly and order him again to read. Ultimately, Gabriel said to him: “Read in the name of your Lord …”."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! [But] indeed, man transgresses",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, man transgresses",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Because he sees himself self-sufficient.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when he deems himself to be self-sufficient.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, to your Lord is the return.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, to your Lord is the return.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen the one who forbids",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you seen the one who prevents[1]",
+          "footnotes": "[1] i.e., Abu Jahl was a pagan leader of the Makkah who was an arch-enemy of Islam."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "عَبْدًا إِذَا صَلَّىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A servant when he prays?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "a slave [of Allah] from praying[1]?",
+          "footnotes": "[1] Abu Jahl abused the Prophet (ﷺ) when he prayed in the Holy Mosque."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen if he is upon guidance",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What if this [slave] is rightly guided,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Or enjoins righteousness?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and enjoins righteousness?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen if he denies and turns away -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What if he [the forbidder] denies and turns away[1]?",
+          "footnotes": "[1] i.e., turns away from what the Prophet (ﷺ) brought. Does he not fear Allah?"
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Does he not know that Allāh sees?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Does he not know that Allah sees all?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! If he does not desist, We will surely drag him by the forelock[1952] –",
+          "footnotes": "[1952] It may also mean \"slap him\" or \"blacken his face at the forelock.\""
+        },
+        "english_rwwad": {
+          "text": "No indeed; if he does not desist, We will surely drag him by the forelock[1] –",
+          "footnotes": "[1] To the Hellfire."
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "نَاصِيَةٍ كَٰذِبَةٍ خَاطِئَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A lying, sinning forelock.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "a lying, sinful forelock[1].",
+          "footnotes": "[1] It alludes to the frontal lobe of the brain, where reasoning is processed."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "فَلْيَدْعُ نَادِيَهُۥ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then let him call his associates;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So let him call his associates;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "سَنَدْعُ ٱلزَّبَانِيَةَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We will call the angels of Hell.[1953]",
+          "footnotes": "[1953] Those who push the wicked into the Fire."
+        },
+        "english_rwwad": {
+          "text": "We will call the wardens of Hellfire[1].",
+          "footnotes": "[1] i.e., the coarse, rigorous, and harsh angels assigned for the Hellfire."
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Do not obey him. But prostrate and draw near [to Allāh].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "No indeed; do not obey him, but prostrate and draw near [to Allah].",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

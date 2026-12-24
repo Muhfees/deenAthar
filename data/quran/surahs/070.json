@@ -1,0 +1,628 @@
+{
+  "number": 70,
+  "ayahCount": 44,
+  "arabicName": "المعارج",
+  "transliterationName": "Al-Ma'aarij",
+  "englishName": "The Ascending Stairways",
+  "revelationType": "Meccan",
+  "revelationOrder": 79,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "سَأَلَ سَآئِلٌۢ بِعَذَابٍ وَاقِعٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A supplicant asked for a punishment bound to happen[1748]",
+          "footnotes": "[1748] In the Hereafter. Disbelievers had challenged the Prophet (ﷺ) by invoking Allāh to bring on His punishment. See 8:32."
+        },
+        "english_rwwad": {
+          "text": "A challenger asked for a punishment bound to come[1]",
+          "footnotes": "[1] In the Hereafter. The pagans of Makkah had challenged the Prophet (ﷺ) in ridicule by asking Allah to bring upon them His punishment. See 8:32."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "لِّلْكَٰفِرِينَ لَيْسَ لَهُۥ دَافِعٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To the disbelievers; of it there is no preventer.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "upon the disbelievers, which none can avert,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "مِّنَ ٱللَّهِ ذِى ٱلْمَعَارِجِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It is] from Allāh, owner of the ways of ascent.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "from Allah, Lord of the pathways of ascent,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "تَعْرُجُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ إِلَيْهِ فِى يَوْمٍ كَانَ مِقْدَارُهُۥ خَمْسِينَ أَلْفَ سَنَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The angels and the Spirit [i.e., Gabriel] will ascend to Him during a Day the extent of which is fifty thousand years.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "by which the angels and the Spirit[1] will ascend to Him on a Day[2] the length of which is fifty thousand years.",
+          "footnotes": "[1] i.e., the angel Gabriel.\n [2] The Day of Judgment will be an extremely long day."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَٱصْبِرْ صَبْرًا جَمِيلًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "So be patient with gracious patience.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So be patient [O Prophet] with beautiful patience.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "إِنَّهُمْ يَرَوْنَهُۥ بَعِيدًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, they see it [as] distant,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, they see this [punishment] far off,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَنَرَىٰهُ قَرِيبًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "But We see it [as] near.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but We see it to be close at hand.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "يَوْمَ تَكُونُ ٱلسَّمَآءُ كَٱلْمُهْلِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On the Day the sky will be like murky oil,[1749]",
+          "footnotes": "[1749] Or \"molten metal.\""
+        },
+        "english_rwwad": {
+          "text": "On the Day when the sky will be like molten brass[1]",
+          "footnotes": "[1] Or \"murky oil.\""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the mountains will be like wool,[1750]",
+          "footnotes": "[1750] i.e., in the process of disintegration."
+        },
+        "english_rwwad": {
+          "text": "and the mountains will be like dyed wool[1],",
+          "footnotes": "[1] While disintegrating."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَلَا يَسْـَٔلُ حَمِيمٌ حَمِيمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And no friend will ask [anything of] a friend,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and no close friend will ask about another,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "يُبَصَّرُونَهُمْ يَوَدُّ ٱلْمُجْرِمُ لَوْ يَفْتَدِى مِنْ عَذَابِ يَوْمِئِذٍۭ بِبَنِيهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will be shown each other. The criminal will wish that he could be ransomed from the punishment of that Day by his children",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "even though they will see one another. The wicked will wish he could ransom himself from the punishment of that Day by offering his children,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "وَصَٰحِبَتِهِۦ وَأَخِيهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his wife and his brother",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and his wife and his brother,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "وَفَصِيلَتِهِ ٱلَّتِى تُـْٔوِيهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his nearest kindred who shelter him",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and his kindred who stood by him,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَمَن فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ يُنجِيهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And whoever is on earth entirely [so] then it could save him.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and everyone on earth, just to save himself.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "كَلَّآ إِنَّهَا لَظَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No![1751] Indeed, it is the Flame [of Hell],",
+          "footnotes": "[1751] An emphatic refusal meaning \"It is not to be.\""
+        },
+        "english_rwwad": {
+          "text": "By no means[1]! It is a raging Flame,",
+          "footnotes": "[1] An emphatic denial, meaning \"It will never be.\""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "نَزَّاعَةً لِّلشَّوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A remover of exteriors.[1752]",
+          "footnotes": "[1752] This refers to the skin of the head or of the body or to the body extremities - which will be burned away."
+        },
+        "english_rwwad": {
+          "text": "that will strip off the scalps[1].",
+          "footnotes": "[1] Referring to the skin of the head or of the body extremities, which will be burned away by severe heat and flames."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "تَدْعُوا۟ مَنْ أَدْبَرَ وَتَوَلَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It invites he who turned his back [on truth] and went away [from obedience]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It will call everyone who turned their backs and disobeyed,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "وَجَمَعَ فَأَوْعَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And collected [wealth] and hoarded.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and amassed and hoarded wealth.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "إِنَّ ٱلْإِنسَٰنَ خُلِقَ هَلُوعًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, mankind was created anxious:",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, man was created impatient:",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "إِذَا مَسَّهُ ٱلشَّرُّ جَزُوعًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "When evil touches him, impatient,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when evil befalls him, he bewails,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "وَإِذَا مَسَّهُ ٱلْخَيْرُ مَنُوعًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when good touches him, withholding [of it],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but when good fortune comes his way, he becomes tight-fisted –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "إِلَّا ٱلْمُصَلِّينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Except the observers of prayer -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "except those who pray,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "ٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ دَآئِمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Those who are constant in their prayer",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who are steadfast in their prayers;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّ مَّعْلُومٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those within whose wealth is a known right[1753]",
+          "footnotes": "[1753] i.e., a specified share, meaning the obligatory zakāh."
+        },
+        "english_rwwad": {
+          "text": "and who give a due share[1] of their wealth",
+          "footnotes": "[1] i.e., obligatory charity; zakah."
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For the petitioner and the deprived -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "to the beggar and the dispossessed;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "وَٱلَّذِينَ يُصَدِّقُونَ بِيَوْمِ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who believe in the Day of Recompense",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and who firmly believe in the Day of Judgment;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "وَٱلَّذِينَ هُم مِّنْ عَذَابِ رَبِّهِم مُّشْفِقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who are fearful of the punishment of their Lord -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and those who fear the punishment of their Lord –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "إِنَّ عَذَابَ رَبِّهِمْ غَيْرُ مَأْمُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the punishment of their Lord is not that from which one is safe -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "for none can feel secure from their Lord’s punishment –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who guard their private parts",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and those who guard their private parts[1],",
+          "footnotes": "[1] i.e., their chastity and honor from immoralities."
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "إِلَّا عَلَىٰٓ أَزْوَٰجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَٰنُهُمْ فَإِنَّهُمْ غَيْرُ مَلُومِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Except from their wives or those their right hands possess,[1754] for indeed, they are not to be blamed -",
+          "footnotes": "[1754] i.e., female slaves."
+        },
+        "english_rwwad": {
+          "text": "except from their wives or bondwomen[1] whom they own, for then they are not to be blamed.",
+          "footnotes": "[1] i.e., female slaves or slave-girls."
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "فَمَنِ ٱبْتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُو۟لَٰٓئِكَ هُمُ ٱلْعَادُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But whoever seeks beyond that, then they are the transgressors -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever seeks beyond that, it is they who are the transgressors;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "وَٱلَّذِينَ هُمْ لِأَمَٰنَٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who are to their trusts and promises attentive",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and those who fulfill their trusts and pledges;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "وَٱلَّذِينَ هُم بِشَهَٰدَٰتِهِمْ قَآئِمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who are in their testimonies upright",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and who are upright in their testimonies;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ يُحَافِظُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who [carefully] maintain their prayer:",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and who take due care of their prayers;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "أُو۟لَٰٓئِكَ فِى جَنَّٰتٍ مُّكْرَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will be in gardens,[1755] honored.",
+          "footnotes": "[1755] In Paradise."
+        },
+        "english_rwwad": {
+          "text": "they will be honored in gardens[1].",
+          "footnotes": "[1] Of Paradise."
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "فَمَالِ ٱلَّذِينَ كَفَرُوا۟ قِبَلَكَ مُهْطِعِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So what is [the matter] with those who disbelieve, hastening [from] before you, [O Muḥammad],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is the matter with the disbelievers that they are rushing towards you [O Prophet][1],",
+          "footnotes": "[1] i.e., rushing to deny you."
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "عَنِ ٱلْيَمِينِ وَعَنِ ٱلشِّمَالِ عِزِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[To sit] on [your] right and [your] left in separate groups?[1756]",
+          "footnotes": "[1756] They sat at a distance in order to oppose and mock the Prophet (ﷺ), claiming that they would enter Paradise before the believers."
+        },
+        "english_rwwad": {
+          "text": "from the right and from the left, in crowds[1]?",
+          "footnotes": "[1] Some pagans of Makkah gathered around the Prophet (ﷺ) mocking and opposing him, claiming that if there is in fact a Hereafter, they would enter Paradise before the believers."
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "أَيَطْمَعُ كُلُّ ٱمْرِئٍ مِّنْهُمْ أَن يُدْخَلَ جَنَّةَ نَعِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Does every person among them aspire to enter a garden of pleasure?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Does every one of them aspire to enter a garden of bliss?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "كَلَّآ إِنَّا خَلَقْنَٰهُم مِّمَّا يَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Indeed, We have created them from that which they know.[1757]",
+          "footnotes": "[1757] i.e., a liquid disdained. So how can they expect to enter Paradise except by the will of their Creator?"
+        },
+        "english_rwwad": {
+          "text": "By no means! We have created them from what they know[1].",
+          "footnotes": "[1] i.e., from a disdained fluid."
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "فَلَآ أُقْسِمُ بِرَبِّ ٱلْمَشَٰرِقِ وَٱلْمَغَٰرِبِ إِنَّا لَقَٰدِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So I swear by the Lord of [all] risings and settings[1758] that indeed We are able",
+          "footnotes": "[1758] i.e., Allāh (subḥānahu wa taʿālā), who determines the point at which the sun, moon and stars rise and set according to season and every position of observation."
+        },
+        "english_rwwad": {
+          "text": "I swear by the Lord of the sunrises and sunsets[1] that We are surely Capable",
+          "footnotes": "[1] i.e., Allah is the One Who determines the daily points of sunrise and sunset according to each season as the earth revolves around the sun on its axis."
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "عَلَىٰٓ أَن نُّبَدِّلَ خَيْرًا مِّنْهُمْ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To replace them with better than them; and We are not to be outdone.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "to replace them with others better than them, and none can escape Our decree.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "فَذَرْهُمْ يَخُوضُوا۟ وَيَلْعَبُوا۟ حَتَّىٰ يُلَٰقُوا۟ يَوْمَهُمُ ٱلَّذِى يُوعَدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So leave them to converse vainly and amuse themselves until they meet their Day which they are promised -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So leave them to engage in their falsehood and amuse themselves until they meet their Day which they are promised;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "يَوْمَ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ سِرَاعًا كَأَنَّهُمْ إِلَىٰ نُصُبٍ يُوفِضُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day they will emerge from the graves rapidly as if they were, toward an erected idol, hastening.[1759]",
+          "footnotes": "[1759] i.e., just as they used to race, whenever an idol was newly appointed, to be the first of its worshippers."
+        },
+        "english_rwwad": {
+          "text": "the Day when they will rush out of their graves as if they are racing towards an idol[1],",
+          "footnotes": "[1] i.e., just as they used to race towards a newly appointed idol, to be among the first of its worshipers."
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "خَٰشِعَةً أَبْصَٰرُهُمْ تَرْهَقُهُمْ ذِلَّةٌ ذَٰلِكَ ٱلْيَوْمُ ٱلَّذِى كَانُوا۟ يُوعَدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Their eyes humbled, humiliation will cover them. That is the Day which they had been promised.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "with their eyes downcast, overwhelmed with disgrace. That is the Day that they were promised.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

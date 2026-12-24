@@ -1,0 +1,110 @@
+{
+  "number": 107,
+  "ayahCount": 7,
+  "arabicName": "الماعون",
+  "transliterationName": "Al-Maa'un",
+  "englishName": "Almsgiving",
+  "revelationType": "Meccan",
+  "revelationOrder": 17,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen the one who denies the Recompense?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you seen the one who denies the Recompense?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For that is the one who drives away the orphan",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Such is the one who repulses the orphan harshly,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And does not encourage the feeding of the poor.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and does not urge others to feed the needy.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So woe to those who pray",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So woe to those who pray,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[But] who are heedless of their prayer[2000] -",
+          "footnotes": "[2000] i.e., the hypocrites who are unconcerned if they miss prayers when no one sees them."
+        },
+        "english_rwwad": {
+          "text": "but are heedless of their prayer[1];",
+          "footnotes": "[1] i.e., the hypocrites who do not pray except to show off and others who are heedless to pray at their specified times."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Those who make show [of their deeds]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those who only show off,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And withhold [simple] assistance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and withhold even the small kindnesses.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "number": 97,
+  "ayahCount": 5,
+  "arabicName": "القدر",
+  "transliterationName": "Al-Qadr",
+  "englishName": "The Power, Fate",
+  "revelationType": "Meccan",
+  "revelationOrder": 25,
+  "bismillah": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We sent it [i.e., the Qur’ān] down during the Night of Decree.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, We sent this [Qur’an] down on the Night of Decree[1].",
+          "footnotes": "[1] The Qur’an was first revealed completely to the lowest heaven on this night. Also, its revelation on the Prophet (ﷺ) started on this night."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is the Night of Decree?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what the Night of Decree is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Night of Decree is better than a thousand months.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The Night of Decree is better than a thousand months.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The angels and the Spirit [i.e., Gabriel] descend therein by permission of their Lord for every matter.[1955]",
+          "footnotes": "[1955] Bringing the exact measures apportioned for everything by Allāh in the course of the coming year."
+        },
+        "english_rwwad": {
+          "text": "On that night the angels and the Spirit [i.e., Gabriel] descend by their Lord’s permission with all decrees[1].",
+          "footnotes": "[1] Bringing down the exact provisions, life, death, and other things destined for the creatures for the coming year by Allah’s permission."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Peace it is[1956] until the emergence of dawn.",
+          "footnotes": "[1956] Upon the believers."
+        },
+        "english_rwwad": {
+          "text": "It is all peace[1] until the break of dawn.",
+          "footnotes": "[1] Upon the believers."
+        }
+      }
+    }
+  ]
+}

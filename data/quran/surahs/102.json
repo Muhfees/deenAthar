@@ -1,0 +1,124 @@
+{
+  "number": 102,
+  "ayahCount": 8,
+  "arabicName": "التكاثر",
+  "transliterationName": "At-Takaathur",
+  "englishName": "Competition",
+  "revelationType": "Meccan",
+  "revelationOrder": 16,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Competition in [worldly] increase diverts you",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Competition for worldly gains distracts you [from Allah],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Until you visit the graveyards.[1980]",
+          "footnotes": "[1980] i.e., remain in them temporarily, meaning until the Day of Resurrection."
+        },
+        "english_rwwad": {
+          "text": "until you come to your graves.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! You are going to know.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "No indeed! You will come to know.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then, no! You are going to know.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Again no! You will come to know.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! If you only knew with knowledge of certainty...[1981]",
+          "footnotes": "[1981] The conclusion of this verse is estimated to be \"...you would not have been distracted from preparing for the Hereafter.\""
+        },
+        "english_rwwad": {
+          "text": "No indeed! If only you knew for certain[1].",
+          "footnotes": "[1] The conclusion of this verse, \"...you would not have been distracted from preparing for the Hereafter by wealth and children.\""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "You will surely see the Hellfire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You will surely see the Blazing Fire,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then you will surely see it with the eye of certainty.[1982]",
+          "footnotes": "[1982] i.e., with actual eyesight."
+        },
+        "english_rwwad": {
+          "text": "then you will surely see it with absolute certainty.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then you will surely be asked that Day about pleasure.[1983]",
+          "footnotes": "[1983] i.e., the comforts of worldly life and whether you were grateful to Allāh for His blessings."
+        },
+        "english_rwwad": {
+          "text": "Then on that Day you will surely be asked about your worldly pleasures[1].",
+          "footnotes": "[1] i.e., of health and wealth and other comforts of the worldly life."
+        }
+      }
+    }
+  ]
+}

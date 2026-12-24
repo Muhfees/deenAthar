@@ -1,0 +1,656 @@
+{
+  "number": 79,
+  "ayahCount": 46,
+  "arabicName": "النازعات",
+  "transliterationName": "An-Naazi'aat",
+  "englishName": "Those who drag forth",
+  "revelationType": "Meccan",
+  "revelationOrder": 81,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلنَّٰزِعَٰتِ غَرْقًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "By those [angels] who extract with violence[1833]",
+          "footnotes": "[1833] i.e., those who tear out the souls of those destined for Hell."
+        },
+        "english_rwwad": {
+          "text": "By those who pull out [evil souls][1] harshly,",
+          "footnotes": "[1] Of the disbelievers."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَٱلنَّٰشِطَٰتِ نَشْطًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] those who remove with ease[1834]",
+          "footnotes": "[1834] i.e., those angels who ease out the souls of those destined for Paradise."
+        },
+        "english_rwwad": {
+          "text": "and by those who draw out [good souls][1] gently,",
+          "footnotes": "[1] Of the believers."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَٱلسَّٰبِحَٰتِ سَبْحًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] those who glide [as if] swimming[1835]",
+          "footnotes": "[1835] Speeding to execute Allāh's commands."
+        },
+        "english_rwwad": {
+          "text": "and by those who glide swiftly[1],",
+          "footnotes": "[1] i.e., angels glide swiftly through the heavens and earth with Allah’s command."
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "فَٱلسَّٰبِقَٰتِ سَبْقًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who race each other in a race[1836]",
+          "footnotes": "[1836] Racing to deliver the souls of the believers to Paradise."
+        },
+        "english_rwwad": {
+          "text": "and those who overtake one another as in a race[1],",
+          "footnotes": "[1] To execute Allah’s commands."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَٱلْمُدَبِّرَٰتِ أَمْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those who arrange [each] matter,[1837]",
+          "footnotes": "[1837] According to Allāh's decree."
+        },
+        "english_rwwad": {
+          "text": "and those who carry out the command [of Allah],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "يَوْمَ تَرْجُفُ ٱلرَّاجِفَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On the Day the blast [of the Horn] will convulse [creation],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "on the Day when the earth convulses [by the first Blast],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "تَتْبَعُهَا ٱلرَّادِفَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "There will follow it the subsequent [one].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "followed by the second Blast,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "قُلُوبٌ يَوْمَئِذٍ وَاجِفَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Hearts,[1838] that Day, will tremble,",
+          "footnotes": "[1838] Those of the disbelievers who denied the Resurrection."
+        },
+        "english_rwwad": {
+          "text": "hearts[1] will be pounding on that Day,",
+          "footnotes": "[1] Of those who denied the Resurrection."
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "أَبْصَٰرُهَا خَٰشِعَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Their eyes[1839] humbled.",
+          "footnotes": "[1839] Those of the disbelievers."
+        },
+        "english_rwwad": {
+          "text": "and their eyes[1] will be downcast.",
+          "footnotes": "[1] Of the disbelievers."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "يَقُولُونَ أَءِنَّا لَمَرْدُودُونَ فِى ٱلْحَافِرَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They are [presently] saying, \"Will we indeed be returned to [our] former state [of life]?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They say, “Will we be brought back to life,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "أَءِذَا كُنَّا عِظَٰمًا نَّخِرَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "Even if we should be decayed bones?\"[1840]",
+          "footnotes": "[1840] The disbelievers say this in ridicule of the warning."
+        },
+        "english_rwwad": {
+          "text": "after we have turned into decayed bones[1]?”",
+          "footnotes": "[1] They would say this in ridicule of the warning."
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "قَالُوا۟ تِلْكَ إِذًا كَرَّةٌ خَاسِرَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They say, \"That, then, would be a losing return.\"[1841]",
+          "footnotes": "[1841] i.e., \"If that were so, we would not be able to escape punishment.\""
+        },
+        "english_rwwad": {
+          "text": "They say, “Then that would surely be a losing return[1]!”",
+          "footnotes": "[1] To one another."
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "فَإِنَّمَا هِىَ زَجْرَةٌ وَٰحِدَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it will be but one shout,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It will only be a single Blast,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "فَإِذَا هُم بِٱلسَّاهِرَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And suddenly they will be [alert] upon the earth's surface.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then they will immediately be above the ground.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "هَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Has there reached you the story of Moses? -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Has there come to you the story of Moses,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "translations": {
+        "english_saheeh": {
+          "text": "When his Lord called to him in the sacred valley of Ṭuwā,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when his Lord called out to him at the sacred valley of Tuwa?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "\"Go to Pharaoh. Indeed, he has transgressed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[Saying,] “Go to Pharaoh, for he has transgressed all bounds.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "فَقُلْ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And say to him, 'Would you [be willing to] purify yourself",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And say: ‘Are you willing to be purified,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَأَهْدِيَكَ إِلَىٰ رَبِّكَ فَتَخْشَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And let me guide you to your Lord so you would fear [Him]?'\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and that I guide you to your Lord so that you may fear Him?’”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "فَأَرَىٰهُ ٱلْـَٔايَةَ ٱلْكُبْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he showed him the greatest sign,[1842]",
+          "footnotes": "[1842] i.e., the miracle of his staff becoming a great snake."
+        },
+        "english_rwwad": {
+          "text": "Then Moses showed him the greatest sign[1].",
+          "footnotes": "[1] i.e., the miracle of the staff turning into a snake. See 20:17-23."
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "فَكَذَّبَ وَعَصَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But he [i.e., Pharaoh] denied and disobeyed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But Pharaoh denied it and disobeyed.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "ثُمَّ أَدْبَرَ يَسْعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then he turned his back, striving [i.e., plotting].[1843]",
+          "footnotes": "[1843] An alternative meaning is \"running [from the snake].\""
+        },
+        "english_rwwad": {
+          "text": "Then he turned back, striving [to plot].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "فَحَشَرَ فَنَادَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he gathered [his people] and called out",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He gathered [his people] and proclaimed,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And said, \"I am your most exalted lord.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "saying, “I am your lord, the most high.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلْـَٔاخِرَةِ وَٱلْأُولَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So Allāh seized him in exemplary punishment for the last and the first [transgression].[1844].",
+          "footnotes": "[1844] i.e., for Pharaoh's setting himself up as a deity and for his previous oppression of the people and denial of Moses."
+        },
+        "english_rwwad": {
+          "text": "So Allah seized him with an exemplary punishment in this life and in the Hereafter[1].",
+          "footnotes": "[1] Or for his claim of being the greatest god and for his previous oppression of the Children of Israel."
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "إِنَّ فِى ذَٰلِكَ لَعِبْرَةً لِّمَن يَخْشَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed in that is a lesson [i.e., warning] for whoever would fear [Allāh].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, there is a lesson in this for those who fear Allah.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "ءَأَنتُمْ أَشَدُّ خَلْقًا أَمِ ٱلسَّمَآءُ بَنَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Are you a more difficult creation or is the heaven? He [i.e., Allāh] constructed it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Are you more difficult to create or the heaven that He built?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "رَفَعَ سَمْكَهَا فَسَوَّىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He raised its ceiling and proportioned it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He raised its vault high and proportioned it,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He darkened its night and extracted its brightness.[1845]",
+          "footnotes": "[1845] i.e., created the day from within the surrounding darkness."
+        },
+        "english_rwwad": {
+          "text": "and darkened its night and brought forth its daylight.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And after that He spread the earth.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And thereafter He spread out the earth,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He extracted from it its water and its pasture,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "brought forth from it its water and its pasture,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "وَٱلْجِبَالَ أَرْسَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the mountains He set firmly",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and set the mountains firmly,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "As enjoyment [i.e., provision] for you and your grazing livestock.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as a provision for you and your grazing livestock.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But when there comes the greatest Overwhelming Calamity[1846] -",
+          "footnotes": "[1846] i.e., the Day of Resurrection."
+        },
+        "english_rwwad": {
+          "text": "But when the Supreme Calamity comes[1],",
+          "footnotes": "[1] i.e., the second Blast which marks the Day of judgment."
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "يَوْمَ يَتَذَكَّرُ ٱلْإِنسَٰنُ مَا سَعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day when man will remember that for which he strove,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "on that Day man will remember all that he did,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "وَبُرِّزَتِ ٱلْجَحِيمُ لِمَن يَرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Hellfire will be exposed for [all] those who see -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the Blazing Fire will be exposed for all to see.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "فَأَمَّا مَن طَغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So as for he who transgressed",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "As for those who transgressed,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "وَءَاثَرَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And preferred the life of the world,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and preferred the life of this world,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "فَإِنَّ ٱلْجَحِيمَ هِىَ ٱلْمَأْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then indeed, Hellfire will be [his] refuge.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the Blazing Fire will be their abode.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But as for he who feared the position of his Lord[1847] and prevented the soul from [unlawful] inclination,",
+          "footnotes": "[1847] See footnote to 55:46."
+        },
+        "english_rwwad": {
+          "text": "But those who feared standing before their Lord and restrained themselves from evil desires,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "فَإِنَّ ٱلْجَنَّةَ هِىَ ٱلْمَأْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then indeed, Paradise will be [his] refuge.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Paradise will surely be their abode.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "يَسْـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرْسَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "They ask you, [O Muḥammad], about the Hour: when is its arrival?[1848]",
+          "footnotes": "[1848] Literally, \"resting\" or \"establishment.\""
+        },
+        "english_rwwad": {
+          "text": "They ask you concerning the Hour, “When will it be[1]?”",
+          "footnotes": "[1] Lit., \"established.\""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In what [position] are you that you should mention it?[1849]",
+          "footnotes": "[1849] Meaning that Muḥammad (ﷺ) had no knowledge of it, so how could he inform them?"
+        },
+        "english_rwwad": {
+          "text": "How could you possibly tell [them] its time?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "إِلَىٰ رَبِّكَ مُنتَهَىٰهَآ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To your Lord is its finality.[1850]",
+          "footnotes": "[1850] i.e., its destination and termination. And to Him belongs ultimate knowledge of it."
+        },
+        "english_rwwad": {
+          "text": "Its knowledge rests only with your Lord[1].",
+          "footnotes": "[1] i.e., its end and termination. Its ultimate knowledge belongs to Allah alone."
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "إِنَّمَآ أَنتَ مُنذِرُ مَن يَخْشَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "You are only a warner for those who fear it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You are only a warner for those who fear it.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوٓا۟ إِلَّا عَشِيَّةً أَوْ ضُحَىٰهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "It will be, on the Day they see it,[1851] as though they had not remained [in the world] except for an afternoon or a morning thereof.",
+          "footnotes": "[1851] i.e., the Hour, the Resurrection."
+        },
+        "english_rwwad": {
+          "text": "On the Day when they see it[1], it will be as if they had remained [in this world] no more than an evening or a morning.",
+          "footnotes": "[1] i.e., the Hour."
+        }
+      }
+    }
+  ]
+}

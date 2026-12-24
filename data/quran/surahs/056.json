@@ -1,0 +1,1356 @@
+{
+  "number": 56,
+  "ayahCount": 96,
+  "arabicName": "الواقعة",
+  "transliterationName": "Al-Waaqia",
+  "englishName": "The Inevitable",
+  "revelationType": "Meccan",
+  "revelationOrder": 46,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the Occurrence occurs,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When the Inevitable Event comes to pass,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "There is, at its occurrence, no denial.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "there will be none to deny its occurrence;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "خَافِضَةٌ رَّافِعَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It will bring down [some] and raise up [others].[1608]",
+          "footnotes": "[1608] According to their deeds rather than wealth and social position, as is the case in this world."
+        },
+        "english_rwwad": {
+          "text": "it will bring some low and raise others up[1].",
+          "footnotes": "[1] According to their deeds rather than wealth and social position, as is the case in this world. The righteous will be elevated in Paradise and the wicked will be debased in Hell."
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّا",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the earth is shaken with convulsion",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When the earth is shaken violently,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "وَبُسَّتِ ٱلْجِبَالُ بَسًّا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the mountains are broken down, crumbling",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the mountains are crushed to pieces,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "فَكَانَتْ هَبَآءً مُّنۢبَثًّا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And become dust dispersing,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and turn to scattered dust,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَكُنتُمْ أَزْوَٰجًا ثَلَٰثَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "And you become [of] three kinds:",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then you are sorted into three groups:",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فَأَصْحَٰبُ ٱلْمَيْمَنَةِ مَآ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then the companions of the right - what are the companions of the right?[1609]",
+          "footnotes": "[1609] i.e., those given their records in their right hand and who are destined for Paradise."
+        },
+        "english_rwwad": {
+          "text": "the people of the right – how blessed will be the people of the right[1]!",
+          "footnotes": "[1] i.e., those who receive their record of deeds in the right hand and are destined for Paradise."
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَأَصْحَٰبُ ٱلْمَشْـَٔمَةِ مَآ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the companions of the left - what are companions of the left?[1610]",
+          "footnotes": "[1610] i.e., those given their records in their left hand and who are destined for Hell."
+        },
+        "english_rwwad": {
+          "text": "The people of the left – how miserable will be the people of the left[1]!",
+          "footnotes": "[1] i.e., those who receive their record of deeds in the left hand and are destined for Hell."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَٱلسَّٰبِقُونَ ٱلسَّٰبِقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the forerunners, the forerunners[1611] -",
+          "footnotes": "[1611] The words can also be understood as a complete sentence, i.e., \"The forerunners [in good deeds] are the forerunners [in entering Paradise].\""
+        },
+        "english_rwwad": {
+          "text": "And the forerunners [in faith] are the forerunners [in Paradise].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "أُو۟لَٰٓئِكَ ٱلْمُقَرَّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Those are the ones brought near [to Allāh]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They are the nearest ones [to Allah],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "فِى جَنَّٰتِ ٱلنَّعِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In the Gardens of Pleasure,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "in Gardens of Bliss,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "ثُلَّةٌ مِّنَ ٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A [large] company of the former peoples",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "many from the early generations,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَقَلِيلٌ مِّنَ ٱلْـَٔاخِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And a few of the later peoples,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and a few from the later generations.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "عَلَىٰ سُرُرٍ مَّوْضُونَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On thrones woven [with ornament],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be seated] on jeweled couches,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "مُّتَّكِـِٔينَ عَلَيْهَا مُتَقَٰبِلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Reclining on them, facing each other.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "reclining on them, facing one another.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "There will circulate among them young boys made eternal",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will be served by immortal youths",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِّن مَّعِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "With vessels, pitchers and a cup [of wine] from a flowing spring -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "with cups, pitchers, and glasses [of wine] from a flowing spring,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No headache will they have therefrom, nor will they be intoxicated -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "which will cause neither headache nor intoxication,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَفَٰكِهَةٍ مِّمَّا يَتَخَيَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And fruit of what they select",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "along with fruits of their choice,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "وَلَحْمِ طَيْرٍ مِّمَّا يَشْتَهُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the meat of fowl, from whatever they desire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and flesh of birds that they may desire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "وَحُورٌ عِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [for them are] fair women with large, [beautiful] eyes,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And [they will have] maidens with wide gorgeous eyes,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "كَأَمْثَٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The likenesses of pearls well-protected,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "like pristine pearls,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "As reward for what they used to do.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as a reward for what they used to do.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will not hear therein ill speech or commission of sin -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will not hear therein any idle talk or sinful speech,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "إِلَّا قِيلًا سَلَٰمًا سَلَٰمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Only a saying [of] peace, peace.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "except the words of peace, peace[1].",
+          "footnotes": "[1] i.e., only exchanging greetings of peace."
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "وَأَصْحَٰبُ ٱلْيَمِينِ مَآ أَصْحَٰبُ ٱلْيَمِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The companions of the right - what are the companions of the right?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The people of the right – how blessed will be the people of the right!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "فِى سِدْرٍ مَّخْضُودٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[They will be] among lote trees with thorns removed",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be] in the midst of thornless lote trees,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "وَطَلْحٍ مَّنضُودٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [banana] trees layered [with fruit]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and clusters of bananas,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "وَظِلٍّ مَّمْدُودٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And shade extended",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and extended shade,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "وَمَآءٍ مَّسْكُوبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And water poured out",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and flowing water,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "وَفَٰكِهَةٍ كَثِيرَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And fruit, abundant [and varied],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and abundant fruit –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "لَّا مَقْطُوعَةٍ وَلَا مَمْنُوعَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Neither limited [to season] nor forbidden,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "neither ceasing nor restricted –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَفُرُشٍ مَّرْفُوعَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [upon] beds raised high.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and elevated mattresses [on beds].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءً",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We have produced them [i.e., the women of Paradise] in a [new] creation",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, We have perfectly created them [i.e., their spouses],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "فَجَعَلْنَٰهُنَّ أَبْكَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And made them virgins,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and have made them virgins,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "عُرُبًا أَتْرَابًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Devoted [to their husbands] and of equal age,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "loving and of equal age,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "لِّأَصْحَٰبِ ٱلْيَمِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For the companions of the right [who are]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "for the people of the right,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "ثُلَّةٌ مِّنَ ٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A company of the former peoples",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "many from the early generations,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "وَثُلَّةٌ مِّنَ ٱلْـَٔاخِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And a company of the later peoples.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and many from the later generations.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "وَأَصْحَٰبُ ٱلشِّمَالِ مَآ أَصْحَٰبُ ٱلشِّمَالِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the companions of the left - what are the companions of the left?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And the people of the left – how wretched will be the people of the left!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "فِى سَمُومٍ وَحَمِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[They will be] in scorching fire and scalding water",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be] in scorching wind and scalding water,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "وَظِلٍّ مِّن يَحْمُومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And a shade of black smoke,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "in the shade of black smoke,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "لَّا بَارِدٍ وَلَا كَرِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Neither cool nor beneficial.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "neither cool nor refreshing.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُتْرَفِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed they were, before that, indulging in affluence,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, they used to live in luxury before that,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "وَكَانُوا۟ يُصِرُّونَ عَلَى ٱلْحِنثِ ٱلْعَظِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they used to persist in the great violation,[1612]",
+          "footnotes": "[1612] i.e., shirk (association with Allāh) or disbelief."
+        },
+        "english_rwwad": {
+          "text": "and persisted in the gravest sin[1].",
+          "footnotes": "[1] i.e., Shirk (associating partners with Allah) or disbelief."
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they used to say, \"When we die and become dust and bones, are we indeed to be resurrected?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They used to say, “When we die and become dust and bones, will we really be raised again?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And our forefathers [as well]?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And our forefathers as well?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "قُلْ إِنَّ ٱلْأَوَّلِينَ وَٱلْـَٔاخِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Say, [O Muḥammad], \"Indeed, the former and later peoples",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Say, [O Prophet], “Indeed, the former and later generations",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "لَمَجْمُوعُونَ إِلَىٰ مِيقَٰتِ يَوْمٍ مَّعْلُومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Are to be gathered together for the appointment of a known Day.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "will be gathered on a predetermined Day.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "ثُمَّ إِنَّكُمْ أَيُّهَا ٱلضَّآلُّونَ ٱلْمُكَذِّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then indeed you, O those astray [who are] deniers,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then you, O misguided deniers,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "لَـَٔاكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Will be eating from trees of zaqqūm",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "will surely eat from the tree of Zaqqūm[1],",
+          "footnotes": "[1] See footnote 37:62."
+        }
+      }
+    },
+    {
+      "number": 53,
+      "arabicText": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And filling with it your bellies",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "filling your bellies with it,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 54,
+      "arabicText": "فَشَٰرِبُونَ عَلَيْهِ مِنَ ٱلْحَمِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And drinking on top of it from scalding water",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and drinking scalding water on top of it,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 55,
+      "arabicText": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And will drink as the drinking of thirsty camels.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "drinking like thirsty camels do.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 56,
+      "arabicText": "هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That is their accommodation on the Day of Recompense.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This will be their welcome on the Day of Judgment.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 57,
+      "arabicText": "نَحْنُ خَلَقْنَٰكُمْ فَلَوْلَا تُصَدِّقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We have created you, so why do you not believe?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is We Who created you; why do you not then believe [in resurrection]?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 58,
+      "arabicText": "أَفَرَءَيْتُم مَّا تُمْنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have you seen that which you emit?[1613]",
+          "footnotes": "[1613] i.e., semen, which contains the potential for human life."
+        },
+        "english_rwwad": {
+          "text": "Have you thought about the semen that you emit?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 59,
+      "arabicText": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَٰلِقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Is it you who creates it, or are We the Creator?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it you who create it, or is it We Who are the Creators?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 60,
+      "arabicText": "نَحْنُ قَدَّرْنَا بَيْنَكُمُ ٱلْمَوْتَ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We have decreed death among you, and We are not to be outdone",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We have ordained death among you, and nothing can prevent Us",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 61,
+      "arabicText": "عَلَىٰٓ أَن نُّبَدِّلَ أَمْثَٰلَكُمْ وَنُنشِئَكُمْ فِى مَا لَا تَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In that We will change your likenesses and produce you in that [form] which you do not know.[1614]",
+          "footnotes": "[1614] An alternative meaning has also been given: \"...in that We will replace the likes of you [with others upon the earth] and create you [in the Hereafter] in that which you do not know.\""
+        },
+        "english_rwwad": {
+          "text": "from replacing you with others like you and recreating you in forms that you do not know[1].",
+          "footnotes": "[1] Or \"from replacing you with others like yourselves [in this life] and creating you [in the Hereafter] in that which you do not know.\""
+        }
+      }
+    },
+    {
+      "number": 62,
+      "arabicText": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And you have already known the first creation, so will you not remember?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You are well aware of the first creation; why do you not then take heed?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 63,
+      "arabicText": "أَفَرَءَيْتُم مَّا تَحْرُثُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And have you seen that [seed] which you sow?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you thought about what you sow?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 64,
+      "arabicText": "ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Is it you who makes it grow, or are We the grower?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it you who cause it to grow, or is it We Who make it grow?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 65,
+      "arabicText": "لَوْ نَشَآءُ لَجَعَلْنَٰهُ حُطَٰمًا فَظَلْتُمْ تَفَكَّهُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "If We willed, We could make it [dry] debris, and you would remain in wonder,[1615]",
+          "footnotes": "[1615] At what had happened or remain in a state of shock. Another meaning is \"in regret.\""
+        },
+        "english_rwwad": {
+          "text": "If We willed, We could reduce your harvest to chaff, leaving you to wonder and lament,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 66,
+      "arabicText": "إِنَّا لَمُغْرَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Saying], \"Indeed, we are [now] in debt;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "“We suffered loss,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 67,
+      "arabicText": "بَلْ نَحْنُ مَحْرُومُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Rather, we have been deprived.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "rather, we are deprived.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 68,
+      "arabicText": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And have you seen the water that you drink?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you thought about the water that you drink?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 69,
+      "arabicText": "ءَأَنتُمْ أَنزَلْتُمُوهُ مِنَ ٱلْمُزْنِ أَمْ نَحْنُ ٱلْمُنزِلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Is it you who brought it down from the clouds, or is it We who bring it down?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it you who bring it down from the clouds, or is it We Who bring it down?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 70,
+      "arabicText": "لَوْ نَشَآءُ جَعَلْنَٰهُ أُجَاجًا فَلَوْلَا تَشْكُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "If We willed, We could make it bitter, so why are you not grateful?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "If We willed, We could make it salty and bitter; will you not then give thanks?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 71,
+      "arabicText": "أَفَرَءَيْتُمُ ٱلنَّارَ ٱلَّتِى تُورُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And have you seen the fire that you ignite?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have you thought about the fire that you kindle?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 72,
+      "arabicText": "ءَأَنتُمْ أَنشَأْتُمْ شَجَرَتَهَآ أَمْ نَحْنُ ٱلْمُنشِـُٔونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Is it you who produced its tree, or are We the producer?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it you who produced its trees[1], or is it We Who produced them?",
+          "footnotes": "[1] Referring to Arabian trees, markh and ‘afār, which produce fire when their green branches are rubbed against each other."
+        }
+      }
+    },
+    {
+      "number": 73,
+      "arabicText": "نَحْنُ جَعَلْنَٰهَا تَذْكِرَةً وَمَتَٰعًا لِّلْمُقْوِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We have made it a reminder[1616] and provision for the travelers,[1617]",
+          "footnotes": "[1616] Of the great fire of Hell.\n[1617] In the form of flints or other means by which to ignite fire. Travelers are mentioned because of the special convenience to them, although it is a provision for all people in general."
+        },
+        "english_rwwad": {
+          "text": "We made it a reminder [of the Hellfire] and a benefit for the travelers[1].",
+          "footnotes": "[1] By which they ignite fire. Travelers are mentioned in particular because it is of special convenience to them, although it is of use for all people in general."
+        }
+      }
+    },
+    {
+      "number": 74,
+      "arabicText": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So exalt the name of your Lord, the Most Great.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So glorify the name of your Lord, the Most Great.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 75,
+      "arabicText": "فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then I swear by the setting of the stars,[1618]",
+          "footnotes": "[1618] Allāh (subḥānahu wa taʿālā) confirms absolutely by oath."
+        },
+        "english_rwwad": {
+          "text": "I do swear[1] by the positions of the stars –",
+          "footnotes": "[1] The negative article \"la\" (nay) means: The truth is not what is said or thought by disbelievers or others. The oath refutes certain objections of the disbelievers with regard to the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 76,
+      "arabicText": "وَإِنَّهُۥ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, it is an oath - if you could know - [most] great.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and this is indeed a great oath, if only you knew –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 77,
+      "arabicText": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it is a noble Qur’ān.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that this is indeed a noble Qur’an,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 78,
+      "arabicText": "فِى كِتَٰبٍ مَّكْنُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In a Register well-protected;[1619].",
+          "footnotes": "[1619] The Preserved Slate (al-Lawḥ al-Maḥfūẓ), which is with Allāh (subḥānahu wa taʿālā)."
+        },
+        "english_rwwad": {
+          "text": "in a well-preserved Record[1],",
+          "footnotes": "[1] i.e., the Preserved Tablet."
+        }
+      }
+    },
+    {
+      "number": 79,
+      "arabicText": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "None touch it except the purified [i.e., the angels].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that none can touch except the purified ones[1] –",
+          "footnotes": "[1] i.e., angels. It refutes the claim of the pagans that the Qur’an was sent down by devils. (See 26:210-212). Based on this verse, many Muslim jurists held that one should perform ablution prior to reading the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 80,
+      "arabicText": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It is] a revelation from the Lord of the worlds.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "a revelation from the Lord of the worlds.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 81,
+      "arabicText": "أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then is it to this statement that you are indifferent",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do you take this discourse lightly,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 82,
+      "arabicText": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And make [the thanks for] your provision that you deny [the Provider]?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and instead [of thanking Allah] for the provision you are given, you deny [Him]?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 83,
+      "arabicText": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then why, when it [i.e., the soul at death] reaches the throat",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then why [are you helpless] when the soul reaches the throat,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 84,
+      "arabicText": "وَأَنتُمْ حِينَئِذٍ تَنظُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And you are at that time looking on -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "while you are looking on,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 85,
+      "arabicText": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنكُمْ وَلَٰكِن لَّا تُبْصِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We [i.e., Our angels] are nearer to him than you, but you do not see -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when We are closer[1] to him than you, but you do not see?",
+          "footnotes": "[1] We are closer to him in terms of Knowledge and Power; Our angels are closer in person."
+        }
+      }
+    },
+    {
+      "number": 86,
+      "arabicText": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then why do you not, if you are not to be recompensed,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "If you are not subject to retribution, then why do you not",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 87,
+      "arabicText": "تَرْجِعُونَهَآ إِن كُنتُمْ صَٰدِقِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Bring it back,[1620] if you should be truthful?",
+          "footnotes": "[1620] i.e., return the soul to the body, meaning that just as you cannot prevent death when it is decreed, you will not escape the recompense when it is decreed."
+        },
+        "english_rwwad": {
+          "text": "bring that [soul] back, if you are truthful?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 88,
+      "arabicText": "فَأَمَّآ إِن كَانَ مِنَ ٱلْمُقَرَّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if he [i.e., the deceased] was of those brought near [to Allāh],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "If that dying person is one of those who will be brought near to Allah,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 89,
+      "arabicText": "فَرَوْحٌ وَرَيْحَانٌ وَجَنَّتُ نَعِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then [for him is] rest and bounty and a garden of pleasure.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then [he will have] comfort, fragrance[1], and a Garden of Bliss.",
+          "footnotes": "[1] lit., fragrant basil. Paradise is described in the Qur’an as being pleasant to the eye, the heart, and the ear. Here it also emphasizes the scent."
+        }
+      }
+    },
+    {
+      "number": 90,
+      "arabicText": "وَأَمَّآ إِن كَانَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if he was of the companions of the right,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "If he is one of the people of the right,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 91,
+      "arabicText": "فَسَلَٰمٌ لَّكَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then [the angels will say], \"Peace for you; [you are] from the companions of the right.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[He will be told], “Peace be to you, for being one of the people of the right.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 92,
+      "arabicText": "وَأَمَّآ إِن كَانَ مِنَ ٱلْمُكَذِّبِينَ ٱلضَّآلِّينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But if he was of the deniers [who were] astray,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But if he is one of the misguided deniers,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 93,
+      "arabicText": "فَنُزُلٌ مِّنْ حَمِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then [for him is] accommodation of scalding water",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then he will be welcomed with scalding water,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 94,
+      "arabicText": "وَتَصْلِيَةُ جَحِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And burning in Hellfire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and he will burn in the Blazing Fire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 95,
+      "arabicText": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلْيَقِينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, this is the true certainty,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This is indeed the absolute truth.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 96,
+      "arabicText": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So exalt the name of your Lord, the Most Great.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So glorify the Name of your Lord, the Most Great.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

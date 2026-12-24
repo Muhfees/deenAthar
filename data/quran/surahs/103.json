@@ -1,0 +1,54 @@
+{
+  "number": 103,
+  "ayahCount": 3,
+  "arabicName": "العصر",
+  "transliterationName": "Al-Asr",
+  "englishName": "The Declining Day, Epoch",
+  "revelationType": "Meccan",
+  "revelationOrder": 13,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلْعَصْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "By time,[1985]",
+          "footnotes": "[1985] An oath in which Allāh swears by time throughout the ages."
+        },
+        "english_rwwad": {
+          "text": "By the time,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, mankind is in loss,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "man is in utter loss,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "except those who believe and do righteous deeds, and exhort one another to the truth and exhort one another to patience.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

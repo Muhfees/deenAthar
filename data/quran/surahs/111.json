@@ -1,0 +1,82 @@
+{
+  "number": 111,
+  "ayahCount": 5,
+  "arabicName": "المسد",
+  "transliterationName": "Al-Masad",
+  "englishName": "The Palm Fibre",
+  "revelationType": "Meccan",
+  "revelationOrder": 6,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+      "translations": {
+        "english_saheeh": {
+          "text": "May the hands of Abū Lahab be ruined, and ruined is he.[2008]",
+          "footnotes": "[2008] Abū Lahab (the Prophet's uncle) , who was an enemy of Islām."
+        },
+        "english_rwwad": {
+          "text": "May the hands of Abu Lahab[1] perish, and he has perished!",
+          "footnotes": "[1] i.e., the Prophet's uncle, who was one of the staunchest enemies of Islam."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "His wealth will not avail him or that which he gained.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Neither his wealth nor his worldly gains will avail him.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will [enter to] burn in a Fire of [blazing] flame",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He will burn in a Flaming Fire,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his wife [as well] - the carrier of firewood.[2009]",
+          "footnotes": "[2009] She used to put thorns in the Prophet's path and slander him (ﷺ) . The word \"firewood\" was used by the Arabs to allude to slander and backbiting."
+        },
+        "english_rwwad": {
+          "text": "and so will his wife[1], the carrier of firewood,",
+          "footnotes": "[1] i.e., ’Um Jamīl, who used to throw thorny branches in the Prophet's way and she used to slander him (ﷺ). The word hatab (firewood) was used by the Arabs to allude to slander and backbiting."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Around her neck is a rope of [twisted] fiber.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "around her neck will be a rope of palm fiber[1].",
+          "footnotes": "[1] This surah was one of the earliest surahs revealed in Makkah, yet Abu Lahab persisted in disbelief. For him to disprove the Qur’an, all he had to do was to accept Islam, for the Qur’an condemned him to Hell."
+        }
+      }
+    }
+  ]
+}

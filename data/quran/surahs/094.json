@@ -1,0 +1,124 @@
+{
+  "number": 94,
+  "ayahCount": 8,
+  "arabicName": "الشرح",
+  "transliterationName": "Ash-Sharh",
+  "englishName": "The Consolation",
+  "revelationType": "Meccan",
+  "revelationOrder": 12,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did We not expand for you, [O Muḥammad], your breast?[1944]",
+          "footnotes": "[1944] i.e., enlighten, assure and gladden your heart with guidance."
+        },
+        "english_rwwad": {
+          "text": "Have We not reassured your heart for you [O Prophet][1],",
+          "footnotes": "[1] i.e., enlightened and gladdened your heart for receiving the revelation."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We removed from you your burden[1945]",
+          "footnotes": "[1945] By forgiving any errors which you may have committed previously or might commit consequently. \"Burden\" can also refer to the anxiety experienced by the Prophet (ﷺ) at the beginning of his mission."
+        },
+        "english_rwwad": {
+          "text": "and relieved you of your burden[1]",
+          "footnotes": "[1] forgave your previous or future errors, or relieved you of the anxiety you experienced at the beginning of your mission."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Which had weighed upon your back",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that weighed down your back,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And raised high for you your repute.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and raised high your fame for you[1]?",
+          "footnotes": "[1] Allah raised the Prophet's name in numerous ways, such as his name is mentioned twice in the call to prayer five times a day, as well the second call to prayer; at the end of each of the five daily prayers; believers invoke Allah’s blessings upon him and his family; and upon reverting to Islam, his name is mentioned, etc."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "For indeed, with hardship [will be] ease [i.e., relief].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "For indeed, with hardship comes ease[1],",
+          "footnotes": "[1] In Arabic grammar, if a definite noun is repeated, it is referring to the same thing. However, if an indefinite noun is repeated, it is referring to two different things. So here in this and the coming verse they refer to one hardship (a definite noun) and two eases (an indefinite noun), which manifests Allah’s favors upon His servants even in times of hardships."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, with hardship [will be] ease.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "indeed, with hardship comes ease.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So when you have finished [your duties], then stand up [for worship].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So whenever you are free[1], strive in worship,",
+          "footnotes": "[1] Of your duties."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+      "translations": {
+        "english_saheeh": {
+          "text": "And to your Lord direct [your] longing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and to your Lord [alone] turn in devotion.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

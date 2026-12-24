@@ -1,0 +1,124 @@
+{
+  "number": 99,
+  "ayahCount": 8,
+  "arabicName": "الزلزلة",
+  "transliterationName": "Az-Zalzala",
+  "englishName": "The Earthquake",
+  "revelationType": "Medinan",
+  "revelationOrder": 93,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the earth is shaken with its [final] earthquake",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When the earth is shaken with a mighty quake,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the earth discharges its burdens[1962]",
+          "footnotes": "[1962] See verse 84:4."
+        },
+        "english_rwwad": {
+          "text": "and the earth throws out its burdens[1],",
+          "footnotes": "[1] i.e., its dead bodies and treasures."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And man says,[1963] \"What is [wrong] with it?\" -",
+          "footnotes": "[1963] In terror and amazement."
+        },
+        "english_rwwad": {
+          "text": "and man says[1], “What is the matter with it?”",
+          "footnotes": "[1] In terror and astonishment."
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "That Day, it will report its news",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "On that Day it will recount all its news,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Because your Lord has inspired [i.e., commanded] it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "because your Lord has inspired it [to do so].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "That Day, the people will depart[1964] separated [into categories] to be shown [the result of] their deeds.",
+          "footnotes": "[1964] From the place of Judgement to their final abode. Another interpretation is \"emerge separately\" (from the graves) ."
+        },
+        "english_rwwad": {
+          "text": "On that Day all people will come forward in separate groups to be shown their deeds[1].",
+          "footnotes": "[1] From the place of Judgment to see the consequences of their deeds, whether to Paradise or to Hell."
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So whoever does an atom's weight[1965] of good will see it,",
+          "footnotes": "[1965] Or \"the weight of a small ant.\""
+        },
+        "english_rwwad": {
+          "text": "So whoever does an atom’s weight[1] of good will see it,",
+          "footnotes": "[1] Or a small ant’s weight."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And whoever does an atom's weight of evil will see it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and whoever does an atom’s weight of evil will see it.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

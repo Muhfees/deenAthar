@@ -1,0 +1,404 @@
+{
+  "number": 71,
+  "ayahCount": 28,
+  "arabicName": "نوح",
+  "transliterationName": "Nooh",
+  "englishName": "Noah",
+  "revelationType": "Meccan",
+  "revelationOrder": 71,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِنَّآ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ أَنْ أَنذِرْ قَوْمَكَ مِن قَبْلِ أَن يَأْتِيَهُمْ عَذَابٌ أَلِيمٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We sent Noah to his people, [saying], \"Warn your people before there comes to them a painful punishment.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, We sent Noah to his people, [saying], “Warn your people before there comes to them a painful punishment.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "قَالَ يَٰقَوْمِ إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"O my people, indeed I am to you a clear warner -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said: “O my people, indeed I am a clear warner to you,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱتَّقُوهُ وَأَطِيعُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To worship Allāh, fear Him and obey me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that you worship Allah and fear Him, and obey me;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "يَغْفِرْ لَكُم مِّن ذُنُوبِكُمْ وَيُؤَخِّرْكُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى إِنَّ أَجَلَ ٱللَّهِ إِذَا جَآءَ لَا يُؤَخَّرُ لَوْ كُنتُمْ تَعْلَمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He [i.e., Allāh] will forgive you of your sins and delay you for a specified term. Indeed, the time [set by] Allāh, when it comes, will not be delayed, if you only knew.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He will forgive you some of your sins and grant you respite until an appointed term[1]. Indeed, when Allah’s appointed term comes, it cannot be delayed, if you only knew!”",
+          "footnotes": "[1] i.e., until the time your life comes to an end."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًا وَنَهَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"My Lord, indeed I invited my people [to truth] night and day.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “My Lord, I have surely called my people night and day,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "But my invitation increased them not except in flight [i.e., aversion].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but my call only drove them further away.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَإِنِّى كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوٓا۟ أَصَٰبِعَهُمْ فِىٓ ءَاذَانِهِمْ وَٱسْتَغْشَوْا۟ ثِيَابَهُمْ وَأَصَرُّوا۟ وَٱسْتَكْبَرُوا۟ ٱسْتِكْبَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments,[1761] persisted, and were arrogant with [great] arrogance.",
+          "footnotes": "[1761] Refusing to look or listen."
+        },
+        "english_rwwad": {
+          "text": "Every time I call them so that You may forgive them, they thrust their fingers into their ears and cover their faces with their garments[1], and persist in obstinacy and grow extremely arrogant.",
+          "footnotes": "[1] Refusing to see me or listen to my call."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then I invited them publicly.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then I called them openly,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then I announced to them and [also] confided to them secretly",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then I addressed them in public and in private,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I said, ‘Seek forgiveness from your Lord. Indeed, He is Most Forgiving.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will send [rain from] the sky upon you in [continuing] showers",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He will shower you with abundant rain from the sky,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّٰتٍ وَيَجْعَل لَّكُمْ أَنْهَٰرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And give you increase in wealth and children and provide for you gardens and provide for you rivers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and He will give you wealth and children, and bestow upon you gardens and rivers.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "What is [the matter] with you that you do not attribute to Allāh [due] grandeur",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is the matter with you that you do not fear the Majesty of Allah[1],",
+          "footnotes": "[1] While disobeying Him carelessly."
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَقَدْ خَلَقَكُمْ أَطْوَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "While He has created you in stages?[1762]",
+          "footnotes": "[1762] i.e., in various progressive states and conditions. See also 22:5 and 23:12-14 in reference to development of the embryo."
+        },
+        "english_rwwad": {
+          "text": "when He has created you in stages[1]?",
+          "footnotes": "[1] See 22:5 and 23:12-14 for the stages of the embryo."
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Do you not consider how Allāh has created seven heavens in layers[1763]",
+          "footnotes": "[1763] See footnote to 67:3."
+        },
+        "english_rwwad": {
+          "text": "Do you not see how Allah has created seven heavens, one above another,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "وَجَعَلَ ٱلْقَمَرَ فِيهِنَّ نُورًا وَجَعَلَ ٱلشَّمْسَ سِرَاجًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And made the moon therein a [reflected] light and made the sun a burning lamp?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and has placed the moon therein as a light and the sun as a burning lamp?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Allāh has caused you to grow from the earth a [progressive] growth.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah has produced you from the earth like a plant[1],",
+          "footnotes": "[1] i.e., your father Adam, whom Allah created from clay."
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "ثُمَّ يُعِيدُكُمْ فِيهَا وَيُخْرِجُكُمْ إِخْرَاجًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then He will return you into it and extract you [another] extraction.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then He will return you into it and then will bring you out again.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلْأَرْضَ بِسَاطًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Allāh has made for you the earth an expanse",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah has made the earth widespread for you",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "لِّتَسْلُكُوا۟ مِنْهَا سُبُلًا فِجَاجًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "That you may follow therein roads of passage.'\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so that you may tread its spacious paths[1].’”",
+          "footnotes": "[1] In the pursuit of a lawful livelihood."
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "قَالَ نُوحٌ رَّبِّ إِنَّهُمْ عَصَوْنِى وَٱتَّبَعُوا۟ مَن لَّمْ يَزِدْهُ مَالُهُۥ وَوَلَدُهُۥٓ إِلَّا خَسَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Noah said, \"My Lord, indeed they have disobeyed me and followed him whose wealth and children will not increase him except in loss.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Noah said, “My Lord, they have disobeyed me and followed those whose wealth and children did not increase them except in loss[1].",
+          "footnotes": "[1] i.e., the lowly people among them followed their wealthy chiefs."
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "وَمَكَرُوا۟ مَكْرًا كُبَّارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they conspired an immense conspiracy",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They have contrived a mighty plot.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And said, 'Never leave your gods and never leave Wadd or Suwāʿ or Yaghūth and Yaʿūq and Nasr.'[1764]",
+          "footnotes": "[1764] These were the names of specific idols named after pious men of earlier generations."
+        },
+        "english_rwwad": {
+          "text": "They said, ‘Do not abandon your gods; and do not abandon Wadd, Suwā‘, Yaghūth, Ya‘ūq, and Nasr[1].’",
+          "footnotes": "[1] These were the names of idols named after pious men of past generations before the time of Noah, to commemorate them. In later generations, people started worshiping these idols."
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "وَقَدْ أَضَلُّوا۟ كَثِيرًا وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا ضَلَٰلًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And already they have misled many. And, [my Lord], do not increase the wrongdoers except in error.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They have led many astray. So [O Lord], do not increase the wrongdoers except in error.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "مِّمَّا خَطِيٓـَٰٔتِهِمْ أُغْرِقُوا۟ فَأُدْخِلُوا۟ نَارًا فَلَمْ يَجِدُوا۟ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Because of their sins they were drowned and put into the Fire, and they found not for themselves besides Allāh [any] helpers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Because of their sins, they were drowned and then were cast into the Fire, and they did not find any helpers against Allah.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "وَقَالَ نُوحٌ رَّبِّ لَا تَذَرْ عَلَى ٱلْأَرْضِ مِنَ ٱلْكَٰفِرِينَ دَيَّارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Noah said, \"My Lord, do not leave upon the earth from among the disbelievers an inhabitant.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Noah said, “My Lord, do not leave on earth a single disbeliever.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "إِنَّكَ إِن تَذَرْهُمْ يُضِلُّوا۟ عِبَادَكَ وَلَا يَلِدُوٓا۟ إِلَّا فَاجِرًا كَفَّارًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, if You leave them, they will mislead Your servants and not beget except [every] wicked one and [confirmed] disbeliever.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "For if You leave them, they will surely lead Your slaves astray and beget none but wicked disbelievers.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارًۢا",
+      "translations": {
+        "english_saheeh": {
+          "text": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "My Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and women, and do not increase the wrongdoers except in ruin.”",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

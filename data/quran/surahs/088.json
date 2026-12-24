@@ -1,0 +1,376 @@
+{
+  "number": 88,
+  "ayahCount": 26,
+  "arabicName": "الغاشية",
+  "transliterationName": "Al-Ghaashiya",
+  "englishName": "The Overwhelming",
+  "revelationType": "Meccan",
+  "revelationOrder": 68,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Has there reached you the report of the Overwhelming [event]?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Has there come to you the story of the Overwhelming Event?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وُجُوهٌ يَوْمَئِذٍ خَٰشِعَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Some] faces, that Day, will be humbled,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "On that Day, some faces will be humiliated,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "عَامِلَةٌ نَّاصِبَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Working [hard] and exhausted.[1910]",
+          "footnotes": "[1910] Another accepted meaning is \"They were working hard and exhausted,\" i.e., doing deeds during worldly life which did not benefit them since they were not accompanied by faith or done for the acceptance of Allāh (subḥānahu wa taʿālā) ."
+        },
+        "english_rwwad": {
+          "text": "overburdened and weary[1],",
+          "footnotes": "[1] They will be burdened with the heavy shackles in the Hereafter, or they performed deeds in their worldly life which were bereft of faith or not done for the sake of Allah."
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "تَصْلَىٰ نَارًا حَامِيَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will [enter to] burn in an intensely hot Fire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as they burn in a scorching Fire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will be given drink from a boiling spring.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will be made to drink from a boiling spring,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For them there will be no food except from a poisonous, thorny plant",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and they will have no food except bitter thorny plants,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Which neither nourishes nor avails against hunger.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "which neither nourish nor satisfy hunger.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Other] faces, that Day, will show pleasure.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Other faces on that Day will be joyful,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "لِّسَعْيِهَا رَاضِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "With their effort [they are] satisfied",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "well-pleased with their past striving,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "فِى جَنَّةٍ عَالِيَةٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "In an elevated garden,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "in an elevated garden,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً",
+      "translations": {
+        "english_saheeh": {
+          "text": "Wherein they will hear no unsuitable speech.[1911]",
+          "footnotes": "[1911] i.e., any insult, falsehood, immorality, idle or vain talk, etc."
+        },
+        "english_rwwad": {
+          "text": "wherein no idle talk will be heard[1].",
+          "footnotes": "[1] Rather than an insult, falsehood, immorality, etc."
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "فِيهَا عَيْنٌ جَارِيَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Within it is a flowing spring.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "There will be a flowing spring;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "فِيهَا سُرُرٌ مَّرْفُوعَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Within it are couches raised high",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and couches raised high,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَأَكْوَابٌ مَّوْضُوعَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And cups put in place",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and cups placed ready,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "وَنَمَارِقُ مَصْفُوفَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And cushions lined up",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and cushions lined up,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And carpets spread around.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and splendid carpets spread out.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then do they not look at the camels - how they are created?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do they not reflect on the camel, how it is created;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And at the sky - how it is raised?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the sky, how it is raised high;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And at the mountains - how they are erected?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the mountains, how they are firmly set up;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And at the earth - how it is spread out?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the earth, how it is spread out?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So remind, [O Muḥammad]; you are only a reminder.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So remind [O Prophet]; your duty is only to remind;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "You are not over them a controller.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "you are not assigned to compel them.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "However, he who turns away and disbelieves –",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever turns away and disbelieves,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then Allāh will punish him with the greatest punishment.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah will inflict upon him the greatest punishment[1].",
+          "footnotes": "[1] i.e., the greatest punishment is the Hellfire. The minor punishment includes disasters in worldly life and grave punishment."
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, to Us is their return.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, to Us is their return,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then indeed, upon Us is their account.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then it is for Us to call them to account.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "number": 84,
+  "ayahCount": 25,
+  "arabicName": "الإنشقاق",
+  "transliterationName": "Al-Inshiqaaq",
+  "englishName": "The Splitting Open",
+  "revelationType": "Meccan",
+  "revelationOrder": 83,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the sky has split [open]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When the sky is rent asunder,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And has listened [i.e., responded][1888] to its Lord and was obligated [to do so]",
+          "footnotes": "[1888] It will have heard Allāh's command and will have inclined immediately to compliance and willing obedience."
+        },
+        "english_rwwad": {
+          "text": "and hearkens to its Lord[1], as it must,",
+          "footnotes": "[1] In full obedience."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَإِذَا ٱلْأَرْضُ مُدَّتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the earth has been extended[1889]",
+          "footnotes": "[1889] i.e., stretched flat and spread out."
+        },
+        "english_rwwad": {
+          "text": "and when the earth is leveled out[1],",
+          "footnotes": "[1] i.e., spread out."
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَأَلْقَتْ مَا فِيهَا وَتَخَلَّتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And has cast out that within it[1890] and relinquished [it]",
+          "footnotes": "[1890] Of the dead and all else buried therein."
+        },
+        "english_rwwad": {
+          "text": "and casts out all that it contains[1], and becomes empty,",
+          "footnotes": "[1] i.e., its dead bodies and treasures buried in it."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And has listened [i.e., responded] to its Lord and was obligated [to do so] –",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and hearkens to its Lord, as it must,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "يَٰٓأَيُّهَا ٱلْإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَٰقِيهِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "O mankind, indeed you are laboring toward your Lord with [great] exertion[1891] and will meet it.[1892]",
+          "footnotes": "[1891] i.e., striving throughout your life until you meet your Lord, hastening toward death.\n[1892] i.e., you will find all that you intended and accomplished awaiting you in the Hereafter. Another meaning is \"And will meet Him [i.e., your Lord]\" and be recompensed in full by Him."
+        },
+        "english_rwwad": {
+          "text": "O humans, you are toiling towards your Lord[1], and you will surely meet Him[2].",
+          "footnotes": "[1] i.e., striving in doing good or evil until you meet your Lord.\n [2] To be recompensed by Him for your deeds."
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then as for he who is given his record in his right hand,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Whoever is given his Record in his right hand,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will be judged with an easy account",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "he will have an easy reckoning,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُورًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And return to his people in happiness.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and he will return to his people joyfully.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ وَرَآءَ ظَهْرِهِۦ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But as for he who is given his record behind his back,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever is given his Record from behind his back,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "فَسَوْفَ يَدْعُوا۟ ثُبُورًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will cry out for destruction",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "he will call out for destruction,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "وَيَصْلَىٰ سَعِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [enter to] burn in a Blaze.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and he will enter the Blazing Fire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "إِنَّهُۥ كَانَ فِىٓ أَهْلِهِۦ مَسْرُورًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, he had [once] been among his people in happiness;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, he used to live among his people joyfully,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, he had thought he would never return [to Allāh].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, he thought that he would never return [to Allah].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "بَلَىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "But yes! Indeed, his Lord was ever, of him, Seeing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed he will! His Lord was always watching him.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So I swear by the twilight glow",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, I swear by the twilight,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "وَٱلَّيْلِ وَمَا وَسَقَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the night and what it envelops",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the night and what it covers,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "وَٱلْقَمَرِ إِذَا ٱتَّسَقَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the moon when it becomes full",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the moon when it becomes full,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[That] you will surely embark upon [i.e., experience] state after state.[1893]",
+          "footnotes": "[1893] i.e., various stages, both in this life and in the Hereafter."
+        },
+        "english_rwwad": {
+          "text": "you will surely pass from one stage to another[1].",
+          "footnotes": "[1] i.e., from sperm-drop to clinging clot to lump, from life to death to resurrection."
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "فَمَا لَهُمْ لَا يُؤْمِنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So what is [the matter] with them [that] they do not believe,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then what is the matter with them that they do not believe,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "وَإِذَا قُرِئَ عَلَيْهِمُ ٱلْقُرْءَانُ لَا يَسْجُدُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the Qur’ān is recited to them, they do not prostrate [to Allāh]?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the Qur’an is recited to them, they do not prostrate?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "بَلِ ٱلَّذِينَ كَفَرُوا۟ يُكَذِّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But those who have disbelieved deny,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Rather, the disbelievers persist in denying it,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "وَٱللَّهُ أَعْلَمُ بِمَا يُوعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Allāh is most knowing of what they keep within themselves.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but Allah knows best whatever they harbor in their hearts.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So give them tidings of a painful punishment,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So give them the tidings of a painful punishment.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۭ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Except for those who believe and do righteous deeds. For them is a reward uninterrupted.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But those who believe and do righteous deeds will have a never-ending reward.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

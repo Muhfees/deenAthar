@@ -1,0 +1,642 @@
+{
+  "number": 50,
+  "ayahCount": 45,
+  "arabicName": "ق",
+  "transliterationName": "Qaaf",
+  "englishName": "The letter Qaaf",
+  "revelationType": "Meccan",
+  "revelationOrder": 34,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "قٓ وَٱلْقُرْءَانِ ٱلْمَجِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Qāf.[1524] By the honored Qur’ān...[1525]",
+          "footnotes": "[1524] See footnote to 2:1.\n[1525] See footnote to 38:1."
+        },
+        "english_rwwad": {
+          "text": "Qāf[1]. By the Glorious Qur’an!",
+          "footnotes": "[1] See footnote 2:1."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "بَلْ عَجِبُوٓا۟ أَن جَآءَهُم مُّنذِرٌ مِّنْهُمْ فَقَالَ ٱلْكَٰفِرُونَ هَٰذَا شَىْءٌ عَجِيبٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But they wonder that there has come to them a warner from among themselves, and the disbelievers say, \"This is an amazing thing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But they wonder that a warner has come to them from among themselves, so the disbelievers say, “This is something strange!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًا ذَٰلِكَ رَجْعٌۢ بَعِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When we have died and have become dust, [we will return to life]? That is a distant [i.e., unlikely] return.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What! When we have died and become dust, [will we return to life]? That is a far-fetched return.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "قَدْ عَلِمْنَا مَا تَنقُصُ ٱلْأَرْضُ مِنْهُمْ وَعِندَنَا كِتَٰبٌ حَفِيظٌۢ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We know what the earth diminishes [i.e., consumes] of them, and with Us is a retaining record.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We certainly know what the earth consumes of them [after their death], and with Us is a Preserved Record[1].",
+          "footnotes": "[1] Or a Record that preserves everything."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "بَلْ كَذَّبُوا۟ بِٱلْحَقِّ لَمَّا جَآءَهُمْ فَهُمْ فِىٓ أَمْرٍ مَّرِيجٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But they denied the truth when it came to them, so they are in a confused condition.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Rather they rejected the truth when it came to them, so they are in a state of confusion[1].",
+          "footnotes": "[1] They are in confusion concerning the Qur’an, claiming that it is poetry, magic, or ancient fables. They are also in confusion concerning the Prophet (ﷺ), claiming that he is a poet, a fabricator, or insane."
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "أَفَلَمْ يَنظُرُوٓا۟ إِلَى ٱلسَّمَآءِ فَوْقَهُمْ كَيْفَ بَنَيْنَٰهَا وَزَيَّنَّٰهَا وَمَا لَهَا مِن فُرُوجٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have they not looked at the heaven above them - how We structured it and adorned it and [how] it has no rifts?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have they not then looked at the sky above them – how We built it and adorned it [with stars], and it has no rifts?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَٱلْأَرْضَ مَدَدْنَٰهَا وَأَلْقَيْنَا فِيهَا رَوَٰسِىَ وَأَنۢبَتْنَا فِيهَا مِن كُلِّ زَوْجٍۭ بَهِيجٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the earth - We spread it out and cast therein firmly set mountains and made grow therein [something] of every beautiful kind,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We have spread out the earth and set therein firm mountains, and caused to grow therein plants of every pleasant kind,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "تَبْصِرَةً وَذِكْرَىٰ لِكُلِّ عَبْدٍ مُّنِيبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Giving insight and a reminder for every servant who turns [to Allāh].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as a source of insight and a reminder to every slave who turns [to Allah].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَنَزَّلْنَا مِنَ ٱلسَّمَآءِ مَآءً مُّبَٰرَكًا فَأَنۢبَتْنَا بِهِۦ جَنَّٰتٍ وَحَبَّ ٱلْحَصِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We have sent down blessed rain from the sky and made grow thereby gardens and grain from the harvest",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We send down from the sky blessed rain, with which We cause to grow gardens and grain for harvest,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَٱلنَّخْلَ بَاسِقَٰتٍ لَّهَا طَلْعٌ نَّضِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And lofty palm trees having fruit arranged in layers -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and towering palm trees having clustered fruit,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "رِّزْقًا لِّلْعِبَادِ وَأَحْيَيْنَا بِهِۦ بَلْدَةً مَّيْتًا كَذَٰلِكَ ٱلْخُرُوجُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "As provision for the servants, and We have given life thereby to a dead land. Thus is the emergence [i.e., resurrection].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as a provision for people, and We revive thereby a dead land; likewise will be the resurrection.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَأَصْحَٰبُ ٱلرَّسِّ وَثَمُودُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The people of Noah denied before them,[1526] and the companions of the well[1527] and Thamūd",
+          "footnotes": "[1526] i.e., before the disbelievers of Makkah.\n[1527] See footnote to 25:38."
+        },
+        "english_rwwad": {
+          "text": "The people of Noah rejected [the truth] before them[1], as well as the companions of the Well[2] and Thamūd,",
+          "footnotes": "[1] i.e., before the pagans of Makkah.\n [2] i.e., people of prophet Shu‘ayb or other people. See footnote 25:38."
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "وَعَادٌ وَفِرْعَوْنُ وَإِخْوَٰنُ لُوطٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And ʿAad and Pharaoh and the brothers [i.e., people] of Lot",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and so did ‘Ād, Pharaoh, the people of Lot,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَأَصْحَٰبُ ٱلْأَيْكَةِ وَقَوْمُ تُبَّعٍ كُلٌّ كَذَّبَ ٱلرُّسُلَ فَحَقَّ وَعِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the companions of the thicket and the people of Tubbaʿ. All denied the messengers, so My threat was justly fulfilled.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and the dwellers of the Forest[1], and the people of Tubba‘[2]. All of them rejected the messengers, so My warning was fulfilled.",
+          "footnotes": "[1] i.e., the people of Shu‘ayb (عليه السلام).\n [2] Tubba‘ al-Himyari, an ancient righteous Yemeni king. See 44:37."
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "أَفَعَيِينَا بِٱلْخَلْقِ ٱلْأَوَّلِ بَلْ هُمْ فِى لَبْسٍ مِّنْ خَلْقٍ جَدِيدٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did We fail in the first creation? But they are in confusion over a new creation.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Were We wearied by their first creation? No indeed, yet they are in confusion concerning the second creation.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ وَنَعْلَمُ مَا تُوَسْوِسُ بِهِۦ نَفْسُهُۥ وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ ٱلْوَرِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We have already created man and know what his soul whispers to him, and We are closer[1528] to him than [his] jugular vein.",
+          "footnotes": "[1528] In absolute knowledge of everything about him. \"We\" has also been interpreted to mean the angels who are mentioned in the following verse."
+        },
+        "english_rwwad": {
+          "text": "We have created man and know what his soul whispers within him, for We are closer to him than his jugular vein[1].",
+          "footnotes": "[1] i.e., We have absolute knowledge of everything about him, or Our angels are closer to him, as mentioned in the next verse."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "إِذْ يَتَلَقَّى ٱلْمُتَلَقِّيَانِ عَنِ ٱلْيَمِينِ وَعَنِ ٱلشِّمَالِ قَعِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When the two receivers [i.e., recording angels] receive,[1529] seated on the right and on the left.",
+          "footnotes": "[1529] And record each word and deed."
+        },
+        "english_rwwad": {
+          "text": "When the two angel scribes record [his deeds], constantly accompanying him[1], one seated on the right, and the other on the left[2].",
+          "footnotes": "[1] Recording each word and deed.\n [2] There are two angel scribes: one on the right of each person, recording the good deeds, while the other, on the left, records the evil deeds. They accompany humans constantly, recording everything they say and do."
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He [i.e., man] utters no word except that with him is an observer prepared [to record].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Not a single word he utters but there is with him a vigilant watcher, ready [to record it].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the intoxication of death will bring the truth; that is what you were trying to avoid.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "The throes of death will come with the truth[1]. This is what you were trying to avoid.",
+          "footnotes": "[1] When a disbeliever or a heedless person is in death throes, he will realize that resurrection and reckoning are true."
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَنُفِخَ فِى ٱلصُّورِ ذَٰلِكَ يَوْمُ ٱلْوَعِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the Horn will be blown. That is the Day of [carrying out] the threat.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And the Trumpet will be blown[1]; that is the Day of [the given] warning.",
+          "footnotes": "[1] i.e., the second blow that will bring all back to life for judgment."
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "وَجَآءَتْ كُلُّ نَفْسٍ مَّعَهَا سَآئِقٌ وَشَهِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And every soul will come, with it a driver and a witness.[1530]",
+          "footnotes": "[1530] i.e., one angel driving the soul to the Judgement and one to testify as to its deeds."
+        },
+        "english_rwwad": {
+          "text": "Everyone will come, accompanied by an angel to drive him and another to testify[1].",
+          "footnotes": "[1] i.e., one driving him for Judgment and another as a witness for his deeds."
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "لَّقَدْ كُنتَ فِى غَفْلَةٍ مِّنْ هَٰذَا فَكَشَفْنَا عَنكَ غِطَآءَكَ فَبَصَرُكَ ٱلْيَوْمَ حَدِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It will be said], \"You were certainly in unmindfulness of this, and We have removed from you your cover,[1531] so your sight, this Day, is sharp.\"",
+          "footnotes": "[1531] Of heedlessness, or that which had sealed your hearing, your vision and your heart from guidance."
+        },
+        "english_rwwad": {
+          "text": "“You were heedless of this; now We have removed your veil[1], so your vision is sharp Today.”",
+          "footnotes": "[1] Of heedlessness by seeing the punishment and hardships."
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "وَقَالَ قَرِينُهُۥ هَٰذَا مَا لَدَىَّ عَتِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And his companion, [the angel], will say, \"This [record] is what is with me, prepared.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "His angel-companion will say, “Here is the record ready with me.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "أَلْقِيَا فِى جَهَنَّمَ كُلَّ كَفَّارٍ عَنِيدٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh will say], \"Throw into Hell every obstinate disbeliever,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[It will be said to the two angels], “Throw into Hell every obstinate disbeliever,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ مُّرِيبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Preventer of good, aggressor, and doubter,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "every withholder of good, transgressor, and doubter,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "ٱلَّذِى جَعَلَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ فَأَلْقِيَاهُ فِى ٱلْعَذَابِ ٱلشَّدِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who made [as equal] with Allāh another deity; then throw him into the severe punishment.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who set up with Allah another god. Throw him into the severe punishment.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "قَالَ قَرِينُهُۥ رَبَّنَا مَآ أَطْغَيْتُهُۥ وَلَٰكِن كَانَ فِى ضَلَٰلٍۭ بَعِيدٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "His [devil] companion will say, \"Our Lord, I did not make him transgress, but he [himself] was in extreme error.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "His [devil] companion will say, “Our Lord, I did not mislead him, but he himself was far astray.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "قَالَ لَا تَخْتَصِمُوا۟ لَدَىَّ وَقَدْ قَدَّمْتُ إِلَيْكُم بِٱلْوَعِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] will say, \"Do not dispute before Me, while I had already presented to you the threat [i.e., warning].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah will say, “Do not argue in My presence, for I had already given you the warning.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "مَا يُبَدَّلُ ٱلْقَوْلُ لَدَىَّ وَمَآ أَنَا۠ بِظَلَّٰمٍ لِّلْعَبِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The word [i.e., decree] will not be changed with Me, and never will I be unjust to the servants.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "My Word cannot be changed, nor am I unjust to My slaves.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "يَوْمَ نَقُولُ لِجَهَنَّمَ هَلِ ٱمْتَلَأْتِ وَتَقُولُ هَلْ مِن مَّزِيدٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On the Day We will say to Hell, \"Have you been filled?\" and it will say, \"Are there some more,\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[Beware of] the Day when We will say to Hell, “Have you reached your fill?” It will say, “Are there any more?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "وَأُزْلِفَتِ ٱلْجَنَّةُ لِلْمُتَّقِينَ غَيْرَ بَعِيدٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Paradise will be brought near to the righteous, not far,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Paradise will be brought near to the righteous, not far off.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "هَٰذَا مَا تُوعَدُونَ لِكُلِّ أَوَّابٍ حَفِيظٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It will be said], \"This is what you were promised - for every returner [to Allāh] and keeper [of His covenant].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[It will be said], “This is what you were promised; this is for everyone who constantly turned [to Allah] and was dutiful,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "مَّنْ خَشِىَ ٱلرَّحْمَٰنَ بِٱلْغَيْبِ وَجَآءَ بِقَلْبٍ مُّنِيبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who feared the Most Merciful in the unseen and came with a heart returning [in repentance].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "who feared the Most Compassionate unseen[1], and came with a devoted heart.",
+          "footnotes": "[1] Or while he is in private."
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "ٱدْخُلُوهَا بِسَلَٰمٍ ذَٰلِكَ يَوْمُ ٱلْخُلُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Enter it in peace. This is the Day of Eternity.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Enter it in peace. This is the Day of eternity.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "لَهُم مَّا يَشَآءُونَ فِيهَا وَلَدَيْنَا مَزِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will have whatever they wish therein, and with Us is more.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will have therein whatever they wish for, and We have yet more[1].",
+          "footnotes": "[1] Of unimaginable pleasures, such as looking at the Face of Allah Almighty. See 10:26 and 75:22-23."
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "وَكَمْ أَهْلَكْنَا قَبْلَهُم مِّن قَرْنٍ هُمْ أَشَدُّ مِنْهُم بَطْشًا فَنَقَّبُوا۟ فِى ٱلْبِلَٰدِ هَلْ مِن مَّحِيصٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And how many a generation before them did We destroy who were greater than them in [striking] power and had explored throughout the lands. Is there any place of escape?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How many nations We destroyed before these [Makkans] who were stronger than them in might! They sought refuge in the land. Did they find any escape?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "إِنَّ فِى ذَٰلِكَ لَذِكْرَىٰ لِمَن كَانَ لَهُۥ قَلْبٌ أَوْ أَلْقَى ٱلسَّمْعَ وَهُوَ شَهِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed in that is a reminder for whoever has a heart or who listens while he is present [in mind].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, in that is a reminder for anyone who has a [mindful] heart or lends an attentive ear.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "وَلَقَدْ خَلَقْنَا ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا فِى سِتَّةِ أَيَّامٍ وَمَا مَسَّنَا مِن لُّغُوبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We did certainly create the heavens and earth and what is between them in six days, and there touched Us no weariness.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, We created the heavens and earth and all that is between them in six days, and no weariness touched Us[1].",
+          "footnotes": "[1] It is believed that this verse came in response to the Jews who claimed that after the Lord made the heavens and the earth in six days, He rested on the seventh day. See Exodus 31:17."
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ ٱلْغُرُوبِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So be patient, [O Muḥammad], over what they say and exalt [Allāh] with praise of your Lord before the rising of the sun and before its setting,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So bear patiently [O Prophet] what they say, and glorify with the praise of your Lord before sunrise and before sunset[1].",
+          "footnotes": "[1] This and the following verse refer to the times of the five daily prayers: before the sun rises and sets (i.e., the Fajr, Zhuhr, and ‘Asr prayers)."
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "وَمِنَ ٱلَّيْلِ فَسَبِّحْهُ وَأَدْبَٰرَ ٱلسُّجُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [in part] of the night exalt Him and after prostration [i.e., prayer].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And glorify Him in the night[1] and after the prayers.",
+          "footnotes": "[1] The night (the Maghrib, ‘Ishā’ prayers)."
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "وَٱسْتَمِعْ يَوْمَ يُنَادِ ٱلْمُنَادِ مِن مَّكَانٍ قَرِيبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And listen on the Day when the Caller[1532] will call out from a place that is near -",
+          "footnotes": "[1532] An angel who will call out Allāh's command for the Resurrection."
+        },
+        "english_rwwad": {
+          "text": "And listen! On the Day when the Caller will call out from a nearby place[1],",
+          "footnotes": "[1] The angel who will blow the second trumpet for the Resurrection."
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "يَوْمَ يَسْمَعُونَ ٱلصَّيْحَةَ بِٱلْحَقِّ ذَٰلِكَ يَوْمُ ٱلْخُرُوجِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day they will hear the blast [of the Horn] in truth. That is the Day of Emergence [from the graves].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the Day when they will hear the Blast [of the second Trumpet] in truth[1]. That is the Day of Resurrection.",
+          "footnotes": "[1] See footnote below 50:20."
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "إِنَّا نَحْنُ نُحْىِۦ وَنُمِيتُ وَإِلَيْنَا ٱلْمَصِيرُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it is We who give life and cause death, and to Us is the destination",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, it is We Who give life and cause death, and to Us is the final return.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "يَوْمَ تَشَقَّقُ ٱلْأَرْضُ عَنْهُمْ سِرَاعًا ذَٰلِكَ حَشْرٌ عَلَيْنَا يَسِيرٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On the Day the earth breaks away from them [and they emerge] rapidly; that is a gathering easy for Us.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "On the Day when the earth will be rent asunder for them as they hasten forth [from their graves]; that is an easy gathering for Us.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ وَمَآ أَنتَ عَلَيْهِم بِجَبَّارٍ فَذَكِّرْ بِٱلْقُرْءَانِ مَن يَخَافُ وَعِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We are most knowing of what they say, and you are not over them a tyrant.[1533] But remind by the Qur’ān whoever fears My threat.",
+          "footnotes": "[1533] Forcing people to belief or submission."
+        },
+        "english_rwwad": {
+          "text": "We know best what they say, and you are not there to compel them to believe. But remind with the Qur’an those who fear My warning.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "number": 77,
+  "ayahCount": 50,
+  "arabicName": "المرسلات",
+  "transliterationName": "Al-Mursalaat",
+  "englishName": "The Emissaries",
+  "revelationType": "Meccan",
+  "revelationOrder": 33,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلْمُرْسَلَٰتِ عُرْفًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "By those [winds] sent forth in gusts",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By those [winds] sent forth in succession,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "فَٱلْعَٰصِفَٰتِ عَصْفًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And the winds that blow violently",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those that blow violently,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَٱلنَّٰشِرَٰتِ نَشْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the winds that spread [clouds]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and scatter [rainclouds] far and wide,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "فَٱلْفَٰرِقَٰتِ فَرْقًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those [angels] who bring criterion[1816]",
+          "footnotes": "[1816] To Allāh's human messengers."
+        },
+        "english_rwwad": {
+          "text": "and by those [angels] who bring the criterion[1],",
+          "footnotes": "[1] To Allah’s messengers to distinguish between truth and falsehood."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "فَٱلْمُلْقِيَٰتِ ذِكْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And those [angels] who deliver a message",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and those who deliver revelation,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "عُذْرًا أَوْ نُذْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "As justification or warning,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "leaving no excuse or giving warning –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, what you are promised is to occur.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "what you are promised will surely come to pass.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So when the stars are obliterated",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So when the stars are effaced,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the heaven is opened",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the sky is split apart,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the mountains are blown away",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when the mountains are blown away,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when the messengers' time has come...[1817]",
+          "footnotes": "[1817] i.e., when they are gathered to witness concerning their nations. The sentence's conclusion is understood to be \"...the promised judgement will then take place.\""
+        },
+        "english_rwwad": {
+          "text": "and when the messengers are gathered at their appointed time[1],",
+          "footnotes": "[1] To testify concerning their nations."
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For what Day was it postponed?[1818]",
+          "footnotes": "[1818] \"It\" may refer to either the aforementioned occurrences collectively or to the testimony of the messengers."
+        },
+        "english_rwwad": {
+          "text": "until which Day has all this been postponed?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "لِيَوْمِ ٱلْفَصْلِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For the Day of Judgement.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Until the Day of Judgment.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is the Day of Judgement?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what the Day of Judgment is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe,[1819] that Day, to the deniers.",
+          "footnotes": "[1819] i.e., death and destruction."
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers[1]!",
+          "footnotes": "[1] i.e., Death and destruction be upon them."
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did We not destroy the former peoples?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Did We not destroy the earlier nations?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then We will follow them with the later ones.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then We will do likewise to the later ones.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Thus do We deal with the criminals.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This is how We deal with the wicked.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did We not create you from a liquid disdained?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Did We not create you from a lowly fluid,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "فَجَعَلْنَٰهُ فِى قَرَارٍ مَّكِينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We placed it in a firm lodging [i.e., the womb]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then We placed it in a secure repository",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "إِلَىٰ قَدَرٍ مَّعْلُومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For a known extent.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "for a determined period[1]?",
+          "footnotes": "[1] See 23:12-14"
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "فَقَدَرْنَا فَنِعْمَ ٱلْقَٰدِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We determined [it], and excellent [are We] to determine.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So We determined it; how excellently We determine!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have We not made the earth a container",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have We not made the earth a receptacle[1]",
+          "footnotes": "[1] i.e., a lodging, a container that contains all people."
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "أَحْيَآءً وَأَمْوَٰتًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Of the living and the dead?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "for the living and the dead,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍ وَأَسْقَيْنَٰكُم مَّآءً فُرَاتًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We placed therein lofty, firmly set mountains and have given you to drink sweet water.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and placed therein firm towering mountains, and given you fresh water to drink?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[They will be told], \"Proceed to that which you used to deny.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be told,] “Proceed to that [Fire] which you used to deny!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَٰثِ شُعَبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Proceed to a shadow [of smoke] having three columns",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Proceed to the shadow [of smoke] ascending in three columns,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "لَّا ظَلِيلٍ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[But having] no cool shade and availing not against the flame.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "that provides neither shade nor protection from the flames.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it throws sparks [as huge] as a fortress,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, it [i.e., Hell] throws up sparks as big as castles,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "كَأَنَّهُۥ جِمَٰلَتٌ صُفْرٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "As if they were yellowish [black] camels.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "as if they were yellowish-black camels[1].",
+          "footnotes": "[1] i.e., huge camels of a dark yellowish color, which the Arabs also called black."
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "هَٰذَا يَوْمُ لَا يَنطِقُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "This is a Day they will not speak,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This is a Day on which they will not speak,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Nor will it be permitted for them to make an excuse.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "nor will they be allowed to make excuses.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "هَٰذَا يَوْمُ ٱلْفَصْلِ جَمَعْنَٰكُمْ وَٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "This is the Day of Judgement; We will have assembled you and the former peoples.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be told,] “This is the Day of Judgment: We have gathered you along with the earlier generations.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So if you have a plan, then plan against Me.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So if you have any scheme, then plot it against Me.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَٰلٍ وَعُيُونٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the righteous will be among shades and springs",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the righteous will be amid shades and springs",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And fruits from whatever they desire,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and will have whatever fruit they desire.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Being told], \"Eat and drink in satisfaction for what you used to do.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[They will be told,] “Eat and drink joyfully, as a reward for what you used to do.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, We thus reward the doers of good.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This is how We reward those who do good.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "“Eat and enjoy yourselves for a while; you are truly wicked.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when it is said to them, \"Bow [in prayer],\" they do not bow.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When it is said to them, “Bow [in prayer],” they do not bow.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then in what statement after it [i.e., the Qur’ān] will they believe?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "In which message after this [Qur’an] will they believe?",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

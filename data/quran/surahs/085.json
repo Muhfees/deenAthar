@@ -1,0 +1,320 @@
+{
+  "number": 85,
+  "ayahCount": 22,
+  "arabicName": "البروج",
+  "transliterationName": "Al-Burooj",
+  "englishName": "The Constellations",
+  "revelationType": "Meccan",
+  "revelationOrder": 27,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "By the sky containing great stars",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "By the sky full of constellations,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the promised Day",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the promised Day,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَشَاهِدٍ وَمَشْهُودٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [by] the witness and what is witnessed,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and by the witness and the witnessed,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "قُتِلَ أَصْحَٰبُ ٱلْأُخْدُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Destroyed [i.e., cursed] were the companions of the trench[1895]",
+          "footnotes": "[1895] Or \"May they be destroyed\" or \"cursed.\" The \"companions of the trench\" (or ditch) were agents of a tyrannical king who refused to allow his people to believe in Allāh. Their evil deed in obedience to their ruler earned for them the curse of Allāh (subḥānahu wa taʿālā) ."
+        },
+        "english_rwwad": {
+          "text": "cursed be the makers of the trench[1],",
+          "footnotes": "[1] Those who worked for a tyrannical king and did not allow the people to believe in Allah. Their blind obedience to their ruler incurred upon them the curse of Allah."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "ٱلنَّارِ ذَاتِ ٱلْوَقُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Containing] the fire full of fuel,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the fire full of fuel,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "إِذْ هُمْ عَلَيْهَا قُعُودٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When they were sitting near it.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when they sat around it,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they, to what they were doing against the believers, were witnesses. [1896]",
+          "footnotes": "[1896] After casting the believers into a trench filled with fire, they sat at its edge, watching them burn to death. This event occurred before the time of Prophet Muḥammad (ﷺ) ."
+        },
+        "english_rwwad": {
+          "text": "and were witnessing what they did to the believers[1].",
+          "footnotes": "[1] After the believers were casted into a trench of fire, they sat around it watching them burn to death. It occurred long before Prophet Muhammad's (ﷺ) time."
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Their only grievance against them was that they believed in Allah, the All-Mighty, the Praiseworthy,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To whom belongs the dominion of the heavens and the earth. And Allāh, over all things, is Witness.[1897]",
+          "footnotes": "[1897] See footnote to 4:79."
+        },
+        "english_rwwad": {
+          "text": "to Whom belongs the dominion of the heavens and earth, and Allah is Witness over all things.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, those who have tortured[1898] the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire.",
+          "footnotes": "[1898] Or, in this instance, the literal meaning of \"burned\" is also appropriate."
+        },
+        "english_rwwad": {
+          "text": "Indeed, for those who tortured the believing men and women, and then did not repent, there will be the punishment of Hell and the punishment of the burning fire[1].",
+          "footnotes": "[1] Those who burned the believers will be punished with the burning fire in the Hereafter."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ جَنَّٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, those who have believed and done righteous deeds will have gardens beneath which rivers flow. That is the great attainment.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But those who believed and did righteous deeds will certainly have gardens under which rivers flow; that is the great triumph.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the assault [i.e., vengeance] of your Lord is severe.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, your Lord's grip is truly severe.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "إِنَّهُۥ هُوَ يُبْدِئُ وَيُعِيدُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it is He who originates [creation] and repeats.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, it is He Who originates [the creation] and then resurrects all,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He is the Forgiving, the Affectionate,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and He is the All-Forgiving, the Most Affectionate,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Honorable Owner of the Throne,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "the Lord of the Throne, the All-Glorious;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "فَعَّالٌ لِّمَا يُرِيدُ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Effecter of what He intends.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He does whatever He wills.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Has there reached you the story of the soldiers -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Has there come to you the story of the forces",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "فِرْعَوْنَ وَثَمُودَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Those of] Pharaoh and Thamūd?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "of Pharaoh and Thamūd?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But they who disbelieve are in [persistent] denial,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But the disbelievers are in persistent denial,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ",
+      "translations": {
+        "english_saheeh": {
+          "text": "While Allāh encompasses them from behind.[1899]",
+          "footnotes": "[1899] See footnote to 2:19"
+        },
+        "english_rwwad": {
+          "text": "although Allah encompasses them from all sides.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But this is an honored Qur’ān",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But this is a glorious Qur’an,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "فِى لَوْحٍ مَّحْفُوظٍۭ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Inscribed] in a Preserved Slate.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[inscribed] in a Preserved Tablet.",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

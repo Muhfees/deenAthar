@@ -1,0 +1,82 @@
+{
+  "number": 113,
+  "ayahCount": 5,
+  "arabicName": "الفلق",
+  "transliterationName": "Al-Falaq",
+  "englishName": "The Dawn",
+  "revelationType": "Meccan",
+  "revelationOrder": 20,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Say, \"I seek refuge in the Lord of daybreak",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Say, “I seek refuge with the Lord of the daybreak,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مِن شَرِّ مَا خَلَقَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "From the evil of that which He created",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "from the harm of all that He has created;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And from the evil of darkness when it settles",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "from the harm of darkening [night] when it spreads around,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And from the evil of the blowers in knots[2014]",
+          "footnotes": "[2014] i.e., those who practice magic."
+        },
+        "english_rwwad": {
+          "text": "from the harm of the sorceresses[1] who blow on knots,",
+          "footnotes": "[1] i.e., magicians."
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And from the evil of an envier when he envies.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and from the harm of the envier when he envies.”",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

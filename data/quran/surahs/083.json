@@ -1,0 +1,516 @@
+{
+  "number": 83,
+  "ayahCount": 36,
+  "arabicName": "المطففين",
+  "transliterationName": "Al-Mutaffifin",
+  "englishName": "Defrauding",
+  "revelationType": "Meccan",
+  "revelationOrder": 86,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "وَيْلٌ لِّلْمُطَفِّفِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe to those who give less [than due],[1878]",
+          "footnotes": "[1878] i.e., those who cheat people by giving them less than what they paid for when weighing or measuring - an amount so little as to hardly be noticed."
+        },
+        "english_rwwad": {
+          "text": "Woe to the defrauders[1],",
+          "footnotes": "[1] i.e., those who cheat people by giving them less in sale transactions, an amount so little as to hardly be noticed."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who, when they take a measure from people, take in full.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those who take full measure when they take from others,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But if they give by measure or by weight to them, they cause loss.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but they give less when they measure or weigh for them.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "أَلَا يَظُنُّ أُو۟لَٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Do they not think that they will be resurrected",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do they really not think that they will be resurrected",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "لِيَوْمٍ عَظِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "For a tremendous Day -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "for a momentous Day,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day when mankind will stand before the Lord of the worlds?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "a Day when people will stand before the Lord of the worlds?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "كَلَّآ إِنَّ كِتَٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Indeed, the record of the wicked is in sijjeen.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "No indeed! The record of the wicked is surely in Sijjīn.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is sijjeen?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "How do you know what Sijjīn is?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "كِتَٰبٌ مَّرْقُومٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is [their destination[1879] recorded in] a register inscribed.",
+          "footnotes": "[1879] The lowest depths of Hell."
+        },
+        "english_rwwad": {
+          "text": "It is a clearly inscribed Record.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Woe, that Day, to the deniers,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Woe on that Day to the deniers,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Who deny the Day of Recompense.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "those who deny the Judgment Day!",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And none deny it except every sinful transgressor.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "None denies it except every sinful transgressor.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When Our verses are recited to him, he says, \"Legends of the former peoples.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When Our verses are recited to him, he says, “Ancient fables[1]!”",
+          "footnotes": "[1] i.e., tales of old times, legends of former peoples."
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Rather, the stain has covered their hearts of that which they were earning.[1880]",
+          "footnotes": "[1880] i.e., their sins."
+        },
+        "english_rwwad": {
+          "text": "No indeed! Their hearts have been stained by what they used to commit[1]!",
+          "footnotes": "[1] i.e., their sins and evil deeds."
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍ لَّمَحْجُوبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Indeed, from their Lord, that Day, they will be partitioned.[1881]",
+          "footnotes": "[1881] i.e., they will not be able to see Him."
+        },
+        "english_rwwad": {
+          "text": "No indeed! On that Day they will be barred from seeing their Lord[1].",
+          "footnotes": "[1] As a punishment, since the believers will see Him."
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then indeed, they will [enter and] burn in Hellfire.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will then surely enter the Blazing Fire,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then it will be said [to them], \"This is what you used to deny.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "then they will be told, “This is what you used to deny.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "كَلَّآ إِنَّ كِتَٰبَ ٱلْأَبْرَارِ لَفِى عِلِّيِّينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "No! Indeed, the record of the righteous is in ʿilliyyūn.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "No indeed! The record of the righteous is certainly in ‘Illiyyīn –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what can make you know what is ʿilliyyūn?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and how do you know what ‘Illiyyūn is? –",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "كِتَٰبٌ مَّرْقُومٌ",
+      "translations": {
+        "english_saheeh": {
+          "text": "It is [their destination[1882] recorded in] a register inscribed",
+          "footnotes": "[1882] The highest elevations of Paradise."
+        },
+        "english_rwwad": {
+          "text": "it is a clearly inscribed record,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Which is witnessed by those brought near [to Allāh].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "witnessed by those who are close to Allah.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the righteous will be in pleasure",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the righteous will be in Bliss,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On adorned couches, observing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "while sitting on couches, gazing around.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ",
+      "translations": {
+        "english_saheeh": {
+          "text": "You will recognize in their faces the radiance of pleasure.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "You will see on their faces the radiance of bliss.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "يُسْقَوْنَ مِن رَّحِيقٍ مَّخْتُومٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will be given to drink [pure] wine[1883] [which was] sealed.",
+          "footnotes": "[1883] Which is delicious and does not intoxicate."
+        },
+        "english_rwwad": {
+          "text": "They will be served to drink pure wine from a sealed container,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "خِتَٰمُهُۥ مِسْكٌ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The last of it[1884] is musk. So for this let the competitors compete.",
+          "footnotes": "[1884] i.e., its lingering odor."
+        },
+        "english_rwwad": {
+          "text": "whose last sip is musk[1] – so let the competitors compete for that –",
+          "footnotes": "[1] i.e., having a lingering odor."
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And its mixture is of Tasneem,[1885]",
+          "footnotes": "[1885] The highest spring in Paradise and the most favored drink of its inhabitants."
+        },
+        "english_rwwad": {
+          "text": "and it will be mixed with water from the spring of Tasnīm[1],",
+          "footnotes": "[1] It is the highest spring in Paradise."
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "عَيْنًا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "A spring from which those near [to Allāh] drink.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "a spring from which those who are close to Allah will drink.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, those who committed crimes used to laugh at those who believed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, the wicked used to laugh at the believers;",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when they passed by them, they would exchange derisive glances.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when they passed by them, they would wink at one another,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ ٱنقَلَبُوا۟ فَكِهِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when they returned to their people, they would return jesting.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and when they went back to their people, they would return exulting.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when they saw them, they would say, \"Indeed, those are truly lost.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When they saw the believers, they would say, “These people are truly misguided,”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But they had not been sent as guardians over them.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "although they were not sent as their keepers.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟ مِنَ ٱلْكُفَّارِ يَضْحَكُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So Today[1886] those who believed are laughing at the disbelievers,",
+          "footnotes": "[1886] On the Day of Judgement."
+        },
+        "english_rwwad": {
+          "text": "So Today[1] the believers will laugh at the disbelievers,",
+          "footnotes": "[1] i.e., the Day of Judgment."
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "On adorned couches, observing.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "while sitting on couches, gazing around.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Have the disbelievers not been paid back for what they used to do?",
+          "footnotes": ""
+        }
+      }
+    }
+  ]
+}

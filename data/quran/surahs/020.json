@@ -1,0 +1,1902 @@
+{
+  "number": 20,
+  "ayahCount": 135,
+  "arabicName": "طه",
+  "transliterationName": "Taa-Haa",
+  "englishName": "Taa-Haa",
+  "revelationType": "Meccan",
+  "revelationOrder": 45,
+  "bismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "number": 1,
+      "arabicText": "طه",
+      "translations": {
+        "english_saheeh": {
+          "text": "Ṭā, Hā.[831]",
+          "footnotes": "[831] See footnote to 2:1."
+        },
+        "english_rwwad": {
+          "text": "Tā Ha[1].",
+          "footnotes": "[1] See footnote 2:1"
+        }
+      }
+    },
+    {
+      "number": 2,
+      "arabicText": "مَآ أَنزَلْنَا عَلَيْكَ ٱلْقُرْءَانَ لِتَشْقَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We have not sent down to you the Qur’ān that you be distressed",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We have not sent down the Qur’an to you [O Prophet] to cause you distress,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 3,
+      "arabicText": "إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But only as a reminder for those who fear [Allāh] -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "but as a reminder for those who fear Allah.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 4,
+      "arabicText": "تَنزِيلًا مِّمَّنْ خَلَقَ ٱلْأَرْضَ وَٱلسَّمَٰوَٰتِ ٱلْعُلَى",
+      "translations": {
+        "english_saheeh": {
+          "text": "A revelation from He who created the earth and highest heavens,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "A revelation from the One Who created the earth and the high heavens.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 5,
+      "arabicText": "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Most Merciful [who is] above the Throne established.[832]",
+          "footnotes": "[832] i.e., having ascendancy over all creation. See footnotes to 2:19 and 7:54."
+        },
+        "english_rwwad": {
+          "text": "The Most Compassionate rose over the Throne[1].",
+          "footnotes": "[1] See footnote 7:54"
+        }
+      }
+    },
+    {
+      "number": 6,
+      "arabicText": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "To Him belongs what is in the heavens and what is on the earth and what is between them and what is under the soil.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "To Him belongs all that is in the heavens and all that is on earth, and all that is between them, and all that is beneath the soil.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 7,
+      "arabicText": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if you speak aloud - then indeed, He knows the secret and what is [even] more hidden.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Whether you speak loudly [or not], He surely knows what is secret and what is even more hidden.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 8,
+      "arabicText": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Allāh - there is no deity except Him. To Him belong the best names.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah – none has the right to be worshiped except Him. He has the Most Beautiful Names.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 9,
+      "arabicText": "وَهَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And has the story of Moses reached you? -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Has there come to you the story of Moses?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 10,
+      "arabicText": "إِذْ رَءَا نَارًا فَقَالَ لِأَهْلِهِ ٱمْكُثُوٓا۟ إِنِّىٓ ءَانَسْتُ نَارًا لَّعَلِّىٓ ءَاتِيكُم مِّنْهَا بِقَبَسٍ أَوْ أَجِدُ عَلَى ٱلنَّارِ هُدًى",
+      "translations": {
+        "english_saheeh": {
+          "text": "When he saw a fire and said to his family, \"Stay here; indeed, I have perceived a fire; perhaps I can bring you a torch or find at the fire some guidance.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When he saw a fire, he said to his family, “Stay here. I have spotted a fire; I may bring you a flaming brand from it, or find some guidance at the fire[1].”",
+          "footnotes": "[1] They lost their way in the dark while traveling from Midian to Egypt."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "arabicText": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَٰمُوسَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And when he came to it, he was called, \"O Moses,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "When he came to it, he was called, “O Moses,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 12,
+      "arabicText": "إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, I am your Lord, so remove your sandals. Indeed, you are in the blessed valley of Ṭuwā.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Indeed, I am your Lord, so take off your shoes; you are in the sacred valley of Tuwa.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 13,
+      "arabicText": "وَأَنَا ٱخْتَرْتُكَ فَٱسْتَمِعْ لِمَا يُوحَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And I have chosen you, so listen to what is revealed [to you].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I have chosen you, so listen to what is being revealed:",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 14,
+      "arabicText": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, I am Allāh. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "‘Indeed, I am Allah; none has the right to be worshiped except Me, so worship Me and establish prayer to remember Me.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 15,
+      "arabicText": "إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ أَكَادُ أُخْفِيهَا لِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا تَسْعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, the Hour is coming - I almost conceal it[833] - so that every soul may be recompensed according to that for which it strives.",
+          "footnotes": "[833] Meaning that Allāh (subḥānahu wa taʿālā) keeps knowledge of the Hour hidden from everyone except Himself."
+        },
+        "english_rwwad": {
+          "text": "The Hour is certainly coming, but I almost keep it hidden[1], so that every soul will be recompensed for what it strives for.",
+          "footnotes": "[1] Allah keeps its knowledge hidden from all except its portents which the believers know through the information provided by the Prophet (ﷺ)."
+        }
+      }
+    },
+    {
+      "number": 16,
+      "arabicText": "فَلَا يَصُدَّنَّكَ عَنْهَا مَن لَّا يُؤْمِنُ بِهَا وَٱتَّبَعَ هَوَىٰهُ فَتَرْدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So do not let one avert you from it[834] who does not believe in it and follows his desire, for you [then] would perish.",
+          "footnotes": "[834] From preparation for the Hour or for the Hereafter."
+        },
+        "english_rwwad": {
+          "text": "So do not let those who disbelieve in it and follow their desires distract you from it[1], or you will perish.’",
+          "footnotes": "[1] Or from preparation for the Hour."
+        }
+      }
+    },
+    {
+      "number": 17,
+      "arabicText": "وَمَا تِلْكَ بِيَمِينِكَ يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And what is that in your right hand, O Moses?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "What is that in your right hand, O Moses?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 18,
+      "arabicText": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"It is my staff; I lean upon it, and I bring down leaves for my sheep and I have therein other uses.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “It is my staff. I lean on it and beat down leaves with it for my sheep, and I have other uses for it[1].",
+          "footnotes": "[1] Moses could have simply said, “A staff.” But he instead gave details about the staff, for he was interested in prolonging the conversation with Allah."
+        }
+      }
+    },
+    {
+      "number": 19,
+      "arabicText": "قَالَ أَلْقِهَا يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"Throw it down, O Moses.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah said, “Throw it down, O Moses!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 20,
+      "arabicText": "فَأَلْقَىٰهَا فَإِذَا هِىَ حَيَّةٌ تَسْعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So he threw it down, and thereupon it was a snake, moving swiftly.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He threw it down, and it suddenly became a slithering snake.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 21,
+      "arabicText": "قَالَ خُذْهَا وَلَا تَخَفْ سَنُعِيدُهَا سِيرَتَهَا ٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"Seize it and fear not; We will return it to its former condition.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah said, “Pick it up and have no fear. We will restore it to its former state.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 22,
+      "arabicText": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ ءَايَةً أُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And draw in your hand to your side; it will come out white without disease - another sign,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Put your hand under your armpit; it will come out shining white without blemish, as another sign[1],",
+          "footnotes": "[1] Moses had dark skin, so putting his hand under his armpit and then taking it out shining white without blemish or disease was a real miraculous sign."
+        }
+      }
+    },
+    {
+      "number": 23,
+      "arabicText": "لِنُرِيَكَ مِنْ ءَايَٰتِنَا ٱلْكُبْرَى",
+      "translations": {
+        "english_saheeh": {
+          "text": "That We may show you [some] of Our greater signs.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so that We may show you some of Our greatest signs.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 24,
+      "arabicText": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Go to Pharaoh. Indeed, he has transgressed [i.e., tyrannized].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Go to Pharaoh, for he has transgressed all bounds.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 25,
+      "arabicText": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “My Lord, reassure my heart for me,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 26,
+      "arabicText": "وَيَسِّرْ لِىٓ أَمْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And ease for me my task",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and ease my task for me,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 27,
+      "arabicText": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And untie the knot from my tongue",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and loosen the knot from my tongue[1],",
+          "footnotes": "[1] When Moses (ﷺ) was being tested by Pharaoh, he took an amber and put it in his mouth, which hindered his speech when he grew up. So, he asked Allah to help him overcome this hurdle, and Allah answered his prayer."
+        }
+      }
+    },
+    {
+      "number": 28,
+      "arabicText": "يَفْقَهُوا۟ قَوْلِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "That they may understand my speech.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so that they may understand my speech.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 29,
+      "arabicText": "وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And appoint for me a minister [i.e., assistant] from my family -",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And appoint for me a helper from my family,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 30,
+      "arabicText": "هَٰرُونَ أَخِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "Aaron, my brother.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Aaron, my brother.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 31,
+      "arabicText": "ٱشْدُدْ بِهِۦٓ أَزْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "Increase through him my strength",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Increase my strength through him,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 32,
+      "arabicText": "وَأَشْرِكْهُ فِىٓ أَمْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And let him share my task",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and let him share my task,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 33,
+      "arabicText": "كَىْ نُسَبِّحَكَ كَثِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "That we may exalt You much",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "so that we may glorify You often,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 34,
+      "arabicText": "وَنَذْكُرَكَ كَثِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And remember You much.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and remember You often.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 35,
+      "arabicText": "إِنَّكَ كُنتَ بِنَا بَصِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, You are of us ever Seeing.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "For indeed You are All-Seeing of us.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 36,
+      "arabicText": "قَالَ قَدْ أُوتِيتَ سُؤْلَكَ يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"You have been granted your request, O Moses.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah said, “You are granted your request, O Moses.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 37,
+      "arabicText": "وَلَقَدْ مَنَنَّا عَلَيْكَ مَرَّةً أُخْرَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We had already conferred favor upon you another time,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "And We had already conferred favor upon you before,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 38,
+      "arabicText": "إِذْ أَوْحَيْنَآ إِلَىٰٓ أُمِّكَ مَا يُوحَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "When We inspired to your mother what We inspired,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "when We inspired your mother with what was inspired, [saying],",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 39,
+      "arabicText": "أَنِ ٱقْذِفِيهِ فِى ٱلتَّابُوتِ فَٱقْذِفِيهِ فِى ٱلْيَمِّ فَلْيُلْقِهِ ٱلْيَمُّ بِٱلسَّاحِلِ يَأْخُذْهُ عَدُوٌّ لِّى وَعَدُوٌّ لَّهُۥ وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّى وَلِتُصْنَعَ عَلَىٰ عَيْنِىٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Saying], 'Cast him into the chest and cast it into the river, and the river will throw it onto the bank; there will take him an enemy to Me and an enemy to him.' And I bestowed upon you love from Me[835] that you would be brought up under My eye [i.e., observation and care].",
+          "footnotes": "[835] Allāh put love of Moses into the hearts of the people."
+        },
+        "english_rwwad": {
+          "text": "‘Put him into the casket, then cast it into the river. The river will carry it to the shore, and he will be picked up by one who is an enemy to Me and an enemy to him.’ I bestowed upon you love from Myself[1] so that you would be brought up under My [watchful] Eye.",
+          "footnotes": "[1] Allah put his love into the hearts of people, so Pharaoh and his wife agreed to keep him or adopt him as a son when he was still a baby."
+        }
+      }
+    },
+    {
+      "number": 40,
+      "arabicText": "إِذْ تَمْشِىٓ أُخْتُكَ فَتَقُولُ هَلْ أَدُلُّكُمْ عَلَىٰ مَن يَكْفُلُهُۥ فَرَجَعْنَٰكَ إِلَىٰٓ أُمِّكَ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ وَقَتَلْتَ نَفْسًا فَنَجَّيْنَٰكَ مِنَ ٱلْغَمِّ وَفَتَنَّٰكَ فُتُونًا فَلَبِثْتَ سِنِينَ فِىٓ أَهْلِ مَدْيَنَ ثُمَّ جِئْتَ عَلَىٰ قَدَرٍ يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[And We favored you] when your sister went and said, 'Shall I direct you to someone who will be responsible for him?' So We restored you to your mother that she might be content and not grieve. And you killed someone,[836] but We saved you from retaliation and tried you with a [severe] trial. And you remained [some] years among the people of Madyan. Then you came [here] at the decreed time, O Moses.",
+          "footnotes": "[836] The Copt who died after being struck by Moses."
+        },
+        "english_rwwad": {
+          "text": "When your sister was going along and said, ‘Shall I show you someone who will nurse him?’ Thus We brought you back to your mother, so that she might rejoice and not grieve[1]. Then you killed a man [by mistake][2], but We saved you from distress, and We put you through several trials. You stayed among the people of Midian for several years, then you came [here] at a destined time, O Moses.",
+          "footnotes": "[1] Because Moses had refused all wet-nurses who were brought to nurse him beforehand.\n [2] The Coptic person died after Moses struck him."
+        }
+      }
+    },
+    {
+      "number": 41,
+      "arabicText": "وَٱصْطَنَعْتُكَ لِنَفْسِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And I produced you for Myself.[837]",
+          "footnotes": "[837] Allāh had already selected Moses and made him strong in body and character according to the requirements of his mission."
+        },
+        "english_rwwad": {
+          "text": "I have chosen you for Myself.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 42,
+      "arabicText": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَٰتِى وَلَا تَنِيَا فِى ذِكْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "Go, you and your brother, with My signs and do not slacken in My remembrance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Go forth, you and your brother, with My signs, and do not slacken in remembering Me.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 43,
+      "arabicText": "ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Go, both of you, to Pharaoh. Indeed, he has transgressed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Go, both of you, to Pharaoh, for he has certainly transgressed all bounds.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 44,
+      "arabicText": "فَقُولَا لَهُۥ قَوْلًا لَّيِّنًا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And speak to him with gentle speech that perhaps he may be reminded or fear [Allāh].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So speak to him gently, so that he may take heed or fear Allah.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 45,
+      "arabicText": "قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيْنَآ أَوْ أَن يَطْغَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Our Lord, indeed we are afraid that he will hasten [punishment] against us or that he will transgress.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “Our Lord, we fear that he may hasten to punish us or transgress all bounds.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 46,
+      "arabicText": "قَالَ لَا تَخَافَآ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"Fear not. Indeed, I am with you both; I hear and I see.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “Do not be afraid; I am with you both, hearing and seeing.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 47,
+      "arabicText": "فَأْتِيَاهُ فَقُولَآ إِنَّا رَسُولَا رَبِّكَ فَأَرْسِلْ مَعَنَا بَنِىٓ إِسْرَٰٓءِيلَ وَلَا تُعَذِّبْهُمْ قَدْ جِئْنَٰكَ بِـَٔايَةٍ مِّن رَّبِّكَ وَٱلسَّلَٰمُ عَلَىٰ مَنِ ٱتَّبَعَ ٱلْهُدَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So go to him and say, 'Indeed, we are messengers of your Lord, so send with us the Children of Israel and do not torment them. We have come to you with a sign from your Lord. And peace[838] will be upon he who follows the guidance.",
+          "footnotes": "[838] i.e., safety and security from Allāh's punishment."
+        },
+        "english_rwwad": {
+          "text": "So go to him and say, ‘We are both messengers from your Lord, so let the Children of Israel go with us and do not oppress them. We have come to you with a sign from your Lord, and peace[1] be upon him who follows the true guidance.",
+          "footnotes": "[1] i.e., safety from the punishment of Allah."
+        }
+      }
+    },
+    {
+      "number": 48,
+      "arabicText": "إِنَّا قَدْ أُوحِىَ إِلَيْنَآ أَنَّ ٱلْعَذَابَ عَلَىٰ مَن كَذَّبَ وَتَوَلَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it has been revealed to us that the punishment will be upon whoever denies and turns away.'\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It has been revealed to us that the punishment awaits those who reject [the truth] and turn away.’”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 49,
+      "arabicText": "قَالَ فَمَن رَّبُّكُمَا يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Pharaoh] said, \"So who is the Lord of you two, O Moses?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Pharaoh said, “So who is the Lord of you two, O Moses?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 50,
+      "arabicText": "قَالَ رَبُّنَا ٱلَّذِىٓ أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"Our Lord is He who gave each thing its form and then guided [it].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “Our Lord is the One Who gave everything its form and then guided it.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 51,
+      "arabicText": "قَالَ فَمَا بَالُ ٱلْقُرُونِ ٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Pharaoh] said, \"Then what is the case of the former generations?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Pharaoh said, “Then what about the former [disbelieving] nations?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 52,
+      "arabicText": "قَالَ عِلْمُهَا عِندَ رَبِّى فِى كِتَٰبٍ لَّا يَضِلُّ رَبِّى وَلَا يَنسَى",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"The knowledge thereof is with my Lord in a record. My Lord neither errs nor forgets.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “Knowledge of them is with my Lord in a Record. My Lord never errs, nor does He forget.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 53,
+      "arabicText": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ مَهْدًا وَسَلَكَ لَكُمْ فِيهَا سُبُلًا وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجْنَا بِهِۦٓ أَزْوَٰجًا مِّن نَّبَاتٍ شَتَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[It is He] who has made for you the earth as a bed [spread out] and inserted therein for you roadways and sent down from the sky, rain and produced thereby categories of various plants.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "It is He Who spread out the earth for you and made therein pathways for you, and sent down rain from the sky; and We brought forth thereby various types of plants.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 54,
+      "arabicText": "كُلُوا۟ وَٱرْعَوْا۟ أَنْعَٰمَكُمْ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Eat [therefrom] and pasture your livestock. Indeed in that are signs for those of intelligence.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Eat and graze your livestock. Indeed, there are signs in this for people of sound intellect.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 55,
+      "arabicText": "مِنْهَا خَلَقْنَٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "From it [i.e., the earth] We created you, and into it We will return you, and from it We will extract you another time.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "From this [earth] We created you, and to it We will return you, and from it We will raise you once again.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 56,
+      "arabicText": "وَلَقَدْ أَرَيْنَٰهُ ءَايَٰتِنَا كُلَّهَا فَكَذَّبَ وَأَبَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We certainly showed him [i.e., Pharaoh] Our signs - all of them - but he denied and refused.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We showed Pharaoh all Our signs, but he rejected them and refused to believe.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 57,
+      "arabicText": "قَالَ أَجِئْتَنَا لِتُخْرِجَنَا مِنْ أَرْضِنَا بِسِحْرِكَ يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"Have you come to us to drive us out of our land with your magic, O Moses?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “Have you come to drive us out of our land with your magic, O Moses?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 58,
+      "arabicText": "فَلَنَأْتِيَنَّكَ بِسِحْرٍ مِّثْلِهِۦ فَٱجْعَلْ بَيْنَنَا وَبَيْنَكَ مَوْعِدًا لَّا نُخْلِفُهُۥ نَحْنُ وَلَآ أَنتَ مَكَانًا سُوًى",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then we will surely bring you magic like it, so make between us and you an appointment, which we will not fail to keep and neither will you, in a place assigned.\"[839]",
+          "footnotes": "[839] Literally, \"marked,\" as to be known. Another meaning is \"a place midway [between us]\" or \"a level place.\""
+        },
+        "english_rwwad": {
+          "text": "We will surely bring you similar magic. So appoint a day between us that neither you nor we will fail to keep, in a place midway between us[1].”",
+          "footnotes": "[1] i.e., a midway place between us."
+        }
+      }
+    },
+    {
+      "number": 59,
+      "arabicText": "قَالَ مَوْعِدُكُمْ يَوْمُ ٱلزِّينَةِ وَأَن يُحْشَرَ ٱلنَّاسُ ضُحًى",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"Your appointment is on the day of the festival when the people assemble at mid-morning.\"[840]",
+          "footnotes": "[840] So that the signs of Allāh would be seen clearly."
+        },
+        "english_rwwad": {
+          "text": "Moses said, “Your appointment is the festival day[1]; let the people be gathered in the forenoon[2].”",
+          "footnotes": "[1] So that more people could witness the event.\n [2] So that people could see Allah’s signs clearly."
+        }
+      }
+    },
+    {
+      "number": 60,
+      "arabicText": "فَتَوَلَّىٰ فِرْعَوْنُ فَجَمَعَ كَيْدَهُۥ ثُمَّ أَتَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So Pharaoh went away, put together his plan, and then came [to Moses].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So Pharaoh went away and put together his scheme, then came forth.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 61,
+      "arabicText": "قَالَ لَهُم مُّوسَىٰ وَيْلَكُمْ لَا تَفْتَرُوا۟ عَلَى ٱللَّهِ كَذِبًا فَيُسْحِتَكُم بِعَذَابٍ وَقَدْ خَابَ مَنِ ٱفْتَرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Moses said to them [i.e., the magicians summoned by Pharaoh], \"Woe to you! Do not invent a lie against Allāh or He will exterminate you with a punishment; and he has failed who invents [such falsehood].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Moses said to them, “Woe to you! Do not fabricate lies against Allah[1], lest He exterminate you with a punishment. Those who fabricate lies are bound to fail.”",
+          "footnotes": "[1] By considering Allah’s miracles as magic."
+        }
+      }
+    },
+    {
+      "number": 62,
+      "arabicText": "فَتَنَٰزَعُوٓا۟ أَمْرَهُم بَيْنَهُمْ وَأَسَرُّوا۟ ٱلنَّجْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So they disputed over their affair among themselves and concealed their private conversation.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then they disputed the matter among themselves and kept their talk private.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 63,
+      "arabicText": "قَالُوٓا۟ إِنْ هَٰذَٰنِ لَسَٰحِرَٰنِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ أَرْضِكُم بِسِحْرِهِمَا وَيَذْهَبَا بِطَرِيقَتِكُمُ ٱلْمُثْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Indeed, these are two magicians who want to drive you out of your land with their magic and do away with your most exemplary way [i.e., religion or tradition].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “These two are merely magicians who want to drive you out of your land with their magic and destroy your exemplary way of life.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 64,
+      "arabicText": "فَأَجْمِعُوا۟ كَيْدَكُمْ ثُمَّ ٱئْتُوا۟ صَفًّا وَقَدْ أَفْلَحَ ٱلْيَوْمَ مَنِ ٱسْتَعْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So gather your scheme, then line up in a row. Whoever prevails today is indeed the victor.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 65,
+      "arabicText": "قَالُوا۟ يَٰمُوسَىٰٓ إِمَّآ أَن تُلْقِىَ وَإِمَّآ أَن نَّكُونَ أَوَّلَ مَنْ أَلْقَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"O Moses, either you throw or we will be the first to throw.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “O Moses, either you throw or we will be the first to throw.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 66,
+      "arabicText": "قَالَ بَلْ أَلْقُوا۟ فَإِذَا حِبَالُهُمْ وَعِصِيُّهُمْ يُخَيَّلُ إِلَيْهِ مِن سِحْرِهِمْ أَنَّهَا تَسْعَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"Rather, you throw.\" And suddenly their ropes and staffs seemed to him from their magic that they were moving [like snakes].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “No; you throw first.” Suddenly their ropes and staffs appeared to him, owing to their magic, as if they were slithering.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 67,
+      "arabicText": "فَأَوْجَسَ فِى نَفْسِهِۦ خِيفَةً مُّوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he sensed within himself apprehension, did Moses.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then Moses sensed fear within himself.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 68,
+      "arabicText": "قُلْنَا لَا تَخَفْ إِنَّكَ أَنتَ ٱلْأَعْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "We [i.e., Allāh] said, \"Fear not. Indeed, it is you who are superior.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We said, “Do not be afraid; it is you who will prevail.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 69,
+      "arabicText": "وَأَلْقِ مَا فِى يَمِينِكَ تَلْقَفْ مَا صَنَعُوٓا۟ إِنَّمَا صَنَعُوا۟ كَيْدُ سَٰحِرٍ وَلَا يُفْلِحُ ٱلسَّاحِرُ حَيْثُ أَتَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Throw what is in your right hand; it will swallow up what they have contrived. They have only contrived a magic trick, and the magician will never prosper, wherever he goes.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 70,
+      "arabicText": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَٰرُونَ وَمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So the magicians fell down in prostration.[841] They said, \"We have believed in the Lord of Aaron and Moses.\"",
+          "footnotes": "[841] After they had seen the miracles which Allāh had given Moses and that they were realities and not merely impressions of magic."
+        },
+        "english_rwwad": {
+          "text": "So the magicians fell down in prostration[1], saying, “We believe in the Lord of Aaron and Moses.”",
+          "footnotes": "[1] They realized that the miracles of Moses were not impressions of magic, but absolute realities."
+        }
+      }
+    },
+    {
+      "number": 71,
+      "arabicText": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَٰفٍ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Pharaoh] said, \"You believed him [i.e., Moses] before I gave you permission. Indeed, he is your leader who has taught you magic. So I will surely cut off your hands and your feet on opposite sides, and I will crucify you on the trunks of palm trees, and you will surely know which of us is more severe in [giving] punishment and more enduring.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Pharaoh said, “How dare you believe in him before I give you permission! Indeed, he is your master who taught you magic! I will surely cut off your hands and feet on opposite sides, and I will crucify you on the trunks of palm trees; you will surely know whose punishment is more severe and more lasting!”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 72,
+      "arabicText": "قَالُوا۟ لَن نُّؤْثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلْبَيِّنَٰتِ وَٱلَّذِى فَطَرَنَا فَٱقْضِ مَآ أَنتَ قَاضٍ إِنَّمَا تَقْضِى هَٰذِهِ ٱلْحَيَوٰةَ ٱلدُّنْيَآ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"Never will we prefer you over what has come to us of clear proofs and [over] He who created us.[842] So decree whatever you are to decree. You can only decree for this worldly life.",
+          "footnotes": "[842] This phrase has also been interpreted as an oath, i.e., \"...by Him who created us.\""
+        },
+        "english_rwwad": {
+          "text": "They said, “We will never prefer you over the clear signs that have come to us, or over the One Who created us[1]. So decide whatever you will. You can only make a decision about the life of this world.",
+          "footnotes": "[1] It can also be interpreted as an oath, i.e., “By the One Who created us, we will never prefer you over...”."
+        }
+      }
+    },
+    {
+      "number": 73,
+      "arabicText": "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغْفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكْرَهْتَنَا عَلَيْهِ مِنَ ٱلسِّحْرِ وَٱللَّهُ خَيْرٌ وَأَبْقَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, we have believed in our Lord that He may forgive us our sins and what you compelled us [to do] of magic. And Allāh is better and more enduring.\"[843]",
+          "footnotes": "[843] In reward and in punishment."
+        },
+        "english_rwwad": {
+          "text": "We surely believe in our Lord so that He may forgive us our sins and the magic that you have compelled us to practice, for Allah is better [in reward] and more lasting [in punishment].”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 74,
+      "arabicText": "إِنَّهُۥ مَن يَأْتِ رَبَّهُۥ مُجْرِمًا فَإِنَّ لَهُۥ جَهَنَّمَ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, whoever comes to his Lord as a criminal - indeed, for him is Hell; he will neither die therein nor live.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Whoever comes to his Lord as an evildoer, for him is Hell; he will neither die therein nor live[1].",
+          "footnotes": "[1] He will neither die to relax from punishment, nor live a pleasant life."
+        }
+      }
+    },
+    {
+      "number": 75,
+      "arabicText": "وَمَن يَأْتِهِۦ مُؤْمِنًا قَدْ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُو۟لَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلْعُلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But whoever comes to Him as a believer having done righteous deeds - for those will be the highest degrees [in position]:",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever comes to Him as a believer, having done righteous deeds, it is they who will have the highest ranks:",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 76,
+      "arabicText": "جَنَّٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Gardens of perpetual residence beneath which rivers flow, wherein they abide eternally. And that is the reward of one who purifies himself.[844]",
+          "footnotes": "[844] From all uncleanliness, the greatest of which is worship and obedience to other than Allāh."
+        },
+        "english_rwwad": {
+          "text": "Gardens of Eternity, under which rivers flow, abiding therein forever. Such is the reward of those who purify themselves[1].",
+          "footnotes": "[1] From disbelief and sins."
+        }
+      }
+    },
+    {
+      "number": 77,
+      "arabicText": "وَلَقَدْ أَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنْ أَسْرِ بِعِبَادِى فَٱضْرِبْ لَهُمْ طَرِيقًا فِى ٱلْبَحْرِ يَبَسًا لَّا تَخَٰفُ دَرَكًا وَلَا تَخْشَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We had inspired to Moses, \"Travel by night with My servants and strike for them a dry path through the sea; you will not fear being overtaken [by Pharaoh] nor be afraid [of drowning].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We inspired Moses, “Travel by night with My slaves, and strike for them a dry path across the sea. Have no fear of being overtaken, nor be afraid [of drowning].”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 78,
+      "arabicText": "فَأَتْبَعَهُمْ فِرْعَوْنُ بِجُنُودِهِۦ فَغَشِيَهُم مِّنَ ٱلْيَمِّ مَا غَشِيَهُمْ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So Pharaoh pursued them with his soldiers, and there covered them from the sea that which covered them,[845]",
+          "footnotes": "[845] i.e., not only the water but that which only Allāh knows - terror, pain, regret, etc."
+        },
+        "english_rwwad": {
+          "text": "Then Pharaoh pursued them with his soldiers, but they [Pharaoh and his soldiers] were completely overwhelmed by the sea[1].",
+          "footnotes": "[1] i.e., not only drowning in water but other things which are only known to Allah such as terror, pain, regret, etc."
+        }
+      }
+    },
+    {
+      "number": 79,
+      "arabicText": "وَأَضَلَّ فِرْعَوْنُ قَوْمَهُۥ وَمَا هَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Pharaoh led his people astray and did not guide [them].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Thus Pharaoh led his people astray and did not guide them.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 80,
+      "arabicText": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ قَدْ أَنجَيْنَٰكُم مِّنْ عَدُوِّكُمْ وَوَٰعَدْنَٰكُمْ جَانِبَ ٱلطُّورِ ٱلْأَيْمَنَ وَنَزَّلْنَا عَلَيْكُمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "O Children of Israel, We delivered you from your enemy, and We made an appointment with you[846] at the right side of the mount, and We sent down to you manna and quails,",
+          "footnotes": "[846] i.e., with your prophet, to receive the scripture for you."
+        },
+        "english_rwwad": {
+          "text": "O Children of Israel, We rescued you from your enemy, and made an appointment with you[1] on the right side of Mount Tūr [in Sinai], and sent down for you manna and quails[2],",
+          "footnotes": "[1] i.e., with your prophet to talk to him and receive the Tablets for your guidance.\n [2] They were provided with manna (bread or honey-like food) and quails in the wilderness after they left Egypt."
+        }
+      }
+    },
+    {
+      "number": 81,
+      "arabicText": "كُلُوا۟ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ وَلَا تَطْغَوْا۟ فِيهِ فَيَحِلَّ عَلَيْكُمْ غَضَبِى وَمَن يَحْلِلْ عَلَيْهِ غَضَبِى فَقَدْ هَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Saying], \"Eat from the good things with which We have provided you and do not transgress [or oppress others] therein, lest My anger should descend upon you. And he upon whom My anger descends has certainly fallen [i.e., perished].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[saying], “Eat from the good things We have provided for you, but do not exceed the limits therein, or My wrath will befall you, for anyone upon whom My wrath descends has surely perished.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 82,
+      "arabicText": "وَإِنِّى لَغَفَّارٌ لِّمَن تَابَ وَءَامَنَ وَعَمِلَ صَٰلِحًا ثُمَّ ٱهْتَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "But indeed, I am the Perpetual Forgiver of whoever repents and believes and does righteousness and then continues in guidance.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "I am indeed Most Forgiving to those who repent and believe, and do righteous deeds, then stay on the right path.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 83,
+      "arabicText": "وَمَآ أَعْجَلَكَ عَن قَوْمِكَ يَٰمُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh said], \"And what made you hasten from your people, O Moses?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[Allah asked], “What made you hasten from your people, O Moses?”[1]",
+          "footnotes": "[1] Moses chose a delegation of seventy people from the Children of Israel to go to Mount Tūr to receive the Tablets. He was in haste to meet his Lord, so he rushed to the appointment and arrived before his people, leaving them behind. See (7:143-145)"
+        }
+      }
+    },
+    {
+      "number": 84,
+      "arabicText": "قَالَ هُمْ أُو۟لَآءِ عَلَىٰٓ أَثَرِى وَعَجِلْتُ إِلَيْكَ رَبِّ لِتَرْضَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"They are close upon my tracks, and I hastened to You, my Lord, that You be pleased.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He said, “They are close behind me; I hastened to You, my Lord, to please You.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 85,
+      "arabicText": "قَالَ فَإِنَّا قَدْ فَتَنَّا قَوْمَكَ مِنۢ بَعْدِكَ وَأَضَلَّهُمُ ٱلسَّامِرِىُّ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"But indeed, We have tried your people after you [departed], and the Sāmirī[847] has led them astray.\"",
+          "footnotes": "[847] Translated as \"the Samaritan\" (from Samaria), a hypocrite among them who led the Children of Israel into idol-worship."
+        },
+        "english_rwwad": {
+          "text": "Allah said, “We have certainly tested your people in your absence, and the Sāmiri[1] has led them astray.”",
+          "footnotes": "[1] i.e., a man attributed to a tribe called Sāmirah, a hypocrite who led the Children of Israel to the worship of the calf, or to idol-worship."
+        }
+      }
+    },
+    {
+      "number": 86,
+      "arabicText": "فَرَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ غَضْبَٰنَ أَسِفًا قَالَ يَٰقَوْمِ أَلَمْ يَعِدْكُمْ رَبُّكُمْ وَعْدًا حَسَنًا أَفَطَالَ عَلَيْكُمُ ٱلْعَهْدُ أَمْ أَرَدتُّمْ أَن يَحِلَّ عَلَيْكُمْ غَضَبٌ مِّن رَّبِّكُمْ فَأَخْلَفْتُم مَّوْعِدِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "So Moses returned to his people, angry and grieved.[848] He said, \"O my people, did your Lord not make you a good promise?[849] Then, was the time [of its fulfillment] too long for you, or did you wish that wrath from your Lord descend upon you, so you broke your promise [of obedience] to me?\"",
+          "footnotes": "[848] The meaning may also be \"angry and enraged.\"\n[849] That He would send down the Torah, containing guidance for you."
+        },
+        "english_rwwad": {
+          "text": "So Moses returned to his people, angry and sorrowful. He said, “O my people, did your Lord not promise you a good promise[1]? Was my absence too long for you, or did you want wrath from your Lord to befall you, so you broke your promise to me[2]?”",
+          "footnotes": "[1] To send down the Torah for your guidance.\n [2] Of worshiping Allah alone until Moses comes back to them."
+        }
+      }
+    },
+    {
+      "number": 87,
+      "arabicText": "قَالُوا۟ مَآ أَخْلَفْنَا مَوْعِدَكَ بِمَلْكِنَا وَلَٰكِنَّا حُمِّلْنَآ أَوْزَارًا مِّن زِينَةِ ٱلْقَوْمِ فَقَذَفْنَٰهَا فَكَذَٰلِكَ أَلْقَى ٱلسَّامِرِىُّ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Sāmirī throw.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “We did not break our promise to you out of our own free will, but we were made to carry loads of the people’s jewelry, so we threw them [into the fire], and likewise the Sāmiri threw.”[1]",
+          "footnotes": "[1] They carried loads of jewelry of Pharaoh’s people that they had with them, so they threw them into the fire in order to get rid of them. As for the Sāmiri, he threw the dust that he collected from the hoof-print of Gabriel’s horse."
+        }
+      }
+    },
+    {
+      "number": 88,
+      "arabicText": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهُۥ خُوَارٌ فَقَالُوا۟ هَٰذَآ إِلَٰهُكُمْ وَإِلَٰهُ مُوسَىٰ فَنَسِىَ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And he extracted for them [the statue of] a calf which had a lowing sound, and they said, \"This is your god and the god of Moses, but he forgot.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then he molded for them an image of a calf that made a mooing sound. They said, “This is your god and Moses’ god, but he has forgotten.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 89,
+      "arabicText": "أَفَلَا يَرَوْنَ أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا وَلَا يَمْلِكُ لَهُمْ ضَرًّا وَلَا نَفْعًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Did they not see that it could not return to them any speech [i.e., response] and that it did not possess for them any harm or benefit?",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do they not see that it does not return to them any reply, nor does it have the power to harm or benefit them?",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 90,
+      "arabicText": "وَلَقَدْ قَالَ لَهُمْ هَٰرُونُ مِن قَبْلُ يَٰقَوْمِ إِنَّمَا فُتِنتُم بِهِۦ وَإِنَّ رَبَّكُمُ ٱلرَّحْمَٰنُ فَٱتَّبِعُونِى وَأَطِيعُوٓا۟ أَمْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And Aaron had already told them before [the return of Moses], \"O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my order.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Aaron told them beforehand, “O my people, you are only being tested with it. Your Lord is the Most Compassionate, so follow me and obey my command.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 91,
+      "arabicText": "قَالُوا۟ لَن نَّبْرَحَ عَلَيْهِ عَٰكِفِينَ حَتَّىٰ يَرْجِعَ إِلَيْنَا مُوسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "They said, \"We will never cease being devoted to it [i.e., the calf] until Moses returns to us.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They said, “We will never cease to worship it until Moses comes back to us.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 92,
+      "arabicText": "قَالَ يَٰهَٰرُونُ مَا مَنَعَكَ إِذْ رَأَيْتَهُمْ ضَلُّوٓا۟",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"O Aaron, what prevented you, when you saw them going astray,",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Moses said, “O Aaron, what prevented you when you saw them going astray,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 93,
+      "arabicText": "أَلَّا تَتَّبِعَنِ أَفَعَصَيْتَ أَمْرِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "From following me? Then have you disobeyed my order?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "from following me? Did you disobey my command?”[1]",
+          "footnotes": "[1] See 7:142."
+        }
+      }
+    },
+    {
+      "number": 94,
+      "arabicText": "قَالَ يَبْنَؤُمَّ لَا تَأْخُذْ بِلِحْيَتِى وَلَا بِرَأْسِىٓ إِنِّى خَشِيتُ أَن تَقُولَ فَرَّقْتَ بَيْنَ بَنِىٓ إِسْرَٰٓءِيلَ وَلَمْ تَرْقُبْ قَوْلِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Aaron] said, \"O son of my mother, do not seize [me] by my beard or by my head. Indeed, I feared that you would say, 'You caused division among the Children of Israel, and you did not observe [or await] my word.'\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Aaron said, “O son of my mother, do not seize me by my beard or by my head! I feared that you would say, ‘You have caused division among the Children of Israel, and did not heed my words.’”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 95,
+      "arabicText": "قَالَ فَمَا خَطْبُكَ يَٰسَٰمِرِىُّ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"And what is your case, O Sāmirī?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Moses said, “What is the matter with you, O Sāmiri?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 96,
+      "arabicText": "قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوا۟ بِهِۦ فَقَبَضْتُ قَبْضَةً مِّنْ أَثَرِ ٱلرَّسُولِ فَنَبَذْتُهَا وَكَذَٰلِكَ سَوَّلَتْ لِى نَفْسِى",
+      "translations": {
+        "english_saheeh": {
+          "text": "He said, \"I saw what they did not see, so I took a handful [of dust] from the track of the messenger[850] and threw it,[851] and thus did my soul entice me.\"",
+          "footnotes": "[850] i.e., a hoof-print in the sand left by the angel Gabriel's horse.\n[851] Into the fire upon the melted ornaments in order to form the calf."
+        },
+        "english_rwwad": {
+          "text": "He said, “I saw something they did not see, so I took a handful [of dust] from the track of the messenger [i.e., the hoof-print of Gabriel’s horse] and cast it [into the fire][1]. This is what my soul enticed me to do.”",
+          "footnotes": "[1] While Moses and the Children of Israel were crossing the sea, the Sāmiri saw Gabriel on a horse leading the way, so he took a handful of dust from the hoof-prints of his horse and later threw it into the molten ornaments from which the calf was formed, so it began to make a mooing sound."
+        }
+      }
+    },
+    {
+      "number": 97,
+      "arabicText": "قَالَ فَٱذْهَبْ فَإِنَّ لَكَ فِى ٱلْحَيَوٰةِ أَن تَقُولَ لَا مِسَاسَ وَإِنَّ لَكَ مَوْعِدًا لَّن تُخْلَفَهُۥ وَٱنظُرْ إِلَىٰٓ إِلَٰهِكَ ٱلَّذِى ظَلْتَ عَلَيْهِ عَاكِفًا لَّنُحَرِّقَنَّهُۥ ثُمَّ لَنَنسِفَنَّهُۥ فِى ٱلْيَمِّ نَسْفًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Moses] said, \"Then go. And indeed, it is [decreed] for you in [this] life to say, 'No contact.'[852] And indeed, you have an appointment [in the Hereafter] you will not fail to keep. And look at your 'god' to which you remained devoted. We will surely burn it and blow it [i.e., its ashes] into the sea with a blast.",
+          "footnotes": "[852] i.e., Do not touch me. As chastisement, he was to be completely shunned by all people."
+        },
+        "english_rwwad": {
+          "text": "Moses said, “Begone then! Your [punishment] in this life will be to say, ‘Do not touch me,’[1] but there awaits you an appointed time for your reckoning that you cannot escape[2]. Now look at your so-called god which you kept worshiping; we will surely burn it and then scatter it in the sea.",
+          "footnotes": "[1] So he was completely shunned by all people, alienated in the desert.\n [2] On the Day of Judgment."
+        }
+      }
+    },
+    {
+      "number": 98,
+      "arabicText": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Your god is only Allāh, except for whom there is no deity. He has encompassed all things in knowledge.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "[O people], your god is only Allah; none has the right to be worshiped except Him. He encompasses everything in knowledge.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 99,
+      "arabicText": "كَذَٰلِكَ نَقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ مَا قَدْ سَبَقَ وَقَدْ ءَاتَيْنَٰكَ مِن لَّدُنَّا ذِكْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Thus, [O Muḥammad], We relate to you from the news of what has preceded. And We have certainly given you from Us a message [i.e., the Qur’ān].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "This is how We relate to you [O Prophet] some of the stories of the past, and We have given you a Reminder[1] from Us.",
+          "footnotes": "[1] i.e., the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 100,
+      "arabicText": "مَّنْ أَعْرَضَ عَنْهُ فَإِنَّهُۥ يَحْمِلُ يَوْمَ ٱلْقِيَٰمَةِ وِزْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "Whoever turns away from it - then indeed, he will bear on the Day of Resurrection a burden [i.e., great sin],",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Whoever turns away from it will bear a heavy burden on the Day of Resurrection,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 101,
+      "arabicText": "خَٰلِدِينَ فِيهِ وَسَآءَ لَهُمْ يَوْمَ ٱلْقِيَٰمَةِ حِمْلًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Abiding] eternally therein,[853] and evil it is for them on the Day of Resurrection as a load -",
+          "footnotes": "[853] i.e., in the state of sin."
+        },
+        "english_rwwad": {
+          "text": "abiding therein forever[1]. What a terrible burden they will carry on the Day of Resurrection!",
+          "footnotes": "[1] i.e., in the state of sin and punishment."
+        }
+      }
+    },
+    {
+      "number": 102,
+      "arabicText": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ وَنَحْشُرُ ٱلْمُجْرِمِينَ يَوْمَئِذٍ زُرْقًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "The Day the Horn will be blown. And We will gather the criminals, that Day, blue-eyed.[854]",
+          "footnotes": "[854] From terror, or blinded completely."
+        },
+        "english_rwwad": {
+          "text": "The Day when the Trumpet will be blown; on that Day We will gather together the wicked, sightless[1] [from horror].",
+          "footnotes": "[1] i.e., blind, blue-eyed, blue-faced out of terror."
+        }
+      }
+    },
+    {
+      "number": 103,
+      "arabicText": "يَتَخَٰفَتُونَ بَيْنَهُمْ إِن لَّبِثْتُمْ إِلَّا عَشْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "They will murmur among themselves, \"You remained not but ten [days in the world].\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "They will whisper to one another, “You stayed no more than ten days [on earth].”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 104,
+      "arabicText": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ إِذْ يَقُولُ أَمْثَلُهُمْ طَرِيقَةً إِن لَّبِثْتُمْ إِلَّا يَوْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "We are most knowing of what they say when the best of them in manner [i.e., wisdom or speech] will say, \"You remained not but one day.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We know best what they will say – the most discerning among them will say, “You stayed no more than a day.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 105,
+      "arabicText": "وَيَسْـَٔلُونَكَ عَنِ ٱلْجِبَالِ فَقُلْ يَنسِفُهَا رَبِّى نَسْفًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they ask you about the mountains, so say, \"My Lord will blow them away with a blast.[855]",
+          "footnotes": "[855] Once they have been reduced to dust."
+        },
+        "english_rwwad": {
+          "text": "They ask you about the mountains; so say, “My Lord will scatter them into dust,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 106,
+      "arabicText": "فَيَذَرُهَا قَاعًا صَفْصَفًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And He will leave it [i.e., the earth] a level plain;",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "and He will leave the earth level and plain,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 107,
+      "arabicText": "لَّا تَرَىٰ فِيهَا عِوَجًا وَلَآ أَمْتًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "You will not see therein a depression or an elevation.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "you will not see therein any troughs or peaks.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 108,
+      "arabicText": "يَوْمَئِذٍ يَتَّبِعُونَ ٱلدَّاعِىَ لَا عِوَجَ لَهُۥ وَخَشَعَتِ ٱلْأَصْوَاتُ لِلرَّحْمَٰنِ فَلَا تَسْمَعُ إِلَّا هَمْسًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "That Day, they [i.e., everyone] will follow [the call of] the Caller[856] [with] no deviation therefrom, and [all] voices will be stilled before the Most Merciful, so you will not hear except a whisper [of footsteps].",
+          "footnotes": "[856] To the gathering for judgement."
+        },
+        "english_rwwad": {
+          "text": "On that Day, they will follow the summoner[1]; none will dare to deviate. All voices will be hushed in awe before the Most Compassionate; you will hear nothing except a whisper[2].",
+          "footnotes": "[1] To the gathering for reckoning.\n [2] Or the sound of footsteps."
+        }
+      }
+    },
+    {
+      "number": 109,
+      "arabicText": "يَوْمَئِذٍ لَّا تَنفَعُ ٱلشَّفَٰعَةُ إِلَّا مَنْ أَذِنَ لَهُ ٱلرَّحْمَٰنُ وَرَضِىَ لَهُۥ قَوْلًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "That Day, no intercession will benefit except [that of] one to whom the Most Merciful has given permission and has accepted his word.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "On that Day, no intercession will be of any use except [that of] one to whom the Most Compassionate has given permission and whose word He has approved.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 110,
+      "arabicText": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِهِۦ عِلْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He [i.e., Allāh] knows what is [presently] before them and what will be after them,[857] but they do not encompass it [i.e., what He knows] in knowledge.",
+          "footnotes": "[857] Allāh’s knowledge encompasses every aspect of His creations in the past, present and future."
+        },
+        "english_rwwad": {
+          "text": "He knows all that is ahead of them and all that is behind them[1], but they do not encompass it[2] with their knowledge.",
+          "footnotes": "[1] i.e., what awaits them in the Hereafter and what they did in the world.\n [2] i.e., His knowledge."
+        }
+      }
+    },
+    {
+      "number": 111,
+      "arabicText": "وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [all] faces will be humbled before the Ever-Living, the Self-Sustaining.[858] And he will have failed who carries injustice.[859]",
+          "footnotes": "[858] See footnotes describing these attributes in 2:255.\n[859] i.e., sin or wrongdoing towards Allāh or any of His creation."
+        },
+        "english_rwwad": {
+          "text": "All faces will be humbled before the Ever-Living, the All-Sustaining. Those burdened with wrongdoing[1] will have utterly failed.",
+          "footnotes": "[1] i.e., sins, evil deeds, or wrongdoing towards others."
+        }
+      }
+    },
+    {
+      "number": 112,
+      "arabicText": "وَمَن يَعْمَلْ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤْمِنٌ فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever does righteous deeds, being a believer, will have no fear of being wronged or deprived.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 113,
+      "arabicText": "وَكَذَٰلِكَ أَنزَلْنَٰهُ قُرْءَانًا عَرَبِيًّا وَصَرَّفْنَا فِيهِ مِنَ ٱلْوَعِيدِ لَعَلَّهُمْ يَتَّقُونَ أَوْ يُحْدِثُ لَهُمْ ذِكْرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And thus We have sent it down as an Arabic Qur’ān[860] and have diversified therein the warnings that perhaps they will avoid [sin] or it would cause them remembrance.",
+          "footnotes": "[860] i.e., revealed in the Arabic language."
+        },
+        "english_rwwad": {
+          "text": "Thus We have sent it down as an Arabic Qur’an and diversified its warnings, so that they may fear Allah or it may cause them to take heed.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 114,
+      "arabicText": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "So high [above all] is Allāh, the Sovereign,[861] the Truth.[862] And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+          "footnotes": "[861] And owner of everything in existence.\n[862] Or \"the True Reality,\" i.e., the real and permanent existence upon which all other existence depends."
+        },
+        "english_rwwad": {
+          "text": "So Exalted is Allah, the True Sovereign[1]. Do not hasten to [recite] the Qur’an before its revelation to you is concluded[2], and say, “My Lord, increase me in knowledge.”",
+          "footnotes": "[1] Of everything in existence.\n [2] Prophet Muhammad (ﷺ) was eager to recite the Qur’an while it was being revealed, so Allah Almighty told him to avoid being in haste in order to learn them before the verses are properly delivered; rather, listen to them attentively."
+        }
+      }
+    },
+    {
+      "number": 115,
+      "arabicText": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "And We had already taken a promise from Adam before, but he forgot; and We found not in him determination.[863]",
+          "footnotes": "[863] To resist temptation."
+        },
+        "english_rwwad": {
+          "text": "We had already given a command to Adam before, but he forgot, and We found him lacking a firm resolve[1].",
+          "footnotes": "[1] To resist the temptation of eating from the forbidden tree."
+        }
+      }
+    },
+    {
+      "number": 116,
+      "arabicText": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except Iblees;[864] he refused.",
+          "footnotes": "[864] See footnote to 2:34."
+        },
+        "english_rwwad": {
+          "text": "When We said to the angels, “Prostrate before Adam,” they all prostrated, except Iblīs[1], who refused.",
+          "footnotes": "[1] See footnote 2:34."
+        }
+      }
+    },
+    {
+      "number": 117,
+      "arabicText": "فَقُلْنَا يَٰٓـَٔادَمُ إِنَّ هَٰذَا عَدُوٌّ لَّكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ ٱلْجَنَّةِ فَتَشْقَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So We said, \"O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "We said, “O Adam, this is an enemy to you and to your wife, so do not let him drive you both out of Paradise, for then you will fall into misery.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 118,
+      "arabicText": "إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Indeed, it is [promised] for you not to be hungry therein or be unclothed.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Here you will neither go hungry nor naked,",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 119,
+      "arabicText": "وَأَنَّكَ لَا تَظْمَؤُا۟ فِيهَا وَلَا تَضْحَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And indeed, you will not be thirsty therein or be hot from the sun.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "nor will you suffer from thirst or from scorching heat.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 120,
+      "arabicText": "فَوَسْوَسَ إِلَيْهِ ٱلشَّيْطَٰنُ قَالَ يَٰٓـَٔادَمُ هَلْ أَدُلُّكَ عَلَىٰ شَجَرَةِ ٱلْخُلْدِ وَمُلْكٍ لَّا يَبْلَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then Satan whispered to him; he said, \"O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Then Satan whispered to him, and said, “O Adam, shall I show you the tree of immortality and a kingdom that will never decay?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 121,
+      "arabicText": "فَأَكَلَا مِنْهَا فَبَدَتْ لَهُمَا سَوْءَٰتُهُمَا وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they [i.e., Adam and his wife] ate of it, and their private parts became apparent to them, and they began to fasten over themselves from the leaves of Paradise. And Adam disobeyed his Lord and erred.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So they both ate from the tree, then their nakedness was revealed to each other, and they began to put together leaves from Paradise to cover themselves. Thus Adam disobeyed his Lord and fell into error[1].",
+          "footnotes": "[1] Unlike the Bible, the Qur’an does not put the blame on Eve for Adam’s sin, for which they were ousted from the Garden and sent down to the earth. See: (Genesis 3)."
+        }
+      }
+    },
+    {
+      "number": 122,
+      "arabicText": "ثُمَّ ٱجْتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيْهِ وَهَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then his Lord chose him and turned to him in forgiveness and guided [him].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Thereafter his Lord chose him, accepted his repentance, and guided him.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 123,
+      "arabicText": "قَالَ ٱهْبِطَا مِنْهَا جَمِيعًۢا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى فَمَنِ ٱتَّبَعَ هُدَاىَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] said, \"Descend from it [i.e., Paradise] - all, [your descendants] being enemies to one another. And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah said, “Get down, both of you, from here altogether [with Satan] as enemies to one another. Then when there comes to you guidance from Me, whoever follows My guidance will neither go astray nor fall into misery[1].",
+          "footnotes": "[1] Neither go astray (in this life) nor fall into misery (in the Hereafter)."
+        }
+      }
+    },
+    {
+      "number": 124,
+      "arabicText": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَٰمَةِ أَعْمَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And whoever turns away from My remembrance - indeed, he will have a depressed [i.e., difficult] life, and We will gather [i.e., raise] him on the Day of Resurrection blind.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "But whoever turns away from My Reminder[1] will have a miserable life, and on the Day of Resurrection We will raise him blind.”",
+          "footnotes": "[1] i.e., the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 125,
+      "arabicText": "قَالَ رَبِّ لِمَ حَشَرْتَنِىٓ أَعْمَىٰ وَقَدْ كُنتُ بَصِيرًا",
+      "translations": {
+        "english_saheeh": {
+          "text": "He will say, \"My Lord, why have you raised me blind while I was [once] seeing?\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "He will say, “My Lord, why have You raised me blind when I was able to see before?”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 126,
+      "arabicText": "قَالَ كَذَٰلِكَ أَتَتْكَ ءَايَٰتُنَا فَنَسِيتَهَا وَكَذَٰلِكَ ٱلْيَوْمَ تُنسَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "[Allāh] will say, \"Thus did Our signs come to you, and you forgot [i.e., disregarded] them; and thus will you this Day be forgotten.\"",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Allah will say, “Thus [it is]: Our verses came to you, but you ignored them, so you will be ignored Today.”",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 127,
+      "arabicText": "وَكَذَٰلِكَ نَجْزِى مَنْ أَسْرَفَ وَلَمْ يُؤْمِنۢ بِـَٔايَٰتِ رَبِّهِۦ وَلَعَذَابُ ٱلْـَٔاخِرَةِ أَشَدُّ وَأَبْقَىٰٓ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And thus do We recompense he who transgressed and did not believe in the signs of his Lord. And the punishment of the Hereafter is more severe and more enduring.[865]",
+          "footnotes": "[865] Than that of this world."
+        },
+        "english_rwwad": {
+          "text": "This is how We recompense whoever transgresses the limits and does not believe in the verses of his Lord; and the punishment of the Hereafter is more severe and more lasting[1].",
+          "footnotes": "[1] Than that of the worldly life."
+        }
+      }
+    },
+    {
+      "number": 128,
+      "arabicText": "أَفَلَمْ يَهْدِ لَهُمْ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ يَمْشُونَ فِى مَسَٰكِنِهِمْ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Then, has it not become clear to them how many generations We destroyed before them as they walk among their dwellings? Indeed in that are signs for those of intelligence.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Is it not yet clear to them how many generations We destroyed before them, in whose dwellings they still walk about? There are signs in this for people of sound intellect.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 129,
+      "arabicText": "وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَكَانَ لِزَامًا وَأَجَلٌ مُّسَمًّى",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if not for a word[866] that preceded from your Lord, it [i.e., punishment] would have been an obligation [due immediately],[867] and [if not for] a specified term [decreed].",
+          "footnotes": "[866] See footnote to 10:19.\n[867] Allāh would have punished the disbelievers in this world as He did with previous peoples."
+        },
+        "english_rwwad": {
+          "text": "Were it not for a prior decree from your Lord[1] [O Prophet] and a time already set, they would have already been punished[2].",
+          "footnotes": "[1] That He will not punish until the argument is established on them on the Day of Judgment.\n [2] He would have punished the disbelievers in the life of this world as He did with the destroyed nations of the past."
+        }
+      }
+    },
+    {
+      "number": 130,
+      "arabicText": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "So be patient over what they say and exalt [Allāh] with praise of your Lord before the rising of the sun and before its setting; and during periods of the night [exalt Him] and at the ends of the day, that you may be satisfied.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "So be patient with what they say, and glorify your Lord with praise before sunrise and before sunset, and glorify Him during the night and at both ends of the day, so that you may be pleased [with the reward].",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 131,
+      "arabicText": "وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِۦٓ أَزْوَٰجًا مِّنْهُمْ زَهْرَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا لِنَفْتِنَهُمْ فِيهِ وَرِزْقُ رَبِّكَ خَيْرٌ وَأَبْقَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And do not extend your eyes toward that by which We have given enjoyment to [some] categories of them, [its being but] the splendor of worldly life by which We test them. And the provision of your Lord is better and more enduring.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Do not turn your eyes covetously towards the various forms of splendor of this life that We have given some of the [disbelievers] to enjoy, as a trial for them. But the provision of your Lord is far better and more lasting.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 132,
+      "arabicText": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا لَا نَسْـَٔلُكَ رِزْقًا نَّحْنُ نَرْزُقُكَ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And enjoin prayer upon your family [and people] and be steadfast therein. We ask you not for provision; We provide for you, and the [best] outcome is for [those of] righteousness.",
+          "footnotes": ""
+        },
+        "english_rwwad": {
+          "text": "Enjoin your household to perform prayer and adhere to it firmly. We ask no provision from you; rather, it is We Who give you provision. And the best outcome is for those who fear Allah.",
+          "footnotes": ""
+        }
+      }
+    },
+    {
+      "number": 133,
+      "arabicText": "وَقَالُوا۟ لَوْلَا يَأْتِينَا بِـَٔايَةٍ مِّن رَّبِّهِۦٓ أَوَلَمْ تَأْتِهِم بَيِّنَةُ مَا فِى ٱلصُّحُفِ ٱلْأُولَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And they say, \"Why does he not bring us a sign from his Lord?\" Has there not come to them evidence of what was in the former scriptures?[868]",
+          "footnotes": "[868] Is not the Qur’ān an adequate proof of Muḥammad's prophethood and sufficient as a lasting miracle?"
+        },
+        "english_rwwad": {
+          "text": "They say, “Why does he not bring us a sign from his Lord?” Has there not come to them [the Qur’an as] a confirmation of what is in the earlier Scriptures[1]?",
+          "footnotes": "[1] Concerning Muhammad’s prophethood and the Qur’an as a lasting miracle."
+        }
+      }
+    },
+    {
+      "number": 134,
+      "arabicText": "وَلَوْ أَنَّآ أَهْلَكْنَٰهُم بِعَذَابٍ مِّن قَبْلِهِۦ لَقَالُوا۟ رَبَّنَا لَوْلَآ أَرْسَلْتَ إِلَيْنَا رَسُولًا فَنَتَّبِعَ ءَايَٰتِكَ مِن قَبْلِ أَن نَّذِلَّ وَنَخْزَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "And if We had destroyed them with a punishment before him,[869] they would have said, \"Our Lord, why did You not send to us a messenger so we could have followed Your verses [i.e., teachings] before we were humiliated and disgraced?\"",
+          "footnotes": "[869] Prophet Muḥammad (ﷺ). Also interpreted as \"before it,\" i.e., the Qur’ān."
+        },
+        "english_rwwad": {
+          "text": "If We had destroyed them with a punishment before this[1], they would have said, “Our Lord, if only You had sent us a messenger so that we might have followed Your verses before being humiliated and disgraced.”",
+          "footnotes": "[1] Before sending Prophet Muhammad (ﷺ) or before sending the Qur’an."
+        }
+      }
+    },
+    {
+      "number": 135,
+      "arabicText": "قُلْ كُلٌّ مُّتَرَبِّصٌ فَتَرَبَّصُوا۟ فَسَتَعْلَمُونَ مَنْ أَصْحَٰبُ ٱلصِّرَٰطِ ٱلسَّوِىِّ وَمَنِ ٱهْتَدَىٰ",
+      "translations": {
+        "english_saheeh": {
+          "text": "Say, \"Each [of us] is waiting;[870] so wait. For you will know who are the companions of the sound path and who is guided.\"",
+          "footnotes": "[870] For the outcome of this matter."
+        },
+        "english_rwwad": {
+          "text": "Say, “Each of us is waiting[1], so wait! You will come to know who are the people of the straight path and who are rightly guided.”",
+          "footnotes": "[1] For the end result of this matter."
+        }
+      }
+    }
+  ]
+}
